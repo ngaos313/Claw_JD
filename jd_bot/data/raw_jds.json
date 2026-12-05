@@ -506,11 +506,56 @@
     "source": "LinkedIn",
     "raw_description": "Expert, DevSecOps (40001146)",
     "salary": "Thỏa thuận",
-    "posted_date": "13 hours ago",
-    "posted_timestamp": 1796385249,
-    "posted_date_display": "Hôm nay (13h trước)",
+    "posted_date": "1 day ago",
+    "posted_timestamp": 1796407015,
+    "posted_date_display": "04/12/2026 (1 ngày trước)",
     "tags": [
       "DevSecOps"
+    ],
+    "track": "Cloud Security / DevSecOps",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
+  },
+  {
+    "id": "careerviet_35C89AF3",
+    "title": "Chuyên viên Cao cấp - Phân tích Dữ liệu Kiểm toán (Audit Data Analytics Specialist) – ID11908",
+    "company": "Ngân Hàng TMCP Việt Nam Thịnh Vượng - VPBANK",
+    "location": "Hà Nội",
+    "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-cao-cap-phan-tich-du-lieu-kiem-toan-audit-data-analytics-specialist-id11908.35C89AF3.html",
+    "source": "CareerViet",
+    "raw_description": "Mô tả Công việc\nCác trách nhiệm chính\nChịu trách nhiệm phát triển, thực thi các giải pháp Phân tích Dữ liệu Kiểm toán (ADA), tự động hóa kịch bản kiểm tra và ứng dụng AI/Machine Learning nhằm chuyển đổi phương pháp kiểm toán từ chọn mẫu truyền thống sang rà soát 100% tổng thể dữ liệu.\nVị trí này đóng vai trò cầu nối dữ liệu kỹ thuật với nghiệp vụ kiểm toán, đồng thời phải am hiểu về kiểm toán CNTT (IT Audit) để thẩm định độ tin cậy của dữ liệu đầu vào và làm chủ các yêu cầu Bảo vệ Dữ liệu (Data Protection) để đảm bảo an toàn thông tin trong suốt chu kỳ kiểm toán.\n2. MÔ TẢ CÔNG VIỆC\n• Thực hiện Phân tích Dữ liệu Kiểm toán (ADA Execution) & Xử lý Big Data:\nLập trình các kịch bản truy vấn (SQL, Python, Alteryx) để rà soát toàn bộ tổng thể giao dịch, phát hiện các điểm bất thường (Anomalies), vi phạm chốt kiểm soát và dấu hiệu gian lận. Xây dựng các kịch bản kiểm tra dữ liệu tự động cho các mục tiêu kiểm toán tại các quy trình nghiệp vụ có độ ổn định luồng xử lý (Tài chính, Tín dụng, Thanh toán, Mua bán ngoại tệ...).\nThực hiện các cấp độ phân tích từ Mô tả (Descriptive), Chẩn đoán (Diagnostic) đến Dự báo (Predictive) trên các tập dữ liệu từ các hệ thống dữ liệu.\n• Thẩm định Độ tin cậy & Chất lượng Dữ liệu:\nĐánh giá tính đầy đủ (Completeness), tính chính xác (Accuracy) và tính nhất quán của Thông tin do ngân hàng tạo ra (IPE - Information Produced by the Entity) trước khi đưa vào phân tích.\nĐánh giá mối liên hệ giữa chất lượng dữ liệu với hiệu lực của các Chốt kiểm soát chung CNTT (ITGCs) và Kiểm soát ứng dụng (Application Controls) trên hệ thống nguồn.\nRà soát nguồn gốc dữ liệu (Data Lineage) và quy trình trích xuất ETL để xác nhận dữ liệu không bị sai lệch hoặc không bị can thiệp trái phép.\n• Tuân thủ Bảo vệ Dữ liệu & An toàn Thông tin:\nĐảm bảo toàn bộ hoạt động trích xuất, lưu trữ và xử lý dữ liệu kiểm toán tuân thủ nghiêm ngặt Luật An ninh mạng, Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân (PDP) và chính sách an toàn thông tin nội bộ.\nÁp dụng các giải pháp kỹ thuật bảo vệ dữ liệu nhạy cảm/PII trong quá trình phân tích: Che giấu dữ liệu (Data Masking), Ẩn danh hóa (Anonymization), Mã hóa (Encryption) và Phân quyền truy cập dựa trên vai trò (RBAC).\nGiám sát vết kiểm toán (Audit Trail) đối với việc truy cập và trích xuất dữ liệu, đảm bảo tuyệt đối không gây ra rủi ro rò rỉ dữ liệu.\n• Tự động hóa, Giám sát Liên tục & Ứng dụng AI (Automation & AI Innovation):\nXây dựng thư viện kịch bản kiểm toán dùng chung (Reusable Analytics Library).\nThiết kế Bảng thông tin điều hành (Dashboard trên Power BI / Tableau) phục vụ trực quan hóa các chỉ số rủi ro chính (KRI) và trình bày phát hiện kiểm toán.\nNghiên cứu và triển khai các tình huống ứng dụng (Use cases) Trí tuệ nhân tạo (AI / Generative AI) và xử lý ngôn ngữ tự nhiên (NLP) trong trích xuất, phân tích dữ liệu bất thường.",
+    "salary": "Cạnh tranh",
+    "posted_date": "1ngày",
+    "posted_timestamp": 1796407015,
+    "posted_date_display": "04/12/2026 (1 ngày trước)",
+    "tags": [
+      "an-toan-thong-tin"
+    ],
+    "track": "GRC & Compliance / IT Auditor",
+    "extracted_skills": [
+      "Python",
+      "VN Regulations (TT09/TT75/NĐ13)"
+    ],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
+    "id": "linkedin_4497397714",
+    "title": "Remote - Senior Cloud Security Engineer",
+    "company": "Xenia.tech",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/remote-senior-cloud-security-engineer-at-xenia-tech-4497397714",
+    "source": "LinkedIn",
+    "raw_description": "Remote - Senior Cloud Security Engineer",
+    "salary": "Thỏa thuận",
+    "posted_date": "1 day ago",
+    "posted_timestamp": 1796407015,
+    "posted_date_display": "04/12/2026 (1 ngày trước)",
+    "tags": [
+      "Cloud Security"
     ],
     "track": "Cloud Security / DevSecOps",
     "extracted_skills": [],
@@ -553,7 +598,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-12-04T11:21:18+07:00",
     "posted_timestamp": 1796383278,
-    "posted_date_display": "Hôm nay",
+    "posted_date_display": "04/12/2026 (1 ngày trước)",
     "tags": [
       "an toan thong tin",
       "IT Security",
@@ -571,70 +616,6 @@
     "experience_years": "Senior"
   },
   {
-    "id": "careerviet_35C89AF3",
-    "title": "Chuyên viên Cao cấp - Phân tích Dữ liệu Kiểm toán (Audit Data Analytics Specialist) – ID11908",
-    "company": "Ngân Hàng TMCP Việt Nam Thịnh Vượng - VPBANK",
-    "location": "Hà Nội",
-    "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-cao-cap-phan-tich-du-lieu-kiem-toan-audit-data-analytics-specialist-id11908.35C89AF3.html",
-    "source": "CareerViet",
-    "raw_description": "Mô tả Công việc\nCác trách nhiệm chính\nChịu trách nhiệm phát triển, thực thi các giải pháp Phân tích Dữ liệu Kiểm toán (ADA), tự động hóa kịch bản kiểm tra và ứng dụng AI/Machine Learning nhằm chuyển đổi phương pháp kiểm toán từ chọn mẫu truyền thống sang rà soát 100% tổng thể dữ liệu.\nVị trí này đóng vai trò cầu nối dữ liệu kỹ thuật với nghiệp vụ kiểm toán, đồng thời phải am hiểu về kiểm toán CNTT (IT Audit) để thẩm định độ tin cậy của dữ liệu đầu vào và làm chủ các yêu cầu Bảo vệ Dữ liệu (Data Protection) để đảm bảo an toàn thông tin trong suốt chu kỳ kiểm toán.\n2. MÔ TẢ CÔNG VIỆC\n• Thực hiện Phân tích Dữ liệu Kiểm toán (ADA Execution) & Xử lý Big Data:\nLập trình các kịch bản truy vấn (SQL, Python, Alteryx) để rà soát toàn bộ tổng thể giao dịch, phát hiện các điểm bất thường (Anomalies), vi phạm chốt kiểm soát và dấu hiệu gian lận. Xây dựng các kịch bản kiểm tra dữ liệu tự động cho các mục tiêu kiểm toán tại các quy trình nghiệp vụ có độ ổn định luồng xử lý (Tài chính, Tín dụng, Thanh toán, Mua bán ngoại tệ...).\nThực hiện các cấp độ phân tích từ Mô tả (Descriptive), Chẩn đoán (Diagnostic) đến Dự báo (Predictive) trên các tập dữ liệu từ các hệ thống dữ liệu.\n• Thẩm định Độ tin cậy & Chất lượng Dữ liệu:\nĐánh giá tính đầy đủ (Completeness), tính chính xác (Accuracy) và tính nhất quán của Thông tin do ngân hàng tạo ra (IPE - Information Produced by the Entity) trước khi đưa vào phân tích.\nĐánh giá mối liên hệ giữa chất lượng dữ liệu với hiệu lực của các Chốt kiểm soát chung CNTT (ITGCs) và Kiểm soát ứng dụng (Application Controls) trên hệ thống nguồn.\nRà soát nguồn gốc dữ liệu (Data Lineage) và quy trình trích xuất ETL để xác nhận dữ liệu không bị sai lệch hoặc không bị can thiệp trái phép.\n• Tuân thủ Bảo vệ Dữ liệu & An toàn Thông tin:\nĐảm bảo toàn bộ hoạt động trích xuất, lưu trữ và xử lý dữ liệu kiểm toán tuân thủ nghiêm ngặt Luật An ninh mạng, Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân (PDP) và chính sách an toàn thông tin nội bộ.\nÁp dụng các giải pháp kỹ thuật bảo vệ dữ liệu nhạy cảm/PII trong quá trình phân tích: Che giấu dữ liệu (Data Masking), Ẩn danh hóa (Anonymization), Mã hóa (Encryption) và Phân quyền truy cập dựa trên vai trò (RBAC).\nGiám sát vết kiểm toán (Audit Trail) đối với việc truy cập và trích xuất dữ liệu, đảm bảo tuyệt đối không gây ra rủi ro rò rỉ dữ liệu.\n• Tự động hóa, Giám sát Liên tục & Ứng dụng AI (Automation & AI Innovation):\nXây dựng thư viện kịch bản kiểm toán dùng chung (Reusable Analytics Library).\nThiết kế Bảng thông tin điều hành (Dashboard trên Power BI / Tableau) phục vụ trực quan hóa các chỉ số rủi ro chính (KRI) và trình bày phát hiện kiểm toán.\nNghiên cứu và triển khai các tình huống ứng dụng (Use cases) Trí tuệ nhân tạo (AI / Generative AI) và xử lý ngôn ngữ tự nhiên (NLP) trong trích xuất, phân tích dữ liệu bất thường.",
-    "salary": "Cạnh tranh",
-    "posted_date": "1ngày",
-    "posted_timestamp": 1796374678,
-    "posted_date_display": "04/12/2026 (1 ngày trước)",
-    "tags": [
-      "an-toan-thong-tin"
-    ],
-    "track": "GRC & Compliance / IT Auditor",
-    "extracted_skills": [
-      "Python",
-      "VN Regulations (TT09/TT75/NĐ13)"
-    ],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
-  },
-  {
-    "id": "linkedin_4497397714",
-    "title": "Remote - Senior Cloud Security Engineer",
-    "company": "Xenia.tech",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/remote-senior-cloud-security-engineer-at-xenia-tech-4497397714",
-    "source": "LinkedIn",
-    "raw_description": "About the role\nYou’ll secure our clients’ cloud environments, from identity and network design to the pipelines that deploy into them. Some weeks you’ll harden a client’s AWS or Azure estate as part of our security services; other times you’ll be embedded in a client’s platform team. The goal is the same: make the secure way to build and ship also the easiest one.\nWhat you’ll do\nReview and harden AWS, Azure and GCP environments against CIS Benchmarks and the client’s own policies.\nDesign and enforce least-privilege IAM, workload identity instead of long-lived keys, and secrets storage and rotation.\nWrite and review infrastructure as code (Terraform, Pulumi or CloudFormation), with policy-as-code guardrails so misconfigurations fail the build.\nAdd container, dependency, secret and IaC scanning to CI/CD pipelines, and filter results down to what is actually exploitable.\nHarden Kubernetes and container platforms: network policies, admission control, image baselines and an upgrade path.\nRun cloud security posture management and track findings through to closure.\nProduce evidence for ISO 27001, SOC 2, PCI DSS, NIS2 or DORA audits as a by-product of the platform, not as a separate project.\nLead incident response for cloud security events, and own the cloud security architecture decisions for each client.\nWhat you bring\nGood command of English (\nequivalent to\nIELTS 6.5 & above)\nis must requirement\n7+ years in cloud, DevOps, SRE or platform engineering, including at least 3 years focused on security.\nIn-depth experience with at least one of AWS, Azure or GCP, including IAM, networking and logging.\nCloud network security: VPC/VNet design, private endpoints, security groups, cloud firewalls and WAF.\nCloud-native threat detection and logging, such as CloudTrail and GuardDuty, Microsoft Defender for Cloud, or Google Security Command Center.\nStrong infrastructure as code with Terraform, Pulumi or CloudFormation.\nCI/CD experience with GitHub Actions, GitLab CI or Azure DevOps, and scanners such as Trivy, Checkov, Semgrep, Snyk or Gitleaks.\nDocker and Kubernetes in production, including RBAC and network policies.\nSecrets management with tools such as HashiCorp Vault, AWS Secrets Manager or Azure Key Vault, and KMS key management.\nScripting in Python, Bash or Go.\nNice to have\nAWS Security Specialty, Azure Security Engineer (AZ-500), Google Professional Cloud Security Engineer or CKS.\nPolicy-as-code tools such as OPA, Conftest or Kyverno, and signing tools such as cosign or Sigstore.\nA CSPM platform such as Wiz, Prisma Cloud or Microsoft Defender for Cloud.\nExperience working where controls had to pass an external audit.\nApply via hr@miyagami.com or DM us via Miyagami Zalo: 0905 886 456. We look forward to having further discussions with you. Thank you",
-    "salary": "Thỏa thuận",
-    "posted_date": "16 hours ago",
-    "posted_timestamp": 1796374449,
-    "posted_date_display": "Hôm nay (16h trước)",
-    "tags": [
-      "Cloud Security"
-    ],
-    "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [
-      "Incident Response",
-      "AWS",
-      "Azure",
-      "GCP",
-      "Kubernetes / K8s",
-      "Docker / Containers",
-      "Terraform (IaC)",
-      "CI/CD Pipelines",
-      "SonarQube / Snyk",
-      "Python",
-      "Golang",
-      "Bash / Shell Scripting",
-      "ISO 27001",
-      "PCI-DSS",
-      "Security Architecture"
-    ],
-    "extracted_certs": [
-      "AWS Certified Security",
-      "CKA / CKS"
-    ],
-    "english_level": "Fluent / Advanced",
-    "experience_years": "Lead / Manager"
-  },
-  {
     "id": "linkedin_4497118947",
     "title": "Senior WAF Security Engineer",
     "company": "VinSOC",
@@ -643,9 +624,9 @@
     "source": "LinkedIn",
     "raw_description": "Key Responsibilities\n1. WAF/WAAP Strategy & Governance\nDefine Group-wide WAF/WAAP strategy, architecture, roadmap, security standards and baseline policies.\nManage application coverage, capacity planning, licensing, cost optimization, vendor evaluation and security KPIs.\n2. WAF Advanced Operations & Optimization\nAct as L3 technical owner across Cloudflare, F5, AWS WAF and Google Cloud Armor; drive advanced policy tuning, blocking-mode adoption and false-positive reduction.\nLead application and API protection, bot management, DDoS mitigation, virtual patching and incident response; optimize performance and resilience.\n3. Zero Trust Network Access (ZTNA)\nOperate and optimize ZTNA platforms, integrating identity providers, MFA, device posture and least-privilege access controls.\nDrive VPN-to-ZTNA migration, access governance and compliance across the Group.\n4. Certificate Lifecycle Management & PKI\nManage enterprise PKI and public/private certificate lifecycles, including discovery, issuance, renewal, revocation and key management.\nDrive certificate automation, crypto-agility and readiness for shorter TLS certificate lifetimes and emerging cryptographic standards.\n5. Automation, Governance & Collaboration\nAutomate security configurations using Infrastructure as Code, APIs and CI/CD; integrate security telemetry with SIEM/SOC.\nEstablish technical documentation, standards and runbooks; mentor engineers, manage vendors and ensure regulatory compliance.\nRequirements\nBachelor's degree in IT, Computer Science, Information Security or equivalent practical experience.\n5+ years of experience in network, infrastructure or application security, including 3+ years of hands-on WAF design, deployment and optimization.\nExpert-level experience with at least two platforms: Cloudflare WAF, F5 BIG-IP Advanced WAF/ASM, AWS WAF or Google Cloud Armor.\nStrong knowledge of HTTP/HTTPS, TLS, DNS, CDN, reverse proxy, OWASP Top 10, API security, bot management and DDoS mitigation.\nProven experience in WAF blocking-mode implementation and false-positive management at enterprise scale.\nHands-on experience with ZTNA/SSE platforms and identity integration via SAML/OIDC.\nStrong understanding of PKI, X.509, mTLS and automated certificate lifecycle management (ACME/API).\nExperience in security architecture, technical standards, strategic roadmaps and automation using Terraform, Ansible, Python/Bash or REST APIs.\nGood English communication and technical documentation skills.\nPreferred Qualifications\nRelevant certifications: F5, AWS Security Specialty, Google Cloud Security, CISSP, CCSP, Zscaler or Cloudflare Zero Trust.\nExperience with enterprise PKI/CLM platforms, HSM, API security and large-scale VPN-to-ZTNA migration.\nExperience in large enterprises or multi-industry environments, with knowledge of PCI DSS, ISO 27001 and SIEM integration.\nStrong strategic thinking, stakeholder management and technical mentoring skills.",
     "salary": "Thỏa thuận",
-    "posted_date": "1 day ago",
-    "posted_timestamp": 1796345649,
-    "posted_date_display": "04/12/2026 (1 ngày trước)",
+    "posted_date": "2 days ago",
+    "posted_timestamp": 1796320615,
+    "posted_date_display": "03/12/2026 (2 ngày trước)",
     "tags": [
       "Security Engineer"
     ],
@@ -706,7 +687,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-12-03T11:26:37+07:00",
     "posted_timestamp": 1796297197,
-    "posted_date_display": "03/12/2026 (1 ngày trước)",
+    "posted_date_display": "03/12/2026 (2 ngày trước)",
     "tags": [
       "cloud security",
       "Cloud Security",
@@ -731,9 +712,9 @@
     "source": "LinkedIn",
     "raw_description": "[THIS POSITION IS OPEN FOR BOTH OUR HCMC AND HA NOI OFFICE]\nThis position requires proficiency in both\nEnglish and Vietnamese\nfor technical reading and effective professional communication.\nAbout us\nECQ (E-CQURITY) is a leading information system security firm established to provide security assessment services and proactive security management solutions. In face of the ever changing technology, we ensure our customers always have the best protection for their business through our continuous innovation, dedication, and enthusiasm in exploring security technology's domain.\nFind more about us at: https://e-cq.net/\nResponsibilities\n1. Defensive Operations, Incident Response & Team Leadership (~70–80%)\nTeam Leadership & Operations: Lead, mentor, and manage the Blue Team in both technical execution and day-to-day resource/people management. Oversee regular Compromise Assessments and Threat Hunting engagements for internal infrastructure and enterprise clients.\nIncident Response (IR): Act as a key escalation point and directly participate in high-stakes Incident Response and digital forensics investigations for clients.\nInternal Defense Hardening: Continuously design, build, and harden the defensive posture of internal systems and infrastructure.\nVendor & Stack Management: Work directly with security vendors to ensure defensive tools and services used or delivered by the company operate reliably and effectively.\nPre-sales & Technical Consulting: Provide technical consulting and architectural advisory for Blue Team solutions and client deployments.\n2. Core Product Development & Enablement (~20–30%)\nCyber Range & TI Platform: Contribute to developing and deploying attack-and-defense scenarios for the Cyber Range platform, as well as managing and optimizing the Threat Intelligence (TI) platform.\nTraining & Technology Transfer: Lead or support technical training sessions and product/technology transfer for enterprise clients.\nQualifications\n5+ years of hands-on experience in Blue Team domains, such as SOC Operations, Threat Intelligence Analysis, Security Research, Malware Analysis, or Incident Response.\nDeep understanding of operating system internals (both Windows and *nix), kernel concepts, and enterprise networking.\nMalware Analysis (Mandatory): Proven capability in analyzing malware, including hands-on experience reversing packed or obfuscated malware and implants.\nSolid hands-on experience in system hardening, attack surface reduction, and security baseline configuration (e.g., CIS Benchmarks, DISA STIGs or NIST CSF) to strengthen overall enterprise security posture.\nStrong practical knowledge of SOC stacks (EDR, SIEM, SOAR, IPS/IDS) and threat frameworks such as MITRE ATT&CK.\nStrong capability in reading and analyzing C/C++ (or Rust) and multi-architecture Assembly (x86_64, ARM, MIPS,...), alongside proficiency in Python for scripting, automation, and analysis.\ntrong situational analysis and incident response skills, with solid understanding of enterprise security architectures.\nStrong communication, teamwork, and people management skills, including clear technical reporting and stakeholder alignment.\nPreferred Qualifications\nHands-on experience in Cloud Security.\nCTF Records.\nOur offers\nAttractive remuneration package with competitive compensation scheme.\n14 days annual leave with increment of 01 leave for each 03 years of continuous service.\nWellness leave (4 days per year), birthday leave, and other attractive paid leave schemes per the Company’s policies.\nBonuses: Public holiday, Tet holiday, project, 13-month salary, etc. (subjected to company’s discretion).\nFree lunch, cafeteria, and parking.\nA comfortable working environment that values flexibility, friendliness, and supportive team spirit.\nRecreational activities: Company trip, team building, bonding, internal events, etc.\nPremium private healthcare insurance after successful completion of probation.\nAnnual premium health check-up package.\nContinuous learning - sharing - improvement culture, encouraging initiative and creativity in problem-solving.\nCareer growth opportunities depending on your capability and career goals.\nWorking locations:\nHCMC: 8Bis Hoang Hoa Tham, Gia Dinh Ward, Ho Chi Minh City\nHa Noi: Escape Tower, 216 Pho Loc, Xuan Dinh Ward, Ha Noi City\nWorking hours:\n9a.m. to 6p.m., Monday to Friday",
     "salary": "Thỏa thuận",
-    "posted_date": "2 days ago",
-    "posted_timestamp": 1796259249,
-    "posted_date_display": "03/12/2026 (2 ngày trước)",
+    "posted_date": "3 days ago",
+    "posted_timestamp": 1796234215,
+    "posted_date_display": "02/12/2026 (3 ngày trước)",
     "tags": [
       "Security Engineer"
     ],
@@ -762,7 +743,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-12-02T11:24:06+07:00",
     "posted_timestamp": 1796210646,
-    "posted_date_display": "02/12/2026 (2 ngày trước)",
+    "posted_date_display": "02/12/2026 (3 ngày trước)",
     "tags": [
       "security engineer",
       "IoT Services",
@@ -806,16 +787,56 @@
     "location": "Ho Chi Minh City, Vietnam",
     "url": "https://vn.linkedin.com/jobs/view/security-engineer-blue-team-at-zalopay-4496592830",
     "source": "LinkedIn",
-    "raw_description": "Security Engineer (Blue Team)",
+    "raw_description": "We are expanding our internal Blue Team (SOC) to detect and stop attacks even faster. As the team grows in 2027, we are investing more in detection coverage: SIEM, Microsoft Defender for Endpoint (MDE), more log sources, honeypots, and AI plugins that find issues quickly, escalate automatically and block attacks in progress. The team works closely with the group SOC on monitoring and response.\nYou will play a key role in this team. We especially welcome people with red team or pentest experience who want to move to defense. You already know how attackers work, and here you will use that to build better detection and response.\nWhat you will do\n• Monitor, triage and investigate security alerts, and handle incidents from detection through containment, recovery and post-incident review.\n• Build and tune detection rules and use cases in SIEM and MDE, mapped to MITRE ATT&CK.\n• Onboard new log sources (servers, network devices, web stack, cloud, Kubernetes, endpoints) and close gaps in detection coverage.\n• Deploy and manage honeypots and other deception tools to catch attackers early.\n• Build automation (playbooks, SOAR, AI plugins) to speed up triage, escalate incidents automatically and block ongoing attacks.\n• Use red team techniques to test our own defenses: simulate real attacks, find blind spots and fix them together with the team (purple teaming).\n• Operate and tune firewalls, IDS/IPS, WAF and EDR.\n• Analyze malware and suspicious files, extract IOCs and feed them into our defenses.\n• Work with the group SOC and the infrastructure team on escalation and response.\n• Write incident reports, runbooks and detection documentation, and help improve SOC processes.\nMust have\n3+ years of hands-on experience in security. Red team or pentest experience is strongly preferred; SOC or incident response experience is also welcome.\nGood understanding of the attack lifecycle and common attacker TTPs (recon, exploitation, privilege escalation, lateral movement, Active Directory attacks), and the ability to turn them into detections.\nExperience operating SIEM (Elastic/OpenSearch, Splunk, etc.), EDR, IDS/IPS and firewalls. Able to write detection rules, tune alerts and build detection use cases based on MITRE ATT&CK.\nExperience with Microsoft Defender for Endpoint or a similar EDR.\nAble to analyze logs from the web stack (nginx/HAProxy, WAF such as ModSecurity) and from operating systems (Linux: auditd, journald, syslog; Windows: Event Log, Sysmon) to find the root cause and scope of an incident.\nExperience handling security incidents: detection, analysis, containment, eradication and recovery.\nBasic to intermediate malware analysis (static and dynamic): spot malicious behavior, extract IOCs and use them to block or detect similar variants.\nScripting in Python, PowerShell or Bash (C/C++/C# is a plus) to build tools for detection engineering, log analysis and incident response.\nGood knowledge of Windows and Linux, network protocols, VLAN, ACL and security devices.\nWorking knowledge of MITRE ATT&CK, Cyber Kill Chain and CVSS.\nClear writing and communication.\nNice to have\n• KQL and advanced hunting in MDE or Microsoft Sentinel.\n• Experience with SOAR or with AI/LLM tools for security automation.\n• Experience with honeypots or deception tools.\n• Knowledge of cloud and container security (Docker, Kubernetes) and their logs.\n• Knowledge of common web vulnerabilities (OWASP Top 10) to detect web attacks.\n• Attack simulation tools such as Atomic Red Team or Caldera.",
     "salary": "Thỏa thuận",
     "posted_date": "4 days ago",
-    "posted_timestamp": 1796115478,
+    "posted_timestamp": 1796147815,
     "posted_date_display": "01/12/2026 (4 ngày trước)",
     "tags": [
       "DFIR"
     ],
     "track": "Security Engineering & Infrastructure",
-    "extracted_skills": [],
+    "extracted_skills": [
+      "Malware Analysis / Reverse Engineering",
+      "Incident Response",
+      "Kubernetes / K8s",
+      "Docker / Containers",
+      "OWASP Top 10",
+      "Python",
+      "Bash / Shell Scripting",
+      "SOAR / Playbooks",
+      "Detection as Code / Sigma",
+      "Penetration Testing",
+      "Active Directory Security"
+    ],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Lead / Manager"
+  },
+  {
+    "id": "vietnamworks_2137035",
+    "title": "DevOps Engineer",
+    "company": "Techcom Securities (Tcbs)",
+    "location": "Việt Nam",
+    "url": "https://www.vietnamworks.com/devops-engineer-1796038361552305577-2137035-jv",
+    "source": "VietnamWorks",
+    "raw_description": "About the job\nTechcom Securities (TCBS) đang tìm kiếm một số kỹ sư CloudOps, DevSecOps, DevOps để tham gia bộ phận CNTT của chúng tôi tại văn phòng Hà Nội. Đây là cơ hội để bạn trở thành một thành viên trong đội ngũ ngân hàng đầu tư sáng tạo và uy tín hàng đầu...\n- Cử nhân hoặc Thạc sĩ về CNTT & Công nghệ hoặc lĩnh vực liên quan\n- Kinh nghiệm làm việc với AWS và các dịch vụ như EC2, EKS, S3, RDS, Lambda, VPC, IAM, v.v.\n- Kiến thức về mạng, bảo mật, và quản lý hệ thống.\n- Kỹ năng lập trình hoặc scripting (Python, Bash,...",
+    "salary": "Thương lượng",
+    "posted_date": "2026-11-30T18:32:41+07:00",
+    "posted_timestamp": 1796063561,
+    "posted_date_display": "30/11/2026 (4 ngày trước)",
+    "tags": [
+      "devsecops",
+      "DevOps",
+      "Cloudops Methodologies",
+      "DevSecOps"
+    ],
+    "track": "Other / An toàn Thông tin Chung",
+    "extracted_skills": [
+      "AWS",
+      "Python",
+      "Bash / Shell Scripting"
+    ],
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Mid-Level"
@@ -827,19 +848,32 @@
     "location": "Ho Chi Minh City, Vietnam",
     "url": "https://vn.linkedin.com/jobs/view/devsecops-engineer-at-styl-solutions-pte-ltd-4496099845",
     "source": "LinkedIn",
-    "raw_description": "DevSecOps Engineer",
+    "raw_description": "About STYL Solutions\nRide on the wave of Industry 4.0! Join STYL Solutions in the forefront of using Fintech and IoT technologies for smart city/nation transformation. Headquartered in Singapore with an R&D center in Vietnam, STYL Solutions designs, develops, and supplies hardware, software, and integrated solutions for applications in payment, loyalty management, location tracking, self-service operation, telemetry. Our market segment coverage extends from financial services, retail, mass transit, education to social services markets in Singapore and South Asia Pacific.\nOur vision is to use Fintech and IoT to create smart and efficient cities that enhance Quality of Life through convenience and healthier living.\nJob Description\nWe are looking for a\nDevSecOps Engineer\nto help design, automate, and secure our cloud-based delivery platform.\nIn this role, you will work on cloud infrastructure, CI/CD automation, secure deployment practices, and developer enablement. You will collaborate closely with development, SRE, and cross-functional teams to improve deployment reliability, platform consistency, security, and engineering productivity.\nThis role is suitable for someone who enjoys building practical automation, improving delivery workflows, and helping teams release software faster and more safely.\nResponsibilities\nYour key responsibilities will include, but are not limited to:\nCloud Platform & Infrastructure\nDesign, build, and manage cloud infrastructure using Infrastructure-as-Code, reusable modules, and environment templates.\nEnsure consistent, scalable, secure, and cost-efficient across environments.\nAutomation & Release Engineering\nDesign, implement, and maintain CI/CD pipelines for automated build, test, deployment, and artifact promotion.\nStandardize release workflows and improve deployment reliability.\nBuild automation scripts and self-service capabilities to improve productivity and deployment efficiency.\nDevSecOps & Compliance\nIntegrate security controls into CI/CD pipelines, including SAST, DAST, and dependency scanning.\nManage secrets, access control, secure configuration, and compliance with internal/customer security policies.\nSupport continuous improvement of secure software delivery practices.\nCollaboration & Continuous Improvement\nWork with development, SRE, and cross-functional teams to improve operational readiness, scalability, observability, and maintainability.\nProvide practical recommendations and promote good DevOps and DevSecOps practices across teams.\nQualifications\nWe are looking for candidates who demonstrate:\nEducation & Experience\nBachelor’s degree in Computer Science, Information Technology, Engineering, or a related field; or equivalent practical experience.\nAt least 3 years of experience in DevOps, DevSecOps, platform engineering, cloud infrastructure, or related roles.\nRequired Technical Skills\nHands-on experience with AWS, Azure, or other cloud services, including compute, networking, storage, and security fundamentals.\nExperience with Infrastructure-as-Code tools such as Terraform, CloudFormation, or similar.\nExperience with CI/CD tools such as GitLab CI, or similar.\nGood scripting or programming skills using Python, Bash, PowerShell, or similar.\nExperience automating build, test, deployment, and operational workflows.\nFamiliarity with artifact repositories, deployment promotion, and release traceability.\nExperience with Docker and understanding of Kubernetes or container orchestration.\nUnderstanding of microservices and cloud-native deployment patterns.\nStrong Linux system administration and networking knowledge, including VPC, NAT, VPN, routing, DNS, firewall rules, and security groups.\nUnderstanding of DevSecOps practices, secure CI/CD, secrets management, access control, vulnerability scanning, and secure configuration.\nExposure to AI-assisted DevOps, AIOps, log analysis, automation assistants, or AI-based developer productivity tools.\nGood in English communication skills and ability to work with development, operations, security, and project teams.\nNice-to-have\nExperience with observability tools such as Prometheus, Grafana, ELK, CloudWatch, or similar.\nFamiliarity with SRE practices, high-availability systems, incident response, and post-incident review.\nExperience with cloud cost optimization, cloud governance, or regulated environments.\nSuccess in this role looks like\nCI/CD pipelines are stable, reliable, and adopted by development teams.\nInfrastructure is standardized, reproducible, and easier to manage.\nDeployments are automated with minimal manual intervention.\nDevelopment teams can build, test, and release applications with higher confidence.\nPlatform security, scalability, compliance, and operational readiness are continuously improved.\nBenefits\nSTYL Solutions will give you the favorable conditions you need to tackle difficult problems and learn cutting-edge technologies:\nAn international working environment with friendly and passionate colleagues\nOnsite opportunity to Japan, and Singapore for training and supporting customer\nMeaningful work with experienced & strong technical veterans\nFlat structure, simple processes & transparency\nIn addition to providing you with professional growth, STYL Solutions is also committed to taking care of our employees, personally. As a full-time employee, you are automatically enrolled in our benefits program, which includes:\nAttractive compensation, regular assessments, and salary reviews\nAnnual bonus and performance bonus\n19 paid days off per year\n100% salary & full social insurance during the probation period\nPremium health care insurance\nAnnual healthcare checkup\nWork equipment provided\nFree dinner, coffee, tea, and parking.\nSpecial celebration on 8/3, 1/6, Xmas, Tet holiday…\nOuting/team-building activities (trip, sport,…)\nIf you are ready to catapult your career to the next level, we will get you there. Please send all applications and CVs to our hiring team – hiring@styl.solutions. We look forward to working together and positioning STYL Solutions as an industry leader!",
     "salary": "Thỏa thuận",
-    "posted_date": "4 days ago",
-    "posted_timestamp": 1796086449,
-    "posted_date_display": "01/12/2026 (4 ngày trước)",
+    "posted_date": "5 days ago",
+    "posted_timestamp": 1796061415,
+    "posted_date_display": "30/11/2026 (5 ngày trước)",
     "tags": [
       "DevSecOps"
     ],
     "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [],
-    "extracted_certs": [],
+    "extracted_skills": [
+      "Incident Response",
+      "AWS",
+      "Azure",
+      "Kubernetes / K8s",
+      "Docker / Containers",
+      "Terraform (IaC)",
+      "CI/CD Pipelines",
+      "SAST / DAST",
+      "Python",
+      "Bash / Shell Scripting"
+    ],
+    "extracted_certs": [
+      "AWS Certified Security"
+    ],
     "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
+    "experience_years": "Lead / Manager"
   },
   {
     "id": "linkedin_4495916049",
@@ -848,17 +882,21 @@
     "location": "Ho Chi Minh City, Vietnam",
     "url": "https://vn.linkedin.com/jobs/view/cyber-security-engineer-middle-senior-at-vietunion-online-services-corporation-payoo-4495916049",
     "source": "LinkedIn",
-    "raw_description": "Cyber Security Engineer (Middle/Senior)",
+    "raw_description": "Payoo, One-Stop Payment\n– Một điểm đến cho mọi thanh toán, thuộc Công ty Cổ phần Dịch vụ Trực tuyến Cộng Đồng Việt (VietUnion), được đầu tư bởi Công ty Cổ phần Xây dựng Sài Gòn và NTT Data – Tập đoàn Công nghệ Thông tin hàng đầu Nhật Bản.\nVới hơn 15 năm kinh nghiệm trong lĩnh vực trung gian thanh toán, Payoo đã kết nối hơn 2.000 doanh nghiệp hàng đầu Việt Nam với hơn 100 ngân hàng, công ty tài chính và bảo hiểm. Thông qua các sản phẩm và dịch vụ do Payoo cung cấp, chỉ thông qua một kết nối duy nhất, doanh nghiệp có thể chấp nhận mọi hình thức thanh toán, mọi lúc và mọi nơi một cách an toàn và nhanh chóng. Dịch vụ thanh toán của Payoo giúp khách hàng thanh toán hơn 1.000 loại hóa đơn dịch vụ trên cả trực tuyến và trực tiếp tại hơn 25.000 điểm thanh toán có uy tín và quen thuộc phủ sóng tại 63 tỉnh thành trên toàn quốc.\nPosition:\nCyber Security Engineer (Middle/Senior)\nWorking Location:\nTòa nhà Harbour View Tower, Số 35 Nguyễn Huệ, Phường Sài Gòn, TP.HCM.\nMô tả công việc:\nGiám sát, phân tích và ứng phó sự cố an toàn thông tin hạ tầng hệ thống, mạng và ứng dụng.\nChủ động săn tìm các chiến dịch tấn công APT có khả năng ảnh hưởng đến hệ thống.\nPhối hợp hiệu quả với các bên liên quan khác để giải quyết các yêu cầu về an toàn bảo mật.\nHiệu chỉnh cấu hình kỹ thuật cho các giải pháp bảo mật nhằm tăng cường độ chính xác.\nNghiên cứu kỹ thuật tấn công mới, lỗ hổng mới của các nhóm APT.\nCác công việc khác theo yêu cầu của Quản lý trực tiếp/Trưởng bộ phận.\nYêu cầu công việc:\nTốt nghiệp Đại học/Cao đẳng các chuyên ngành An Toàn Thông Tin, Công Nghệ Thông Tin, hoặc các chuyên ngành liên quan khác.\nTối thiểu 4 năm kinh nghiệm trong công tác ứng phó sự cố an ninh mạng, đảm nhiệm vai trò phân tích ATTT Tier 2/3 tại SOC.\nHiểu biết sâu về các công cụ và giải pháp bảo mật (SIEM, EDR, Firewall, IDS/ÍP, DLP, WAF, PAM, Threat Intel, v.v.)\nCó kinh nghiệm nghiên cứu hoặc đối phó với các mối đe dọa APT.\nƯu tiên các ứng viên sở hữu một trong các chứng chỉ: OSCP, CCD (CyberDefenders), BTL1 (Security Blue Team), CDSA (HackTheBox) hoặc các chứng chỉ tương đương…\nCó tư duy phản biện tốt, khả năng phân tích và giải quyết vấn đề hiệu quả.\nKhả năng giao tiếp tốt và phối hợp liên phòng ban; có trách nhiệm trong công việc, tinh thần đồng đội cao.\nQuyền lợi:\nMức lương: Thỏa thuận.\nMôi trường fintech năng động, cập nhật nhiều công nghệ mới.\nĐánh giá công việc theo quý với mức thưởng kèm theo, lương tháng 13+.\nBảo hiểm sức khỏe toàn diện (có hỗ trợ cho người thân); bảo hiểm 24/24 và BHXH; khám sức khỏe định kỳ.\nDu lịch, teambuilding: ít nhất 2 lần/năm đi trong nước hoặc nước ngoài.\nHoạt động đào tạo: nhiều lớp đào tạo nâng cao chuyên môn, kỹ năng, cập nhật công nghệ...\nHỗ trợ học phí đào tạo theo đề xuất của nhân viên; trợ cấp chứng chỉ tiếng Anh hàng tháng.",
     "salary": "Thỏa thuận",
-    "posted_date": "4 days ago",
-    "posted_timestamp": 1796086449,
-    "posted_date_display": "01/12/2026 (4 ngày trước)",
+    "posted_date": "5 days ago",
+    "posted_timestamp": 1796061415,
+    "posted_date_display": "30/11/2026 (5 ngày trước)",
     "tags": [
       "Security Engineer"
     ],
     "track": "Security Engineering & Infrastructure",
-    "extracted_skills": [],
-    "extracted_certs": [],
+    "extracted_skills": [
+      "Incident Response"
+    ],
+    "extracted_certs": [
+      "OSCP / OSDF"
+    ],
     "english_level": "Not Specified",
     "experience_years": "Senior"
   },
@@ -871,9 +909,9 @@
     "source": "LinkedIn",
     "raw_description": "Base operates a large-scale, cloud-native business management platform, serving 12,000+ businesses and continuously evolving its technology infrastructure for the AI era.\nAs our platform grows, protecting our infrastructure, data, and internal systems becomes increasingly critical.\nAs a Senior Security Engineer (SecOps / Cloud Security), you will take ownership of building and strengthening Base‘s security operations and cloud infrastructure protection capabilities. You will design security monitoring and threat detection systems, secure our Google Cloud Platform (GCP) and Kubernetes environments, and lead incident response to ensure our systems remain resilient against evolving security threats.\nThis role goes beyond operating existing security tools. We are looking for an engineer who can build security capabilities from the ground up, identify weaknesses before they become incidents, and establish scalable security practices across our engineering organization.\nWHAT YOU DO\nBase builds a business management platform for Vietnamese companies, increasingly powered by AI. You will detect and respond to threats across our Google Cloud/GKE infrastructure and internal workplace, and help Base meet its security and data protection obligations.\nBuild Base‘s SOC from the ground up: define the operating model (scope, alert tiers, on-call, escalation to SRE and leadership), processes and KPIs (MTTD, MTTR, alert quality); decide what to build in-house and what to buy or outsource (MDR/MSSP).\nDesign and run the SIEM: onboard security log sources (GCP Cloud Audit Logs, VPC Flow Logs, Kubernetes audit logs, WAF/Cloud Armor, IdP/SSO, endpoints, CI/CD), normalize and retain them cost-effectively, building on our existing ELK/OpenObserve or a better-fitting platform.\nDetection engineering: write and maintain detection rules as code (Sigma or equivalent) mapped to MITRE ATT&CK, test them against simulated attacks, tune out false positives and track coverage.\nBuild SOAR and response automation: alert enrichment, triage, case management and automated containment (disable accounts, revoke keys, isolate workloads) with platforms such as Shuffle, Tines, Cortex XSOAR or TheHive, integrated with chat and ticketing.\nThreat intelligence and hunting: consume relevant threat intel feeds and IOCs; run regular threat hunts across cloud, Kubernetes and endpoint telemetry.\nManage cloud security posture: review GCP and GKE configuration against CIS Benchmarks and Security Command Center; track and close misconfigurations.\nOwn IAM policy: least privilege for people and service accounts, migration to Workload Identity, removal of static keys, periodic access reviews.\nSecure GKE at runtime: Pod Security Standards, NetworkPolicy, anomalous container behavior detection (Falco, Tetragon or similar).\nRun infrastructure vulnerability management: track CVEs for nodes, OS, images and open-source components; set remediation SLAs by severity and follow through to closure.\nRespond to security incidents: write playbooks, investigate, collect evidence, contain and recover; run tabletop exercises with SRE.\nProtect employee identities and endpoints: SSO/MFA, email security, device management, phishing awareness program.\nWHO YOU ARE\n5+ years in security, including at least 2 years in SOC, incident response or cloud security.\nHave built or significantly matured a SOC, SIEM or detection program, not only operated one.\nHands-on with at least one SIEM (Elastic Security, Splunk, Microsoft Sentinel, Google SecOps, Wazuh…) and one SOAR or response automation platform.\nStrong log analysis and fluent querying on at least one SIEM/log platform (Elasticsearch/Lucene, SQL, KQL, SPL…).\nHands-on experience with GCP or AWS security services: IAM, audit logs, KMS/Secret Manager, firewall/VPC.\nUnderstanding of Kubernetes security: RBAC, service accounts, pod security, network policy.\nSolid networking fundamentals: TCP/IP, DNS, TLS, firewalls, WAF, VPN.\nStrong Linux administration; scripting in Python or Bash to automate investigation and response.\nWorking knowledge of MITRE ATT&CK and the incident handling lifecycle (NIST SP 800-61 or equivalent).\nHave led security incidents or programs end to end and mentored other engineers.\nNice to have\nGoogle Professional Cloud Security Engineer, CKS, GCIH, GCIA, BTL1, OSCP.\nExperience with EDR/XDR and open-source SOC tooling (TheHive, MISP, Velociraptor, OpenCTI).\nProtected a multi-tenant SaaS holding personal data.\nWHAT YOU CAN GET\nBuild at Scale\nWork on security challenges within a large-scale, cloud-native SaaS platform serving 12,000+ businesses.\nTake ownership of building and shaping Base‘s Security Operations and Cloud Security capabilities.\nWork directly with SRE, Platform, and Product Engineering teams on real infrastructure and security challenges.\nAccelerate Your Career\nExpand your expertise across Cloud Security, Security Operations, Detection Engineering, and Incident Response.\nDevelop architectural thinking and technical ownership in a growing technology organization.Have opportunities to shape security standards, engineering practices, and long-term security strategy.\nHave opportunities to shape security standards, engineering practices, and long-term security strategy.\nCompensation & Benefits\nCompetitive compensation based on experience and technical capabilities.\nPerformance-based rewards and company benefits.\nOpportunities for continuous learning, professional development, and technical certifications.\nGET READY TO BE OUR SENIOR SECURITY ENGINEER\nIf you are passionate about building reliable systems, solving complex infrastructure challenges and improving the engineering foundations behind large-scale products, we would love to hear from you.\nHiring Process:\nRound 1: Technical Interview\n- Deep dive into your technical expertise, system design, infrastructure experience and problem-solving capabilities with the Engineering team.\nRound 2: Final Interview\n- Discussion with CEO about technical ownership, leadership capabilities and your potential contribution to Base.",
     "salary": "Thỏa thuận",
-    "posted_date": "4 days ago",
-    "posted_timestamp": 1796086449,
-    "posted_date_display": "01/12/2026 (4 ngày trước)",
+    "posted_date": "5 days ago",
+    "posted_timestamp": 1796061415,
+    "posted_date_display": "30/11/2026 (5 ngày trước)",
     "tags": [
       "Cloud Security"
     ],
@@ -909,9 +947,9 @@
     "source": "LinkedIn",
     "raw_description": "Responsibilities:\nIT Governance Framework\nDevelop and maintain IT governance policies, standards, and procedures aligned with:\nBank strategy\nRegulatory requirements (e.g., SBV, Basel, local banking laws)\nImplement frameworks such as:\nCOBIT (IT Governance)\nISO 27001 (Information Security)\nITIL (Service Management)\nEnsure alignment between IT and business goals\nRegulatory Compliance\nEnsure compliance with:\nCentral bank regulations (e.g., State Bank of Vietnam or equivalent)\nData protection laws (e.g., PDPA/GDPR)\nInternal audit and external regulatory requirements\nPrepare compliance reports for regulators and executive leadership\nLiaise with regulators, auditors, and compliance bodies\nIT Risk Management\nIdentify, assess, and monitor IT risks:\nCybersecurity risks\nData privacy risks\nSystem and operational risks\nDefine and enforce risk mitigation controls\nMaintain IT risk registers and reporting dashboards\nAudit & Assurance\nManage IT audits (internal & external)\nTrack audit findings and ensure timely remediation\nPerform regular control testing and compliance reviews\nSupport certification processes (ISO, SOC, etc.)\nPolicy & Control Management\nDevelop and enforce IT policies:\nAccess control\nChange management\nData governance\nEnsure policies are continuously updated and communicated\nStakeholder Management\nCollaborate with:\nIT teams (Infrastructure, Security, Application)\nRisk Management, Legal, Compliance\nInternal Audit\nProvide advisory on IT compliance matters to business units\nQualifications & Experience:\nEducation\nBachelor’s or Master’s degree in:\nInformation Technology\nComputer Science\nInformation Security\nor related fields\nExperience\n7–10+ years in: IT Governance / IT Risk / IT Compliance\nBanking or financial services environment\nExperience working with regulators and audits is required\nCertifications (Preferred)\nCISA (Certified Information Systems Auditor)\nCISM or CISSP (Information Security)\nCGEIT (IT Governance)\nISO 27001 Lead Implementer / Auditor\nTechnical Skills\nKnowledge of:\nIT governance frameworks (COBIT, ITIL)\nRisk management methodologies\nCybersecurity principles\nUnderstanding of banking systems and digital platforms",
     "salary": "Thỏa thuận",
-    "posted_date": "4 days ago",
-    "posted_timestamp": 1796086449,
-    "posted_date_display": "01/12/2026 (4 ngày trước)",
+    "posted_date": "5 days ago",
+    "posted_timestamp": 1796061415,
+    "posted_date_display": "30/11/2026 (5 ngày trước)",
     "tags": [
       "Information Security GRC"
     ],
@@ -937,9 +975,9 @@
     "source": "LinkedIn",
     "raw_description": "Key Responsibilities\nInformation Security Governance, Policies & Framework\nLead the review of existing information security policies, standards, and procedures at Cake to ensure alignment with The Group’s governance frameworks and applicable regulatory requirements.\nIdentify governance and policy gaps, determine which documents should be adopted, newly developed, or revised, and establish prioritized implementation roadmaps. Assign responsibilities and monitor progress toward policy issuance and implementation.\nEstablish and maintain the Information Security Risk Management Framework, including risk assessment methodologies, risk appetite, risk tolerance, risk classification criteria, and escalation mechanisms.\n2. Independent Risk Assessment & Compliance Oversight (Second Line of Defense)\nDevelop risk-based assessment and compliance monitoring plans, including periodic reviews, assessments triggered by material changes, and ad hoc assessments.\nLead, review, and independently challenge risk assessment results covering information systems, applications, infrastructure, processes, third-party integrations, and technology operations.\nOversee compliance assessments against established information security policies, standards, and procedures, ensuring appropriate supporting evidence is obtained and reviewed.\nMonitor the Risk Register, identified findings, remediation plans, and residual risks, and recommend escalation when remediation actions are overdue or risks exceed approved tolerance levels.\n3. Oversight of Information Security Initiatives & Programs\nRepresent the Second Line of Defense in information security initiatives, solutions, and programs led by IT and IT Security teams (First Line of Defense).\nEstablish risk management and compliance requirements to be addressed at key stages of solution design, testing, implementation, and ongoing operations.\nIndependently challenge identified control gaps, review supporting evidence of compliance, and assess residual risks. Recommend remediation measures or escalate matters for formal risk acceptance in accordance with delegated authorities.\n4. Security Exception & Operational Risk Governance\nDesign and establish governance procedures for receiving, reviewing, and approving information security exception requests in accordance with delegated approval authorities, including Internet access, system connectivity, privileged access, and similar information security requirements.\nDefine risk assessment criteria, compensating controls, validity periods, approval conditions, and periodic review mechanisms for security exceptions.\nMonitor compliance with approved exception conditions and report material, overdue, or non-compliant exceptions to the appropriate management levels.\n5. Group Coordination & Risk Reporting\nServe as the primary point of contact for the group on information security risk governance matters, including independent risk assessments and compliance reviews, within the assigned scope of responsibility.\nCoordinate the provision of relevant documentation and supporting evidence, clarify assessment findings, and monitor remediation plans implemented by responsible business and technology units.\nDevelop and deliver periodic and ad hoc information security risk reports to senior management, covering risk exposure, compliance status, KRIs, security exceptions, significant findings, remediation actions, and matters requiring management approval.\nCoordinate, guide, and develop the capabilities of the Information Risk team.\nPerform other duties and responsibilities as assigned by the Line Manager, commensurate with the scope, nature, and level of the position, and in support of departmental and organizational objectives.\nRequirements:\nBachelor's degree in Information Security, Information Technology, Risk Management, or a related field.\nMinimum 6 years of relevant experience in Information Security, IT Risk, Technology Risk, or IT Governance, preferably within the banking or financial services industry.\nProven experience in developing and maintaining information security policies, standards, risk management frameworks, compliance assessment programs, and coordinating cross-functional stakeholders.\nStrong understanding of the Three Lines Model and relevant frameworks, including ISO/IEC 27001, NIST Cybersecurity Framework (CSF), and COBIT, as well as risk management principles and regulatory requirements relating to information security and data protection in the banking sector.\nGood understanding of technology architecture and common security controls, including Cloud Security, Identity and Access Management (IAM), Network Security, Security Information and Event Management (SIEM), Security Operations Centers (SOC), Data Loss Prevention (DLP), Endpoint Security, and Vulnerability Management, with the ability to independently assess and challenge technical solutions from a risk management perspective.\nStrong planning, leadership, stakeholder communication, and management reporting skills, with the ability to present risk insights and recommendations that support informed decision-making.\nProfessional certifications such as CISM, CRISC, CISSP, CISA, or ISO 27001 Lead Auditor are highly preferred.\nOur Benefits\nCompetitive compensation includes a 13th-month wage and up to 3 months of performance-based bonus.\nLaptops and other needed devices are currently supplied to all employees.\nBE Corp budget is allocated for using services such as transportation, food, and passenger car bookings in Be application.\nAnnual health checks and premium medical healthcare (PTI) after probation.\n15 days of annual leave are applied for the entire employees.\nCompany trips, team-building activities, and happy hour events are organized on a quarterly or annual basis.",
     "salary": "Thỏa thuận",
-    "posted_date": "4 days ago",
-    "posted_timestamp": 1796086449,
-    "posted_date_display": "01/12/2026 (4 ngày trước)",
+    "posted_date": "5 days ago",
+    "posted_timestamp": 1796061415,
+    "posted_date_display": "30/11/2026 (5 ngày trước)",
     "tags": [
       "Information Security GRC"
     ],
@@ -964,47 +1002,44 @@
     "location": "Hanoi Capital Region",
     "url": "https://vn.linkedin.com/jobs/view/h%C3%A0-n%E1%BB%99i-cv-cvc-cvcc-tu%C3%A2n-th%E1%BB%A7-an-ninh-th%C3%B4ng-tin-grc-at-lpbank-4495682581",
     "source": "LinkedIn",
-    "raw_description": "[Hà Nội] CV/CVC/CVCC Tuân Thủ An Ninh Thông Tin (GRC)",
+    "raw_description": "MÔ TẢ CÔNG VIỆC\nTư vấn, xây dựng chính sách ATTT nhằm đảm bảo các hệ thống, chính sách CNTT tuân thủ các quy trình quy định của ngành cũng như của pháp luật hiện hành.\nThiết lập, chuẩn hóa, ban hành, triển khai, cập nhật và quản lý các văn bản chính sách, quy định, tiêu chuẩn, quy trình, hướng dẫn ATTT tuân theo yêu cầu của NHNN, ISO 27001, PCI DSS,...\nXây dựng, triển khai và duy trì hệ thống Quản lý an ninh thông tin (ISMS); tiêu chuẩn PCI DSS; tiêu chuẩn Swift CSP\nXây dựng tài liệu và thực hiện đào tạo ATTT hướng đối tượng và toàn hàng.\nThực hiện đánh giá tuân thủ và rủi ro ATTT định kỳ hoặc đột xuất.\nThực hiện tư vấn ATTT cho dự án, đánh giá, thẩm định hồ sơ thiết kế hệ thống thông tin.\nThực hiện triển khai và quản trị hệ thống DLP.\nNghiên cứu các khung rủi ro ATTT và thực hiện triển khai áp dụng cho tổ chức.\nThực hiện các nhiệm vụ theo phân công của cấp quản lý.\nYÊU CẦU CÔNG VIỆC\nTốt nghiệp Đại học chính quy trở lên chuyên ngành: An ninh thông tin, Công nghệ thông tin hoặc chuyên ngành khác nhưng có kiến thức, kinh nghiệm về lĩnh vực rủi ro, kiểm toán công nghệ thông tin.Có hiểu biết về quy trình, hệ thống thông tin hoặc hiểu biết cơ bản về an toàn thông tin và có đam mê định hướng về lĩnh vực quản trị, rủi ro và tuân thủ An toàn thông tin.\nCó kỹ năng giao tiếp, thuyết trình, đàm phán, giải quyết vấn đề tốt.\nCó hiểu biết về ISO 27001; PCIDSS; ITIL; COBIT; Nghị định 13; Thông tư 09…hoặc hiểu biết về các giải pháp bảo mật là một lợi thế.\nƯu tiên ứng viên có các chứng chỉ Auditor liên quan tới CNTT hoặc các chứng chỉ về bảo mật thông tin\nHƯỚNG DẪN NỘP HỒ SƠ\nĐặt tên file Đơn đăng ký ứng tuyển như sau: Đia điểm - Vị trí - Họ và tên\nYêu cầu: Hồ sơ hợp lệ là hồ sơ theo mẫu của Ngân hàng, định dạng file excel và đặt tên file theo đúng hướng dẫn trên.\nLPBank có quyền từ chối tuyển dụng đối với các ứng viên nộp hồ sơ không theo quy định của LPBank hoặc ứng viên khai thông tin không chính xác.",
     "salary": "Thỏa thuận",
-    "posted_date": "4 days ago",
-    "posted_timestamp": 1796086449,
-    "posted_date_display": "01/12/2026 (4 ngày trước)",
+    "posted_date": "5 days ago",
+    "posted_timestamp": 1796061415,
+    "posted_date_display": "30/11/2026 (5 ngày trước)",
     "tags": [
       "Information Security GRC"
     ],
     "track": "GRC & Compliance / IT Auditor",
-    "extracted_skills": [],
+    "extracted_skills": [
+      "ISO 27001",
+      "PCI-DSS",
+      "VN Regulations (TT09/TT75/NĐ13)"
+    ],
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Mid-Level"
   },
   {
-    "id": "vietnamworks_2137035",
-    "title": "DevOps Engineer",
-    "company": "Techcom Securities (Tcbs)",
-    "location": "Việt Nam",
-    "url": "https://www.vietnamworks.com/devops-engineer-1796038361552305577-2137035-jv",
-    "source": "VietnamWorks",
-    "raw_description": "About the job\nTechcom Securities (TCBS) đang tìm kiếm một số kỹ sư CloudOps, DevSecOps, DevOps để tham gia bộ phận CNTT của chúng tôi tại văn phòng Hà Nội. Đây là cơ hội để bạn trở thành một thành viên trong đội ngũ ngân hàng đầu tư sáng tạo và uy tín hàng đầu...\n- Cử nhân hoặc Thạc sĩ về CNTT & Công nghệ hoặc lĩnh vực liên quan\n- Kinh nghiệm làm việc với AWS và các dịch vụ như EC2, EKS, S3, RDS, Lambda, VPC, IAM, v.v.\n- Kiến thức về mạng, bảo mật, và quản lý hệ thống.\n- Kỹ năng lập trình hoặc scripting (Python, Bash,...",
-    "salary": "Thương lượng",
-    "posted_date": "2026-11-30T18:32:41+07:00",
-    "posted_timestamp": 1796063561,
-    "posted_date_display": "30/11/2026 (4 ngày trước)",
+    "id": "linkedin_4496315601",
+    "title": "[HN/HCM] Senior Security Engineer (DevSecOps & Application Security) | Flexible Onboarding",
+    "company": "Base Careers",
+    "location": "Hanoi, Hanoi, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/hn-hcm-senior-security-engineer-devsecops-application-security-flexible-onboarding-at-base-careers-4496315601",
+    "source": "LinkedIn",
+    "raw_description": "[HN/HCM] Senior Security Engineer (DevSecOps & Application Security) | Flexible Onboarding",
+    "salary": "Thỏa thuận",
+    "posted_date": "5 days ago",
+    "posted_timestamp": 1796061415,
+    "posted_date_display": "30/11/2026 (5 ngày trước)",
     "tags": [
-      "devsecops",
-      "DevOps",
-      "Cloudops Methodologies",
       "DevSecOps"
     ],
-    "track": "Other / An toàn Thông tin Chung",
-    "extracted_skills": [
-      "AWS",
-      "Python",
-      "Bash / Shell Scripting"
-    ],
+    "track": "Cloud Security / DevSecOps",
+    "extracted_skills": [],
     "extracted_certs": [],
     "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
+    "experience_years": "Senior"
   },
   {
     "id": "vietnamworks_2136665",
@@ -1017,7 +1052,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-11-30T15:21:41+07:00",
     "posted_timestamp": 1796052101,
-    "posted_date_display": "30/11/2026",
+    "posted_date_display": "30/11/2026 (5 ngày trước)",
     "tags": [
       "an toan thong tin",
       "Manufacturing Systems",
@@ -1066,7 +1101,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-11-30T13:29:14+07:00",
     "posted_timestamp": 1796045354,
-    "posted_date_display": "30/11/2026 (4 ngày trước)",
+    "posted_date_display": "30/11/2026 (5 ngày trước)",
     "tags": [
       "security engineer",
       "Electronic Embedded System Design",
@@ -1080,39 +1115,73 @@
     "experience_years": "Senior"
   },
   {
-    "id": "linkedin_4496315601",
-    "title": "[HN/HCM] Senior Security Engineer (DevSecOps & Application Security) | Flexible Onboarding",
-    "company": "Base Careers",
-    "location": "Hanoi, Hanoi, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/hn-hcm-senior-security-engineer-devsecops-application-security-flexible-onboarding-at-base-careers-4496315601",
+    "id": "linkedin_4495061798",
+    "title": "DevSecOps Engineer (Mid/Senior)",
+    "company": "Hello Health Group",
+    "location": "Ho Chi Minh City Metropolitan Area",
+    "url": "https://vn.linkedin.com/jobs/view/devsecops-engineer-mid-senior-at-hello-health-group-4495061798",
     "source": "LinkedIn",
-    "raw_description": "Mô tả công việc\nBase.vn is an AI-powered Enterprise Management Platform\n, founded in August 2016, and one of Vietnam‘s pioneering B2B SaaS companies.\nWe build a comprehensive platform that helps businesses streamline operations, improve productivity, and scale through technology. Today, Base supports over\n12,000 businesses\nand serves more than\n60 million pageviews every month\n.\nAs our platform evolves across a mature core system and a new generation of microservices, security is becoming a fundamental part of how we design, build, and operate software.\nWe are looking for a\nSenior Security Engineer\nto strengthen our application security and DevSecOps capabilities, embedding security throughout the software development lifecycle while enabling engineering teams to move fast and build with confidence.\nThis is not a traditional security operations role. You will work closely with Software Engineers, DevOps, and Product teams to identify risks, engineer practical security solutions, and establish security standards across our engineering ecosystem.\nWhat You Do\nBase runs a mature core platform alongside a new generation of microservices, all shipped through automated CI/CD pipelines onto our cloud-native infrastructure. You will build security into that whole lifecycle, from feature design to what runs in production, in a way developers want to use rather than work around.\nThreat-model new features and services, focusing on SaaS-specific risks: tenant data isolation, multi-level authorization, file upload/viewing, SSO/OAuth, public APIs and webhooks.\nBuild security into CI/CD: SAST (e.g. Semgrep), SCA for Composer and npm, secret scanning (e.g. gitleaks), IaC and Kubernetes manifest scanning, container image scanning; gate by severity without slowing pipelines down.\nSecure the software supply chain: harden shared base images, SBOMs, image signing, admission policy on GKE (Kyverno, Gatekeeper or Binary Authorization).\nManage secrets: move secrets out of repos and config into Secret Manager/External Secrets; coordinate rotation after exposure.\nTest application security: security code review for high-risk changes, manual web/API/mobile pentesting, DAST (Burp Suite, OWASP ZAP); run a vulnerability disclosure or bug bounty channel.\nPartner with developers on remediation: concrete fix guidance, secure coding guidelines for the languages we use, OWASP Top 10 training, a security champions network across teams.\nTrack vulnerabilities in the frameworks and libraries we use; assess real-world impact and coordinate patching.\nWho You Are\n5+ years in software development or application security, including at least 2 years in AppSec; comfortable reading and reviewing application code in common web languages.\nDeep knowledge of the OWASP Top 10 and OWASP API Security Top 10; able to exploit and explain broken access control/IDOR, SQL injection, XSS, SSRF, deserialization, file upload flaws and authentication/session bugs.\nExperience configuring CI/CD pipelines and Docker; understand Kubernetes at the application deployment level.\nHave integrated at least one SAST, SCA or secret scanning tool into a real pipeline.\nCommunicate well with developers: explain risk in terms of concrete impact and propose practical fixes.\nHave owned an AppSec or DevSecOps program end to end and mentored developers or other engineers.\nNice to have\nOSWE, BSCP, OSCP, GWAPT, CKS.\nCVEs or bug bounty track record.\nWriting custom Semgrep/CodeQL rules; experience with SLSA, Sigstore.\nDeep understanding of OAuth 2.0/OIDC/SAML; Android/iOS mobile pentesting.\nAppSec for a multi-tenant SaaS or systems handling HR or financial data.\nWhat You Can Get\nBuild at Scale\nWork on a large-scale B2B SaaS platform serving 12,000+ businesses and 60+ million pageviews every month.\nSolve real-world security challenges across a mature core platform and a growing microservices ecosystem.\nHave direct ownership and influence over application security architecture, DevSecOps practices, and engineering security standards.\nBuild security solutions that directly impact the reliability, resilience, and trustworthiness of products used by thousands of businesses.\nAccelerate Your Career\nExpand your expertise across Application Security, DevSecOps, Cloud Security, and modern software architecture.\nWork alongside experienced Software Engineers, Platform Engineers, and Product teams in a highly technical environment.\nTake ownership of security initiatives from strategy and architecture to hands-on implementation.\nGrow into a technical leadership role, shaping security engineering practices and developing security capabilities across the organization.\nCompensation & Benefits\nCompetitive compensation based on experience and demonstrated capabilities.\nPerformance-based rewards and opportunities for long-term career growth.\nAccess to learning resources, technical training, and professional certification opportunities.\nA collaborative engineering environment that values ownership, continuous learning, and meaningful impact.\nGET READY TO BE OUR SENIOR SECURITY ENGINEER\nLet‘s build a more secure foundation for the next generation of enterprise software.\nHiring Process\nRound 1: Technical Interview - Deep dive into your technical expertise\nRound 2: Final Interview - Discussion with CEO about technical ownership, leadership capabilities and your potential contribution to Base.",
+    "raw_description": "DevSecOps Engineer (Mid/Senior)",
     "salary": "Thỏa thuận",
-    "posted_date": "5 days ago",
-    "posted_timestamp": 1796029078,
-    "posted_date_display": "30/11/2026 (5 ngày trước)",
+    "posted_date": "1 week ago",
+    "posted_timestamp": 1795888615,
+    "posted_date_display": "28/11/2026 (1 tuần trước)",
     "tags": [
-      "Application Security"
+      "DevSecOps"
     ],
     "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [
-      "Kubernetes / K8s",
-      "Docker / Containers",
-      "Terraform (IaC)",
-      "CI/CD Pipelines",
-      "SAST / DAST",
-      "Burp Suite Pro",
-      "OWASP Top 10",
-      "REST API Integration",
-      "Security Architecture"
-    ],
-    "extracted_certs": [
-      "CKA / CKS",
-      "OSCP / OSDF",
-      "BSCP (Burp Suite)"
-    ],
+    "extracted_skills": [],
+    "extracted_certs": [],
     "english_level": "Not Specified",
-    "experience_years": "Lead / Manager"
+    "experience_years": "Senior"
+  },
+  {
+    "id": "linkedin_4493616642",
+    "title": "Senior Defence Security Engineer",
+    "company": "Timo Digital Bank by BVBank",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/senior-defence-security-engineer-at-timo-digital-bank-by-bvbank-4493616642",
+    "source": "LinkedIn",
+    "raw_description": "We’re looking for a Senior Cyber Defense Engineer to strengthen cyber defense across Timo and Kredivo Group. This is a hands-on role covering threat detection, incident response, endpoint and network security, vulnerability management, threat hunting, and security automation.\nYou’ll work closely with Kredivo Group’s regional Cyber Defense team and Timo’s local IT and Engineering teams to protect our banking platform and customers.\nResponsibility\n• Monitor, investigate, and respond to security alerts and incidents\n• Manage security controls including\nEDR, SIEM, WAF, IDS/IPS, DLP, and firewalls\n• Drive vulnerability assessment, patch management, and remediation\n• Implement\nCIS security hardening\nacross endpoints, servers, networks, containers, and cloud environments\n• Conduct threat hunting and investigate suspicious activities and IOCs\n• Improve threat detection rules using threat intelligence and emerging attack techniques\n• Automate repetitive security operations and workflows\n• Support security reviews and regulatory requirements such as\nPCI DSS, ISO 27001, SBV, and MPS\nQualification\n• 4+ years of Information Security experience, with hands-on experience in at least two areas: SOC, Cyber Defense, Incident Response, Threat Hunting, Threat Intelligence, or Vulnerability Management\n• Strong hands-on knowledge of\nWAF, CDN, Firewall, SIEM, EDR, and Cloud Security\n• Solid understanding of network, Windows/Linux, VM, container, and cloud security\n• Experience with vulnerability and patch management and CIS hardening\n• Knowledge of modern attack techniques such as\nMITRE ATT&CK\n• Professional working English for regional collaboration\n• Strong ownership and ability to stay calm during security incidents\n• Security certifications such as Security+, CySA+, CHFI, GIAC, or Cloud Security certifications\n• Experience in\nFintech, Banking, or other regulated industries\nis a strong plus\n•\nEfficiency in English communication",
+    "salary": "Thỏa thuận",
+    "posted_date": "1 week ago",
+    "posted_timestamp": 1795888615,
+    "posted_date_display": "28/11/2026 (1 tuần trước)",
+    "tags": [
+      "Security Engineer"
+    ],
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [
+      "Incident Response",
+      "Docker / Containers",
+      "ISO 27001",
+      "PCI-DSS",
+      "VN Regulations (TT09/TT75/NĐ13)"
+    ],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
+  },
+  {
+    "id": "linkedin_4494996290",
+    "title": "Senior IT Risk",
+    "company": "MISA CAREERS",
+    "location": "Hanoi Capital Region",
+    "url": "https://vn.linkedin.com/jobs/view/senior-it-risk-at-misa-careers-4494996290",
+    "source": "LinkedIn",
+    "raw_description": "Senior IT Risk",
+    "salary": "Thỏa thuận",
+    "posted_date": "1 week ago",
+    "posted_timestamp": 1795888615,
+    "posted_date_display": "28/11/2026 (1 tuần trước)",
+    "tags": [
+      "Information Security GRC"
+    ],
+    "track": "Other / An toàn Thông tin Chung",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
   },
   {
     "id": "linkedin_4495308632",
@@ -1140,48 +1209,6 @@
     "experience_years": "Lead / Manager"
   },
   {
-    "id": "linkedin_4495061798",
-    "title": "DevSecOps Engineer (Mid/Senior)",
-    "company": "Hello Health Group",
-    "location": "Ho Chi Minh City Metropolitan Area",
-    "url": "https://vn.linkedin.com/jobs/view/devsecops-engineer-mid-senior-at-hello-health-group-4495061798",
-    "source": "LinkedIn",
-    "raw_description": "DevSecOps Engineer (Mid/Senior)",
-    "salary": "Thỏa thuận",
-    "posted_date": "1 week ago",
-    "posted_timestamp": 1795827249,
-    "posted_date_display": "28/11/2026 (1 tuần trước)",
-    "tags": [
-      "DevSecOps"
-    ],
-    "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
-  },
-  {
-    "id": "linkedin_4493616642",
-    "title": "Senior Defence Security Engineer",
-    "company": "Timo Digital Bank by BVBank",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/senior-defence-security-engineer-at-timo-digital-bank-by-bvbank-4493616642",
-    "source": "LinkedIn",
-    "raw_description": "Senior Defence Security Engineer",
-    "salary": "Thỏa thuận",
-    "posted_date": "1 week ago",
-    "posted_timestamp": 1795827249,
-    "posted_date_display": "28/11/2026 (1 tuần trước)",
-    "tags": [
-      "Security Engineer"
-    ],
-    "track": "Security Engineering & Infrastructure",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
-  },
-  {
     "id": "linkedin_4495064817",
     "title": "Cyber Security Architect",
     "company": "Noventiq Vietnam",
@@ -1201,67 +1228,6 @@
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Mid-Level"
-  },
-  {
-    "id": "linkedin_4492887543",
-    "title": "Senior Cloud Security Engineer",
-    "company": "Miyagami",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/senior-cloud-security-engineer-at-miyagami-4492887543",
-    "source": "LinkedIn",
-    "raw_description": "About this role\nYou’ll secure our clients’ cloud environments, from identity and network design to the pipelines that deploy into them. Some weeks you’ll harden a client’s AWS or Azure estate as part of our security services; other times you’ll be embedded in a client’s platform team. The goal is the same: make the secure way to build and ship also the easiest one.\nWhat you’ll do\nReview and harden AWS, Azure and GCP environments against CIS Benchmarks and the client’s own policies.\nDesign and enforce least-privilege IAM, workload identity instead of long-lived keys, and secrets storage and rotation.\nWrite and review infrastructure as code (Terraform, Pulumi or CloudFormation), with policy-as-code guardrails so misconfigurations fail the build.\nAdd container, dependency, secret and IaC scanning to CI/CD pipelines, and filter results down to what is actually exploitable.\nHarden Kubernetes and container platforms: network policies, admission control, image baselines and an upgrade path.\nRun cloud security posture management and track findings through to closure.\nProduce evidence for ISO 27001, SOC 2, PCI DSS, NIS2 or DORA audits as a by-product of the platform, not as a separate project.\nLead incident response for cloud security events, and own the cloud security architecture decisions for each client.\nRequirements\nWhat you bring\nGood command of English (\nequivalent to\nIELTS 6.5 & above) is must requirement\n7+ years in cloud, DevOps, SRE or platform engineering, including at least 3 years focused on security.\nIn-depth experience with at least one of AWS, Azure or GCP, including IAM, networking and logging.\nCloud network security: VPC/VNet design, private endpoints, security groups, cloud firewalls and WAF.\nCloud-native threat detection and logging, such as CloudTrail and GuardDuty, Microsoft Defender for Cloud, or Google Security Command Center.\nStrong infrastructure as code with Terraform, Pulumi or CloudFormation.\nCI/CD experience with GitHub Actions, GitLab CI or Azure DevOps, and scanners such as Trivy, Checkov, Semgrep, Snyk or Gitleaks.\nDocker and Kubernetes in production, including RBAC and network policies.\nSecrets management with tools such as HashiCorp Vault, AWS Secrets Manager or Azure Key Vault, and KMS key management.\nScripting in Python, Bash or Go.\nNice to have\nAWS Security Specialty, Azure Security Engineer (AZ-500), Google Professional Cloud Security Engineer or CKS.\nPolicy-as-code tools such as OPA, Conftest or Kyverno, and signing tools such as cosign or Sigstore.\nA CSPM platform such as Wiz, Prisma Cloud or Microsoft Defender for Cloud.\nExperience working where controls had to pass an external audit.",
-    "salary": "Thỏa thuận",
-    "posted_date": "1 week ago",
-    "posted_timestamp": 1795827249,
-    "posted_date_display": "28/11/2026 (1 tuần trước)",
-    "tags": [
-      "Cloud Security"
-    ],
-    "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [
-      "Incident Response",
-      "AWS",
-      "Azure",
-      "GCP",
-      "Kubernetes / K8s",
-      "Docker / Containers",
-      "Terraform (IaC)",
-      "CI/CD Pipelines",
-      "SonarQube / Snyk",
-      "Python",
-      "Golang",
-      "Bash / Shell Scripting",
-      "ISO 27001",
-      "PCI-DSS",
-      "Security Architecture"
-    ],
-    "extracted_certs": [
-      "AWS Certified Security",
-      "CKA / CKS"
-    ],
-    "english_level": "Fluent / Advanced",
-    "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4494996290",
-    "title": "Senior IT Risk",
-    "company": "MISA CAREERS",
-    "location": "Hanoi Capital Region",
-    "url": "https://vn.linkedin.com/jobs/view/senior-it-risk-at-misa-careers-4494996290",
-    "source": "LinkedIn",
-    "raw_description": "Senior IT Risk",
-    "salary": "Thỏa thuận",
-    "posted_date": "1 week ago",
-    "posted_timestamp": 1795827249,
-    "posted_date_display": "28/11/2026 (1 tuần trước)",
-    "tags": [
-      "Information Security GRC"
-    ],
-    "track": "Other / An toàn Thông tin Chung",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
   },
   {
     "id": "linkedin_4495303049",
@@ -1307,7 +1273,7 @@
     "salary": "Tới 30tr ₫/tháng",
     "posted_date": "2026-11-27T17:55:17+07:00",
     "posted_timestamp": 1795802117,
-    "posted_date_display": "27/11/2026 (7 ngày trước)",
+    "posted_date_display": "27/11/2026",
     "tags": [
       "an toan thong tin",
       "IT Management",
@@ -1331,7 +1297,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-11-27T14:44:14+07:00",
     "posted_timestamp": 1795790654,
-    "posted_date_display": "27/11/2026 (7 ngày trước)",
+    "posted_date_display": "27/11/2026",
     "tags": [
       "an toan thong tin",
       "Penetration Testing",
@@ -1357,7 +1323,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-11-27T11:28:40+07:00",
     "posted_timestamp": 1795778920,
-    "posted_date_display": "27/11/2026 (7 ngày trước)",
+    "posted_date_display": "27/11/2026",
     "tags": [
       "an toan thong tin",
       "Security Infrastructure",
@@ -1873,6 +1839,267 @@
     "experience_years": "Senior"
   },
   {
+    "id": "linkedin_4492887543",
+    "title": "Senior Cloud Security Engineer",
+    "company": "Miyagami",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/senior-cloud-security-engineer-at-miyagami-4492887543",
+    "source": "LinkedIn",
+    "raw_description": "About this role\nYou’ll secure our clients’ cloud environments, from identity and network design to the pipelines that deploy into them. Some weeks you’ll harden a client’s AWS or Azure estate as part of our security services; other times you’ll be embedded in a client’s platform team. The goal is the same: make the secure way to build and ship also the easiest one.\nWhat you’ll do\nReview and harden AWS, Azure and GCP environments against CIS Benchmarks and the client’s own policies.\nDesign and enforce least-privilege IAM, workload identity instead of long-lived keys, and secrets storage and rotation.\nWrite and review infrastructure as code (Terraform, Pulumi or CloudFormation), with policy-as-code guardrails so misconfigurations fail the build.\nAdd container, dependency, secret and IaC scanning to CI/CD pipelines, and filter results down to what is actually exploitable.\nHarden Kubernetes and container platforms: network policies, admission control, image baselines and an upgrade path.\nRun cloud security posture management and track findings through to closure.\nProduce evidence for ISO 27001, SOC 2, PCI DSS, NIS2 or DORA audits as a by-product of the platform, not as a separate project.\nLead incident response for cloud security events, and own the cloud security architecture decisions for each client.\nRequirements\nWhat you bring\nGood command of English (\nequivalent to\nIELTS 6.5 & above) is must requirement\n7+ years in cloud, DevOps, SRE or platform engineering, including at least 3 years focused on security.\nIn-depth experience with at least one of AWS, Azure or GCP, including IAM, networking and logging.\nCloud network security: VPC/VNet design, private endpoints, security groups, cloud firewalls and WAF.\nCloud-native threat detection and logging, such as CloudTrail and GuardDuty, Microsoft Defender for Cloud, or Google Security Command Center.\nStrong infrastructure as code with Terraform, Pulumi or CloudFormation.\nCI/CD experience with GitHub Actions, GitLab CI or Azure DevOps, and scanners such as Trivy, Checkov, Semgrep, Snyk or Gitleaks.\nDocker and Kubernetes in production, including RBAC and network policies.\nSecrets management with tools such as HashiCorp Vault, AWS Secrets Manager or Azure Key Vault, and KMS key management.\nScripting in Python, Bash or Go.\nNice to have\nAWS Security Specialty, Azure Security Engineer (AZ-500), Google Professional Cloud Security Engineer or CKS.\nPolicy-as-code tools such as OPA, Conftest or Kyverno, and signing tools such as cosign or Sigstore.\nA CSPM platform such as Wiz, Prisma Cloud or Microsoft Defender for Cloud.\nExperience working where controls had to pass an external audit.",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795283815,
+    "posted_date_display": "21/11/2026 (2 tuần trước)",
+    "tags": [
+      "Cloud Security"
+    ],
+    "track": "Cloud Security / DevSecOps",
+    "extracted_skills": [
+      "Incident Response",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes / K8s",
+      "Docker / Containers",
+      "Terraform (IaC)",
+      "CI/CD Pipelines",
+      "SonarQube / Snyk",
+      "Python",
+      "Golang",
+      "Bash / Shell Scripting",
+      "ISO 27001",
+      "PCI-DSS",
+      "Security Architecture"
+    ],
+    "extracted_certs": [
+      "AWS Certified Security",
+      "CKA / CKS"
+    ],
+    "english_level": "Fluent / Advanced",
+    "experience_years": "Lead / Manager"
+  },
+  {
+    "id": "linkedin_4491362526",
+    "title": "Senior - Security Engineer",
+    "company": "MoMo (M_Service)",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/senior-security-engineer-at-momo-m-service-4491362526",
+    "source": "LinkedIn",
+    "raw_description": "Senior - Security Engineer",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795283815,
+    "posted_date_display": "21/11/2026 (2 tuần trước)",
+    "tags": [
+      "DFIR"
+    ],
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
+  },
+  {
+    "id": "linkedin_4468519239",
+    "title": "Middle Penetration Tester (Security)",
+    "company": "HCLTech Vietnam",
+    "location": "Hanoi, Hanoi, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/middle-penetration-tester-security-at-hcltech-vietnam-4468519239",
+    "source": "LinkedIn",
+    "raw_description": "Middle Penetration Tester (Security)",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795283815,
+    "posted_date_display": "21/11/2026 (2 tuần trước)",
+    "tags": [
+      "Application Security"
+    ],
+    "track": "Offensive Security (Pentest / Red Team)",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
+    "id": "linkedin_4468510581",
+    "title": "Middle Penetration Tester (Security)",
+    "company": "HCLTech Vietnam",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/middle-penetration-tester-security-at-hcltech-vietnam-4468510581",
+    "source": "LinkedIn",
+    "raw_description": "***Note: We highly appreciate your interest in this position of HCLTECH Vietnam. After reviewing all applications, only qualified candidates will be contacted for the next steps within 15 days from date of submission!!!\nABOUT HCLTECH VIETNAM COMPANY LIMITED\nHCL Vietnam Company Limited belongs to HCLTech which is a global technology company, home to 220,000+ people across 60 countries, delivering industry-leading capabilities centered around digital, engineering and cloud, powered by a broad portfolio of technology services and products. We work with clients across all major verticals, providing industry solutions for Financial Services, Manufacturing, Life Sciences and Healthcare, Technology and Services, Telecom and Media, Retail and CPG, and Public Services. Consolidated revenues as of 12 months ending Mar 31, 2025, totaled $13.8 billion. Website:\nhttps://www.hcltech.com/\nJOB TITLE:\nMiddle Penetration Tester (Security)\nJOB LOCATION:\nHo Chi Minh City, Vietnam (Hybrid working mode)\nJOB SUMMARY:\nWe are seeking motivated Senior Pen Tester (Security) to be part of a team that evaluates a wide range of group products and services – to identify security weaknesses and exposures that pose a risk to the enterprise, and work with teams to understand their risk and path to remediation.\nJOB RESPONSIBILITIES\nWorking with a diverse range of colleagues to define security testing activities (scope) across target applications and infrastructure\nContinuous improvement and best practices to promote continuous improvement of penetration testing methodologies and processes\nDelivery of technical reports and documentation\nCommunication of security vulnerabilities and exposures to internal stakeholders\nPerform penetration testing and vulnerability assessments, including the triage of findings to determine key exposures. Expanding upon this responsibility, you will also be required to perform cloud:\nTests against various technical assets (applications, networks, cloud), as expanded upon below\nSecurity Audits\nAnalyse Security Policies\nWrite Security Assessment Reports\nEXPERIENCE & QUALIFICATIONS\nMust-have:\nAt least 3+ years of experience\nExtensive experience as a penetration tester or security analyst, with experience in large organisations\nExtensive experience penetration testing various assets, including but not limited to; web applications, mobile applications, networks/infrastructure, and cloud services. You should highlight any key strengths across these disciplines.\nA clear understanding of both manual and automated penetration testing techniques, including knowledge of common penetration testing tools and the impacts they have on systems.\nFluent understanding of cloud technologies (AWS, Azure)\nA comprehensive understanding of Penetration Testing frameworks and methodologies (OWASP, OSSTTMM, WAHH).\nAdvanced problem-solving skills\nExcellent written and verbal communication skills – with experience writing and conveying complex penetration testing findings and their associated risks through reports to stakeholders; findings writeups, or verbal discussions.\nAbility to attend to the detail on multiple concurrent tasks while meeting various deadlines.\nIndustry certifications such as OSCP, OSWE, CREST (CRT, CCT), or equivalent are highly desired\nTraining on self-development platforms (i.e. HackTheBox, Pentesterlabs, wechall, etc.)\nNice-to-have:\nExperience working in large enterprise organisations e.g. banking\nExposure to Microservices, Web and Cloud technologies\nDegree in Computer Science, Information Security or similar\nBENEFITS\nInsurance plan based on full salary + 13th month salary\n100% full salary from the 1st day of working and during WFH\nMedical Benefit (Bao Viet Insurance package) for Employee and Family\nWorking in a fast paced, flexible, and multinational working environment. Chance to travel onsite (in 54 countries)\nInternal Training (Technical & Functional). Scope of English Training\n18 paid leaves per year (including 12 annual leaves + 6 personal leaves)",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795283815,
+    "posted_date_display": "21/11/2026 (2 tuần trước)",
+    "tags": [
+      "Application Security"
+    ],
+    "track": "Offensive Security (Pentest / Red Team)",
+    "extracted_skills": [
+      "AWS",
+      "Azure",
+      "OWASP Top 10"
+    ],
+    "extracted_certs": [
+      "OSCP / OSDF"
+    ],
+    "english_level": "Not Specified",
+    "experience_years": "Lead / Manager"
+  },
+  {
+    "id": "linkedin_4488111850",
+    "title": "Senior Application Security Engineer",
+    "company": "Daiichi Life Việt Nam",
+    "location": "Phu Nhuan, Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/senior-application-security-engineer-at-daiichi-life-vi%E1%BB%87t-nam-4488111850",
+    "source": "LinkedIn",
+    "raw_description": "Senior Application Security Engineer",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795283815,
+    "posted_date_display": "21/11/2026 (2 tuần trước)",
+    "tags": [
+      "Application Security"
+    ],
+    "track": "AppSec / Product Security",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
+  },
+  {
+    "id": "linkedin_4491824056",
+    "title": "Expert/Lead SOC Analyst",
+    "company": "VinSOC",
+    "location": "Hanoi Capital Region",
+    "url": "https://vn.linkedin.com/jobs/view/expert-lead-soc-analyst-at-vinsoc-4491824056",
+    "source": "LinkedIn",
+    "raw_description": "Responsibilities\nUse Case Development & Optimization: Analyze attack techniques, design detection strategies, and ensure detection coverage across adversary tactics and techniques.\nRule & Query Development: Write, test, and deploy detection rules/queries in SIEM/XDR to identify abnormal behaviors and potential attacks.\nAlert Optimization: Reduce false positives, improve detection accuracy, and ensure alerts are actionable and effective.\nCollaboration with SOC Analysts: Work closely with Tier 1/2/3 SOC Analysts during incident analysis and investigations.\nResearch & Emerging Threats: Monitor new attack trends, tools, and adversary techniques to continuously enhance the detection framework.\nAI-driven Detection Research: Collaborate with the SOC AI team to research and apply artificial intelligence methods for anomaly detection and advanced attack detection.\nPosition Requirements\nBachelor’s degree in information security, Information Technology, Computer Science, or a related field.\nMinimum of 7 years of experience working in a SOC, Threat Hunting, Incident Response, or Detection Engineering.\nAt least 2 years of experience working in leading team for Leader role.\nProficiency with SIEM platforms (Splunk, QRadar, ELK, Trellix, etc.) and EDR/XDR solutions (CrowdStrike, Trellix, etc.).\nStrong understanding of MITRE ATT&CK and advanced detection techniques.\nExperience analyzing logs across multiple sources (endpoint, firewall, IDS/IPS, cloud, IAM, etc.).\nAbility to develop rules and correlation searches. - Scripting skills (Python, PowerShell, Bash) to support analysis and automation.\nSolid knowledge of the Incident Response lifecycle and the ability to design detection logic that supports IR and SOC operations.\nPreferred:\nProfessional certifications such as GCDA, GCTI, GCIH, GCFA, Splunk Certified Detection Engineer, Elastic Certified Analyst.\nExperience developing detection rules for cloud environments (AWS, Azure, GCP).\nContributions to the cybersecurity community (e.g., Sigma rules, ATT&CK mapping, open-source tools).",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795283815,
+    "posted_date_display": "21/11/2026 (2 tuần trước)",
+    "tags": [
+      "Incident Response"
+    ],
+    "track": "SOC Operations & Monitoring",
+    "extracted_skills": [
+      "Incident Response",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Python",
+      "Bash / Shell Scripting",
+      "Detection as Code / Sigma"
+    ],
+    "extracted_certs": [
+      "SANS GCFA / GCIH / GREM"
+    ],
+    "english_level": "Not Specified",
+    "experience_years": "Lead / Manager"
+  },
+  {
+    "id": "linkedin_4491832226",
+    "title": "Senior Associate - Cybersecurity Consultant for GRC (Governance, Risk, and Compliance)",
+    "company": "PwC Vietnam",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/senior-associate-cybersecurity-consultant-for-grc-governance-risk-and-compliance-at-pwc-vietnam-4491832226",
+    "source": "LinkedIn",
+    "raw_description": "Responsibilities:\nDevelop and enhance cybersecurity governance materials, including policies, standards, procedures, control frameworks, and RACI models.\nDesign and support the development of enterprise security strategies, cyber target operating models, and transformation roadmaps.\nPerform readiness assessments aligned to regulatory, industry, and client-specific requirements\nExecute risk management activities, including risk identification, scoring, control testing, development of KRIs/KPIs, and reporting enhancements.\nSupport GRC technology enablement through requirements gathering, workflow mapping, control library development, and dashboard reporting using platforms.\nFacilitate workshops, interviews, and stakeholder discussions to gather insights, align requirements, and validate findings.\nWork collaboratively with cross-functional project teams to ensure seamless and timely delivery of engagement outcomes.\nKeep abreast of emerging regulations, cyber risks, technologies, and best practices to support continuous improvement of practice offerings.\nYou are someone with:\n3–5 years of experience in cybersecurity governance, risk management, and compliance.\nHands-on experience developing or reviewing cybersecurity policies, standards, procedures, and control frameworks.\nExperience conducting cyber maturity assessments, compliance reviews, or risk assessments.\nHands-on experience with GRC tools (E.g. ServiceNow GRC, Archer, OneTrust).\nComfortable in dynamic environments with evolving client needs.\nFamiliarity with key frameworks and regulations including NIST CSF, ISO 27001, COBIT, MAS TRM, PDPA.\nStrong analytical, problem-solving, communication, and stakeholder engagement skills.\nBachelor’s degree in computer science, Information Systems, Information Technology, Engineering, or related field. Equivalent experience may be considered.\nPreferred Certifications: CRISC, CISM, CISSP\nStrong facilitation and communication abilities.\nAbility to manage multiple priorities and deliver high-quality outputs under tight timelines.\nAdaptability, teamwork, and growth mindset.",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795283815,
+    "posted_date_display": "21/11/2026 (2 tuần trước)",
+    "tags": [
+      "Information Security GRC"
+    ],
+    "track": "GRC & Compliance / IT Auditor",
+    "extracted_skills": [
+      "ISO 27001",
+      "NIST CSF"
+    ],
+    "extracted_certs": [
+      "CISSP",
+      "CISA / CRISC"
+    ],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
+  },
+  {
+    "id": "linkedin_4491807713",
+    "title": "SOC Analyst Tier 2",
+    "company": "GalaxyOne",
+    "location": "District 9, Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/soc-analyst-tier-2-at-galaxyone-4491807713",
+    "source": "LinkedIn",
+    "raw_description": "VAI TRÒ:\nTiếp nhận sự cố và thực hiện phân tích sâu; tương quan với thông tin tình báo về mối đe dọa để xác định tác nhân đe dọa, bản chất của cuộc tấn công và các hệ thống hoặc dữ liệu bị ảnh hưởng. Xác định và thực hiện chiến lược ngăn chặn, khắc phục và phục hồi. Nếu sự cố ATTT đã có kịch bản, thì thực hiện theo hướng dẫn từ kịch bản. Trường hợp chưa có kịch bản, Tier 2 chịu trách nhiệm xử lí sự cố và viết mới kịch bản cho sự cố xảy ra. Trong quá trình xử lí các sự cố ATTT, Tier 2 có trách nhiệm tạo ticket leo thang các chuyên môn sâu lên Tier 3 như: Phân tích mã độc, điều tra số, thông tin tình báo, phân tích mã khai thác,… Tier 2 cũng chịu trách nhiệm hỗ trợ Tier trong việc tối ưu tập luật giám sát.\nTRÁCH NHIỆM CHÍNH:\nPhân tích điều tra và xử lí sự cố ATTT\nTối ưu tập luật, tạo các usecases mới phát hiện\nCập nhật thông tin báo cáo giám sát, thực hiện báo cáo định kỳ\nPhối hợp với các đội, tier khác để hoàn thành nhiệm vụ và cải thiện mức độ ATTT của tổ chức\nThực hiện các nhiệm vụ, yêu cầu công việc khác từ cấp trên\nYÊU CẦU CÔNG VIỆC:\nTrình độ:\nTốt nghiệp Đại học chuyên ngành An toàn thông tin, An ninh mạng, Khoa học máy tính hoặc các ngành liên quan: Chương trình đào tạo thuộc các ngành này cung cấp nền tảng kiến thức vững chắc về khoa học máy tính, an toàn thông tin, cũng như các khái niệm và công nghệ trong lĩnh vực kỹ thuật.\nKiến thức:\nKiến thức Cơ bản về An toàn Thông tin:\nHiểu biết về các khái niệm, nguyên tắc và thực hành cơ bản của An toàn Thông tin.\nCông Nghệ Bảo Mật:\nSự thành thạo trong việc sử dụng và cấu hình các công nghệ an ninh như tường lửa, hệ thống phát hiện/ ngăn chặn tấn công (IDS/IPS), SIEM (Quản lý Thông tin và Sự kiện An ninh), Quản lý Ticket, các thành phần SOC và các giải pháp antivirus.\nPhân Tích An Ninh & Xử Lý Sự Cố:\nThạo trong việc phân tích sự kiện an ninh và logs để nhận diện mô hình và các sự cố an ninh tiềm ẩn. Có khả năng thực hiện việc tương quan và phân tích logs an ninh. Hiểu biết sâu rộng về các thủ tục và kỹ thuật xử lý sự cố. Kinh nghiệm trong việc phân tích và đáp ứng đối với các sự cố an ninh.\nLập Trình & Hệ Điều Hành:\nKỹ năng lập trình cơ bản (ví dụ: Python, PowerShell) để tự động hóa công việc và phân tích. Hiểu biết về hệ điều hành như Windows, Linux và các hệ điều hành phổ biến khác từ góc độ bảo mật.\nChứng chỉ:\nCác chứng chỉ chuyên môn kỹ thuật về An toàn thông tin như CSA, HTB CDSA, OSDA,…\nKinh nghiệm:\nCó từ 2–3 năm kinh nghiệm làm việc trong lĩnh vực Security Operations và SOC.\nKỹ năng:\nKỹ năng Kỹ thuật:\nHiểu biết về kỹ năng thử nghiệm xâm nhập như: bảo mật ứng dụng web, bảo mật ứng dụng di động,…\nLãnh Đạo và Giao Tiếp:\nKỹ năng lãnh đạo mạnh mẽ, quản lý và giao tiếp, khả năng dẫn dắt quá trình phát triển và triển khai chiến lược bảo mật, và quản lý mối quan hệ với các bên liên quan nội bộ và ngoại vi.\nGiải Quyết Vấn Đề:\nKỹ năng giải quyết vấn đề mạnh mẽ, có khả năng xác định và phân tích các vấn đề bảo mật phức tạp và phát triển giải pháp hiệu quả.\nHọc Hỏi Liên Tục:\nKhả năng cập nhật thông tin với những xu hướng, đe dọa và thực hành bảo mật mới nhất, và liên tục cải thiện định vị bảo mật.\nQUYỀN LỢI:\nMức lương cạnh tranh (bao gồm lương cơ bản và thưởng theo hiệu suất).\nLương thử việc 100% lương chính thức.\nBảo hiểm sức khỏe và tai nạn toàn diện.\n15 ngày phép năm, 3 ngày làm việc từ xa mỗi tháng.\nCung cấp đầy đủ trang thiết bị làm việc (MacBook/Laptop, chuột, màn hình, v.v.).\nMôi trường làm việc sáng tạo, hiện đại.\nĐỊA ĐIỂM: Tòa Galaxy Innovation Hub, Đường D1 - Khu Công Nghệ Cao, Phường Tăng Nhơn Phú, TP.HCM",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795283815,
+    "posted_date_display": "21/11/2026 (2 tuần trước)",
+    "tags": [
+      "Incident Response"
+    ],
+    "track": "SOC Operations & Monitoring",
+    "extracted_skills": [
+      "Malware Analysis / Reverse Engineering",
+      "Incident Response",
+      "Python",
+      "Bash / Shell Scripting"
+    ],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
+    "id": "linkedin_4490417953",
+    "title": "Senior Security Engineer",
+    "company": "Momos",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/senior-security-engineer-at-momos-4490417953",
+    "source": "LinkedIn",
+    "raw_description": "Senior Security Engineer",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795283815,
+    "posted_date_display": "21/11/2026 (2 tuần trước)",
+    "tags": [
+      "Cloud Security"
+    ],
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
+  },
+  {
+    "id": "linkedin_4489728490",
+    "title": "Security Engineer (Middle/Senior)",
+    "company": "Amaris Consulting  | Part of Mantu",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/security-engineer-middle-senior-at-amaris-consulting-part-of-mantu-4489728490",
+    "source": "LinkedIn",
+    "raw_description": "ABOUT THE JOB\nSecurity Implementation:\nSupport the implementation and enhancement of IAM, SSO, authentication, encryption, and RBAC mechanisms. Assist in integrating applications with centralized security controls such as Keycloak and IAM platforms.\nIAM & Access Governance:\nPerform role analysis, RBAC design, and access reviews. Work with application teams to define user roles, access entitlements, and Segregation of Duties (SoD), while supporting audit documentation and evidence preparation.\nSecurity Logging & Monitoring:\nEnhance logging coverage across critical systems to ensure audit traceability and incident investigation capabilities. Coordinate with monitoring teams to integrate application and infrastructure logs into SIEM platforms.\nSecurity Review & Risk Assessment:\nConduct security reviews of applications, APIs, cloud environments, and infrastructure (including Terraform where applicable). Identify gaps against ISO/NIST-aligned security standards and follow up on remediation actions.\nABOUT YOU\nBachelor's degree in Information Technology, Computer Science, Cybersecurity, or a related field.\nFrom 3-5 years of experience\nin\nSecurity Engineering, IAM, Application Security,\nor a\nrelated\ncybersecurity\ndomain.\nHands-on experience with IAM, SSO, authentication, authorization, and access control mechanisms.\nGood understanding of RBAC, access governance, user roles, entitlements, and Segregation of Duties (SoD).\nFamiliarity with security technologies and protocols such as Keycloak, OAuth 2.0, OIDC, SAML, or similar solutions.\nUnderstanding of encryption, security logging, monitoring, and SIEM integration.\nExperience in security assessments covering applications, APIs, cloud environments, or IT infrastructure.\nKnowledge of cloud security, Terraform, and security frameworks such as ISO 27001 and NIST is an advantage.\nGood analytical, problem-solving, and stakeholder communication skills.\nWHY AMARIS?\nCompetitive salary and 13th-month salary\n14+ annual leaves per year\nPremium healthcare insurance, starting from your probation period\nProject reviews and yearly performance appraisals\nAnnual company trip\nTeambuilding activities: Team lunch/dinner, events, and celebrations, sports clubs (football, basketball, badminton, pickleball)\nInternational team with flexible working time\nTailor-made career path\nTechnical workshops and training courses\nMobility: Opportunities to be on-site abroad in our offices in over 60+ countries\nEqual Opportunity\nAmaris Consulting is proud to be an equal opportunity workplace. We are committed to promote diversity within the workforce and creating an inclusive working environment. For this purpose, we welcome applications from all qualified candidates regardless of gender, sexual orientation, race, ethnicity, beliefs, age, marital status, disability, or other characteristics.\n#LI-NH1",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795283815,
+    "posted_date_display": "21/11/2026 (2 tuần trước)",
+    "tags": [
+      "Security Engineer"
+    ],
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [
+      "Terraform (IaC)",
+      "ISO 27001",
+      "NIST CSF",
+      "Risk Assessment"
+    ],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
+  },
+  {
     "id": "linkedin_4490252602",
     "title": "CyberSecurity Engineer - SOC, Defence (Vietnamese Talent)",
     "company": "AI Search Partner",
@@ -1896,114 +2123,6 @@
       "PCI-DSS",
       "VN Regulations (TT09/TT75/NĐ13)"
     ],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
-  },
-  {
-    "id": "linkedin_4491362526",
-    "title": "Senior - Security Engineer",
-    "company": "MoMo (M_Service)",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/senior-security-engineer-at-momo-m-service-4491362526",
-    "source": "LinkedIn",
-    "raw_description": "About the job\nThe\nSenior Security Engineer\nis responsible for protecting the organization's entire information system against cybersecurity threats, while also spearheading the application of AI in SIEM/SOAR log analysis and forensic investigation to improve detection and incident response efficiency (reducing MTTI).\nResponsibilities\nSecurity Operations & Infrastructure\nRecommend, design, manage, and document system security requirements; configure and troubleshoot security infrastructure\nEnsure management and the BOD are notified promptly of security incidents\nRun security tests (audit/pentest) on web, mobile, and desktop applications; identify and exploit vulnerabilities\nReview code/application flows and recommend fixes; work with teams to remediate vulnerabilities and meet compliance standards\nInvestigate security incidents and produce findings reports\nKnowledge Sharing & Governance\nResearch emerging threats and techniques (hacking, malware, bug bounty, etc.)\nWrite security best-practice standards for developers; train staff to enforce security policy\nAI Integration into Security (Claude-Powered)\nDesign Claude-integrated workflows for alert triage, log analysis, and incident investigation across SIEM/SOAR platforms (Splunk, QRadar, Elastic, XSOAR)\nBuild prompt engineering pipelines to parse, correlate, and summarize logs, reducing analyst workload and MTTI\nDevelop playbooks that turn raw alerts into structured incident summaries, root-cause hypotheses, and response recommendations\nEnable natural-language log querying so analysts can investigate without deep SPL/KQL expertise\nAuto-generate incident reports, threat intel summaries, and post-mortems from raw event data\nManage Claude API integrations, context windows, and token efficiency; refine prompts via analyst feedback loops\nDigital Forensics\nApply memory analysis, disk imaging, log correlation, and timeline reconstruction to investigate breaches\nConduct malware analysis and reverse engineering to identify attack vectors and build detection signatures\nMaintain forensic chain of custody per legal/compliance requirements; produce forensic reports for management, legal, and regulators\nRequirements\nExperience & Core Knowledge\nProven experience as a System/Information Security Engineer; solid grasp of CIA principles (Confidentiality, Integrity, Availability)\nUnderstanding of complex, cross-platform system architectures; experience in risk assessment and system hardening\nNetworking & Infrastructure\nDeep networking knowledge: switching, routing, encryption/tunneling protocols (IPSec, SSL VPN, TLS, GRE)\nExperience with security systems — firewalls, IDS, anti-virus, IAM/PAM, NAC, log management, content filtering, DLP — on both commercial and open-source platforms\nIn-depth Linux knowledge (RedHat, CentOS, Debian); experience managing patches/upgrades on servers, workstations, and network hardware\nFamiliarity with web technologies (web apps, web services, SOA) and related protocols; AWS/cloud (PaaS) security\nCompliance & Governance\nExperience with PCI DSS/SOX audit processes; able to write SOPs and BCP plans\nFamiliar with ITIL/ITSM; able to work well under pressure\nTechnical Skills\nScripting proficiency: Bash, Python, or PowerShell\nCertifications (Preferred)\nCEH, CISSP, CSP, CCNP Security, or equivalent\nAI Integration (Claude-Powered)\nHands-on experience with LLM APIs, especially Claude API, for automation/analysis workflows\nPrompt engineering skills for structured security tasks (log summarization, alert triage, threat narratives)\nExperience with SIEM/SOAR query languages (SPL, KQL, AQL); strong Python for parsing log formats (CEF, LEEF, JSON, syslog) and managing context/token budgets\nUnderstanding of RAG patterns and human-in-the-loop validation workflows\nDigital Forensics\nHands-on with forensics tools (Autopsy, Volatility, FTK, Wireshark); experience with MITRE ATT&CK\nKnowledge of malware analysis (static/dynamic); GCFE/GCFA/GREM a plus",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795251478,
-    "posted_date_display": "21/11/2026 (2 tuần trước)",
-    "tags": [
-      "DFIR"
-    ],
-    "track": "Security Engineering & Infrastructure",
-    "extracted_skills": [
-      "Digital Forensics & Artifacts",
-      "Memory Forensics (Volatility)",
-      "Malware Analysis / Reverse Engineering",
-      "Incident Response",
-      "AWS",
-      "Python",
-      "Bash / Shell Scripting",
-      "SOAR / Playbooks",
-      "REST API Integration",
-      "PCI-DSS",
-      "Risk Assessment",
-      "Penetration Testing"
-    ],
-    "extracted_certs": [
-      "SANS GCFA / GCIH / GREM",
-      "AWS Certified Security",
-      "CEH",
-      "CISSP"
-    ],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
-  },
-  {
-    "id": "linkedin_4468519239",
-    "title": "Middle Penetration Tester (Security)",
-    "company": "HCLTech Vietnam",
-    "location": "Hanoi, Hanoi, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/middle-penetration-tester-security-at-hcltech-vietnam-4468519239",
-    "source": "LinkedIn",
-    "raw_description": "***Note: We highly appreciate your interest in this position of HCLTECH Vietnam. After reviewing all applications, only qualified candidates will be contacted for the next steps within 15 days from date of submission!!!\nABOUT HCLTECH VIETNAM COMPANY LIMITED\nHCL Vietnam Company Limited belongs to HCLTech which is a global technology company, home to 220,000+ people across 60 countries, delivering industry-leading capabilities centered around digital, engineering and cloud, powered by a broad portfolio of technology services and products. We work with clients across all major verticals, providing industry solutions for Financial Services, Manufacturing, Life Sciences and Healthcare, Technology and Services, Telecom and Media, Retail and CPG, and Public Services. Consolidated revenues as of 12 months ending Mar 31, 2025, totaled $13.8 billion. Website:\nhttps://www.hcltech.com/\nJOB TITLE:\nMiddle Penetration Tester (Security)\nJOB LOCATION:\nHanoi, Vietnam (Hybrid working mode)\nJOB SUMMARY:\nWe are seeking motivated Senior Pen Tester (Security) to be part of a team that evaluates a wide range of group products and services – to identify security weaknesses and exposures that pose a risk to the enterprise, and work with teams to understand their risk and path to remediation.\nJOB RESPONSIBILITIES\nWorking with a diverse range of colleagues to define security testing activities (scope) across target applications and infrastructure\nContinuous improvement and best practices to promote continuous improvement of penetration testing methodologies and processes\nDelivery of technical reports and documentation\nCommunication of security vulnerabilities and exposures to internal stakeholders\nPerform penetration testing and vulnerability assessments, including the triage of findings to determine key exposures. Expanding upon this responsibility, you will also be required to perform cloud:\nTests against various technical assets (applications, networks, cloud), as expanded upon below\nSecurity Audits\nAnalyse Security Policies\nWrite Security Assessment Reports\nEXPERIENCE & QUALIFICATIONS\nMust-have:\nAt least 3+ years of experience\nExtensive experience as a penetration tester or security analyst, with experience in large organisations\nExtensive experience penetration testing various assets, including but not limited to; web applications, mobile applications, networks/infrastructure, and cloud services. You should highlight any key strengths across these disciplines.\nA clear understanding of both manual and automated penetration testing techniques, including knowledge of common penetration testing tools and the impacts they have on systems.\nFluent understanding of cloud technologies (AWS, Azure)\nA comprehensive understanding of Penetration Testing frameworks and methodologies (OWASP, OSSTTMM, WAHH).\nAdvanced problem-solving skills\nExcellent written and verbal communication skills – with experience writing and conveying complex penetration testing findings and their associated risks through reports to stakeholders; findings writeups, or verbal discussions.\nAbility to attend to the detail on multiple concurrent tasks while meeting various deadlines.\nIndustry certifications such as OSCP, OSWE, CREST (CRT, CCT), or equivalent are highly desired\nTraining on self-development platforms (i.e. HackTheBox, Pentesterlabs, wechall, etc.)\nNice-to-have:\nExperience working in large enterprise organisations e.g. banking\nExposure to Microservices, Web and Cloud technologies\nDegree in Computer Science, Information Security or similar\nBENEFITS\nInsurance plan based on full salary + 13th month salary\n100% full salary from the 1st day of working and during WFH\nMedical Benefit (Bao Viet Insurance package) for Employee and Family\nWorking in a fast paced, flexible, and multinational working environment. Chance to travel onsite (in 54 countries)\nInternal Training (Technical & Functional). Scope of English Training\n18 paid leaves per year (including 12 annual leaves + 6 personal leaves)",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795251478,
-    "posted_date_display": "21/11/2026 (2 tuần trước)",
-    "tags": [
-      "Application Security"
-    ],
-    "track": "Offensive Security (Pentest / Red Team)",
-    "extracted_skills": [
-      "AWS",
-      "Azure",
-      "OWASP Top 10"
-    ],
-    "extracted_certs": [
-      "OSCP / OSDF"
-    ],
-    "english_level": "Not Specified",
-    "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4468510581",
-    "title": "Middle Penetration Tester (Security)",
-    "company": "HCLTech Vietnam",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/middle-penetration-tester-security-at-hcltech-vietnam-4468510581",
-    "source": "LinkedIn",
-    "raw_description": "Middle Penetration Tester (Security)",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795251478,
-    "posted_date_display": "21/11/2026 (2 tuần trước)",
-    "tags": [
-      "Application Security"
-    ],
-    "track": "Offensive Security (Pentest / Red Team)",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
-  },
-  {
-    "id": "linkedin_4488111850",
-    "title": "Senior Application Security Engineer",
-    "company": "Daiichi Life Việt Nam",
-    "location": "Phu Nhuan, Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/senior-application-security-engineer-at-daiichi-life-vi%E1%BB%87t-nam-4488111850",
-    "source": "LinkedIn",
-    "raw_description": "Senior Application Security Engineer",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795251478,
-    "posted_date_display": "21/11/2026 (2 tuần trước)",
-    "tags": [
-      "Application Security"
-    ],
-    "track": "AppSec / Product Security",
-    "extracted_skills": [],
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Senior"
@@ -2035,117 +2154,6 @@
     "extracted_certs": [],
     "english_level": "Fluent / Advanced",
     "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4491824056",
-    "title": "Expert/Lead SOC Analyst",
-    "company": "VinSOC",
-    "location": "Hanoi Capital Region",
-    "url": "https://vn.linkedin.com/jobs/view/expert-lead-soc-analyst-at-vinsoc-4491824056",
-    "source": "LinkedIn",
-    "raw_description": "Expert/Lead SOC Analyst",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795222449,
-    "posted_date_display": "21/11/2026 (2 tuần trước)",
-    "tags": [
-      "Incident Response"
-    ],
-    "track": "SOC Operations & Monitoring",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4491832226",
-    "title": "Senior Associate - Cybersecurity Consultant for GRC (Governance, Risk, and Compliance)",
-    "company": "PwC Vietnam",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/senior-associate-cybersecurity-consultant-for-grc-governance-risk-and-compliance-at-pwc-vietnam-4491832226",
-    "source": "LinkedIn",
-    "raw_description": "Responsibilities:\nDevelop and enhance cybersecurity governance materials, including policies, standards, procedures, control frameworks, and RACI models.\nDesign and support the development of enterprise security strategies, cyber target operating models, and transformation roadmaps.\nPerform readiness assessments aligned to regulatory, industry, and client-specific requirements\nExecute risk management activities, including risk identification, scoring, control testing, development of KRIs/KPIs, and reporting enhancements.\nSupport GRC technology enablement through requirements gathering, workflow mapping, control library development, and dashboard reporting using platforms.\nFacilitate workshops, interviews, and stakeholder discussions to gather insights, align requirements, and validate findings.\nWork collaboratively with cross-functional project teams to ensure seamless and timely delivery of engagement outcomes.\nKeep abreast of emerging regulations, cyber risks, technologies, and best practices to support continuous improvement of practice offerings.\nYou are someone with:\n3–5 years of experience in cybersecurity governance, risk management, and compliance.\nHands-on experience developing or reviewing cybersecurity policies, standards, procedures, and control frameworks.\nExperience conducting cyber maturity assessments, compliance reviews, or risk assessments.\nHands-on experience with GRC tools (E.g. ServiceNow GRC, Archer, OneTrust).\nComfortable in dynamic environments with evolving client needs.\nFamiliarity with key frameworks and regulations including NIST CSF, ISO 27001, COBIT, MAS TRM, PDPA.\nStrong analytical, problem-solving, communication, and stakeholder engagement skills.\nBachelor’s degree in computer science, Information Systems, Information Technology, Engineering, or related field. Equivalent experience may be considered.\nPreferred Certifications: CRISC, CISM, CISSP\nStrong facilitation and communication abilities.\nAbility to manage multiple priorities and deliver high-quality outputs under tight timelines.\nAdaptability, teamwork, and growth mindset.",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795222449,
-    "posted_date_display": "21/11/2026 (2 tuần trước)",
-    "tags": [
-      "Information Security GRC"
-    ],
-    "track": "GRC & Compliance / IT Auditor",
-    "extracted_skills": [
-      "ISO 27001",
-      "NIST CSF"
-    ],
-    "extracted_certs": [
-      "CISSP",
-      "CISA / CRISC"
-    ],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
-  },
-  {
-    "id": "linkedin_4491807713",
-    "title": "SOC Analyst Tier 2",
-    "company": "GalaxyOne",
-    "location": "District 9, Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/soc-analyst-tier-2-at-galaxyone-4491807713",
-    "source": "LinkedIn",
-    "raw_description": "SOC Analyst Tier 2",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795222449,
-    "posted_date_display": "21/11/2026 (2 tuần trước)",
-    "tags": [
-      "Incident Response"
-    ],
-    "track": "SOC Operations & Monitoring",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
-  },
-  {
-    "id": "linkedin_4490417953",
-    "title": "Senior Security Engineer",
-    "company": "Momos",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/senior-security-engineer-at-momos-4490417953",
-    "source": "LinkedIn",
-    "raw_description": "Senior Security Engineer",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795222449,
-    "posted_date_display": "21/11/2026 (2 tuần trước)",
-    "tags": [
-      "Cloud Security"
-    ],
-    "track": "Security Engineering & Infrastructure",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
-  },
-  {
-    "id": "linkedin_4489728490",
-    "title": "Security Engineer (Middle/Senior)",
-    "company": "Amaris Consulting  | Part of Mantu",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/security-engineer-middle-senior-at-amaris-consulting-part-of-mantu-4489728490",
-    "source": "LinkedIn",
-    "raw_description": "Security Engineer (Middle/Senior)",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795222449,
-    "posted_date_display": "21/11/2026 (2 tuần trước)",
-    "tags": [
-      "Security Engineer"
-    ],
-    "track": "Security Engineering & Infrastructure",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
   },
   {
     "id": "linkedin_4490826831",
@@ -2839,7 +2847,7 @@
     "raw_description": "We are looking for a Senior Security Engineer to join Kredivo Group’s Cyber Defense team. This\nrole is designed for professionals who can bridge enterprise security engineering, threat hunting\nand incident response.\nYou will play a critical role in protecting our infrastructure, endpoints and applications from\nadvanced threats, while also proactively hunting for malicious activity and leading IR efforts.\nYou’ll collaborate with IT, engineering and other security teams based in Indonesia & India to\nbuild, monitor and evolve security defenses, while staying ahead of adversaries through threat\nintelligence and detection engineering.\nResponsibilities\nDFIR - Windows, macOS, Linux & Cloud\nLead DFIR investigations across Windows, macOS and Linux endpoints/servers,\nidentifying attack vectors, persistence mechanisms, lateral movement and root cause.\nPerform disk, memory, file-system, registry and artifact analysis to reconstruct attacker\nactivity and establish timelines.\nAnalyze Windows artifacts including Event Logs, Registry, Prefetch, Amcache,\nShimcache, SRUM, PowerShell, scheduled tasks and browser artifacts.\nInvestigate macOS artifacts including Unified Logs, LaunchAgents/LaunchDaemons,\npersistence mechanisms, shell history, browser data and file-system activity.\nPerform timeline analysis and artifact correlation to reconstruct attacker behavior and\ndetermine the scope and impact of incidents.\nThreat Hunting & Detections\nContinuous monitoring of both internal and external systems to detect threats, uncover\nvulnerabilities and ensure policy compliance.\nCorrelate IOCs/TTPs with internal activity using SIEM, EDR and custom automation.\nDeploy, configure and monitor security tools (EDR, DLP, VMDR).\nAnalyze dark web chatter, OSINT sources and intelligence platforms to identify emerging\nthreats.\nGenerate weekly/monthly hunting & intel reports with actionable recommendations.\nIncident Response\nLead incident response, perform forensics and log analysis to identify root causes.\nSupport containment, eradication and remediation efforts with cross functional teams.\nDevelop security automations and workflows using scripting languages Python or Bash.\nCollaborate with the Threat Detection team to fine tune alerts and improve detection\ncoverage.\nContribute to IR playbooks, runbooks and post incident reviews.\nQualifications\n4 to 7 years of experience in cybersecurity with exposure to enterprise security, threat\nhunting and incident response.\nHands on with security platforms like EDR, DLP, Wazuh, Vulnerability Management, and\nCloudflare WAF.\nGood understanding of adversary tactics like MITRE ATT&CK, TTPs, IOC handling.\nWorking knowledge of scripting/automation (Python, Bash, PowerShell).\nKnowledge of forensic techniques, log analysis, and security monitoring platforms.\nStrong grasp of enterprise IT & SaaS security (GSuite, VPNs, cloud security, IAM).\nPreferred certifications: Security+, CCNA/P, GIAC (GCIA/GCTI/GCIH) or equivalent.\nExperience in Fintech or financial services is a plus.\nBehavioral & Soft Skills\nOwnership mindset: can lead initiatives independently with minimal supervision.\nStrong analytical and problem solving skills in high-pressure situations.\nExcellent communicator and be able to explain technical security concepts to technical\nand non-technical stakeholders.\nTeam player that collaborates effectively across IT, engineering and security.\nPassionate about continuous learning, automation and staying current with the threat\nlandscape.",
     "salary": "Thỏa thuận",
     "posted_date": "3 weeks ago",
-    "posted_timestamp": 1794646678,
+    "posted_timestamp": 1794679015,
     "posted_date_display": "14/11/2026 (3 tuần trước)",
     "tags": [
       "DFIR"
@@ -2868,7 +2876,7 @@
     "raw_description": "Job description:\nRole Summary\nAs a Penetration Tester at GFT, you will assess and strengthen the security of banking applications, APIs, cloud platforms, infrastructure, and digital systems through authorised penetration testing. You will identify vulnerabilities, validate risks, support remediation, and ensure compliance with security and regulatory standards.\nWorking closely with security, engineering, DevOps, architecture, and business teams, you will perform security assessments across web, mobile, API, network, and cloud environments. This role requires strong ethical hacking expertise, knowledge of banking systems, and the flexibility to work onsite at client locations when required.\nRole Responsibilities\nConduct penetration testing across web, mobile, APIs, cloud, infrastructure, and banking platforms.\nIdentify, validate, and document security vulnerabilities, including authentication, authorization, encryption, access control, session management, input validation, and business logic flaws.\nPerform security assessments using OWASP Top 10, OWASP API Top 10, OWASP MSTG, and banking security standards.\nAssess banking workflows, including payments, cards, accounts, AML/KYC, fraud management, and digital banking services.\nProduce penetration testing reports with risk ratings, business impact, evidence, and remediation recommendations.\nPartner with engineering and security teams to explain findings, support remediation, and validate fixes.\nSupport security activities across the SDLC, including threat modelling, test planning, and release validation.\nPerform vulnerability assessments, validate exploitability, and eliminate false positives.\nSupport audit and compliance activities with security evidence and remediation tracking.\nStay current with emerging threats, attack techniques, and security best practice.\nProfile description:\nRequired Skills\nHands-on experience in penetration testing, ethical hacking, and vulnerability assessments across web, mobile, API, network, and cloud environments.\nStrong understanding of banking systems, digital banking, payments, AML/KYC, fraud management, and transaction workflows.\nDeep knowledge of web and API security, including OWASP Top 10, API security, IDOR, injection, broken access control, authentication, authorization, and business logic vulnerabilities.\nExperience testing iOS and Android applications, including authentication, session management, local storage, certificate pinning, and secure communications.\nExperience assessing networks, servers, operating systems, infrastructure security, and common vulnerabilities\nKnowledge of cloud security principles across AWS, Azure, or GCP.\nProficiency with Burp Suite, OWASP ZAP, Nmap, Nessus, Metasploit, Wireshark, Postman, MobSF, or similar tools.\nAbility to produce clear security reports and communicate findings to technical and business stakeholders.\nExperience working with engineering teams to validate vulnerabilities, support remediation, and perform retesting.\nUnderstanding of secure coding, encryption, IAM, data privacy, and common security frameworks.\nFamiliarity with security requirements in regulated industries, particularly banking and financial services.\nExcellent English communication skills.\nNice to Have\nExperience delivering penetration testing for banks, fintechs, payment platforms, or financial institutions.\nKnowledge of PCI DSS, ISO 27001, SOC 2, SWIFT CSCF, and other banking security standards.\nExperience with secure code reviews and SAST tools.\nExperience integrating security into CI/CD pipelines using SAST, DAST, SCA, container scanning, or secrets detection.\nKnowledge of container, Kubernetes, Docker, cloud, and Infrastructure-as-Code (IaC) security.\nExperience with red teaming, attack simulation, or adversary emulation.\nScripting skills in Python, Bash, or PowerShell for automation.\nSecurity certifications such as CEH, eJPT, PNPT, OSCP, GPEN, GWAPT, CISSP, CISM, or equivalent.\n(Note: Due to the high volume of applications we receive, we are unable to respond to every candidate individually. If you have not received a response from GFT regarding your application within 10 workdays, please consider that we have decided to proceed with other candidates. We truly appreciate your interest in GFT and thank you for your understanding)",
     "salary": "Thỏa thuận",
     "posted_date": "3 weeks ago",
-    "posted_timestamp": 1794646678,
+    "posted_timestamp": 1794679015,
     "posted_date_display": "14/11/2026 (3 tuần trước)",
     "tags": [
       "Application Security"
@@ -2897,6 +2905,53 @@
       "CISSP"
     ],
     "english_level": "Fluent / Advanced",
+    "experience_years": "Senior"
+  },
+  {
+    "id": "linkedin_4477207318",
+    "title": "[HN] DevSecOps / MLOps Engineer (AI Platform)",
+    "company": "VinSOC",
+    "location": "Hanoi Capital Region",
+    "url": "https://vn.linkedin.com/jobs/view/hn-devsecops-mlops-engineer-ai-platform-at-vinsoc-4477207318",
+    "source": "LinkedIn",
+    "raw_description": "[HN] DevSecOps / MLOps Engineer (AI Platform)",
+    "salary": "Thỏa thuận",
+    "posted_date": "3 weeks ago",
+    "posted_timestamp": 1794679015,
+    "posted_date_display": "14/11/2026 (3 tuần trước)",
+    "tags": [
+      "DevSecOps"
+    ],
+    "track": "Cloud Security / DevSecOps",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
+    "id": "linkedin_4487679768",
+    "title": "Senior Associate - Cyber SOC",
+    "company": "PwC Vietnam",
+    "location": "Ho Chi Minh City Metropolitan Area",
+    "url": "https://vn.linkedin.com/jobs/view/senior-associate-cyber-soc-at-pwc-vietnam-4487679768",
+    "source": "LinkedIn",
+    "raw_description": "As a SOC Tier 2 Analyst, you will play a critical role in the ongoing protection of our client’s information systems. You will be responsible for monitoring, detecting, investigating, and responding to security events and incidents. Your expertise in threat analysis and incident response will also help us maintain a robust security posture to the clients.\nKnowledge Preferred:\nStrong understanding of networking concepts, protocols, and security architecture.\nProficiency in using SIEM tools, and other security technologies.\nKnowledge of malware analysis, forensic tools, and threat hunting practices.\nFamiliarity with cloud security and endpoint security solutions.\nSkills Preferred:\nSecurity Monitoring:\nContinuously monitor security alerts from security information and event management (SIEM) systems, and other security technologies.\nAnalysis and Reporting:\nAnalyze logs, network traffic, and other data sources to identify potentially anomalous activity. Prepare detailed incident reports and summaries for management.\nIncident Response:\nInvestigate and respond to security incidents escalated by Tier 1 analysts. Conduct a thorough analysis to determine the scope, severity, and root cause of the incidents.\nThreat Detection:\nProactively hunt for and identify potential threats using advanced threat detection tools and methodologies.\nThreat Intelligence:\nStay up-to-date with the latest cybersecurity threats, vulnerabilities, and trends. Apply this knowledge to enhance detection and response capabilities.\nTool and Process Improvement:\nRecommend and implement improvements to SOC processes, tools, and methodologies. Assist in fine-tuning detection rules and enhancing monitoring capabilities.\nCollaboration\n:\nCoordinate with clients to support resolving security incidents. Provide guidance and support to Tier 1 analysts as needed.\nDocumentation\n: Maintain accurate and comprehensive documentation of incidents, investigations, and solutions\nSoft skills:\nGood analytical and problem-solving skills.\nGood communication skills, both written and verbal.\nAbility to work effectively under pressure and manage multiple priorities.",
+    "salary": "Thỏa thuận",
+    "posted_date": "3 weeks ago",
+    "posted_timestamp": 1794679015,
+    "posted_date_display": "14/11/2026 (3 tuần trước)",
+    "tags": [
+      "Incident Response"
+    ],
+    "track": "SOC Operations & Monitoring",
+    "extracted_skills": [
+      "Digital Forensics & Artifacts",
+      "Malware Analysis / Reverse Engineering",
+      "Incident Response",
+      "Security Architecture"
+    ],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
     "experience_years": "Senior"
   },
   {
@@ -2929,27 +2984,6 @@
     "experience_years": "Lead / Manager"
   },
   {
-    "id": "linkedin_4477207318",
-    "title": "[HN] DevSecOps / MLOps Engineer (AI Platform)",
-    "company": "VinSOC",
-    "location": "Hanoi Capital Region",
-    "url": "https://vn.linkedin.com/jobs/view/hn-devsecops-mlops-engineer-ai-platform-at-vinsoc-4477207318",
-    "source": "LinkedIn",
-    "raw_description": "[HN] DevSecOps / MLOps Engineer (AI Platform)",
-    "salary": "Thỏa thuận",
-    "posted_date": "3 weeks ago",
-    "posted_timestamp": 1794617649,
-    "posted_date_display": "14/11/2026 (3 tuần trước)",
-    "tags": [
-      "DevSecOps"
-    ],
-    "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
-  },
-  {
     "id": "linkedin_4489029019",
     "title": "Cyber Security Architect",
     "company": "Noventiq Vietnam",
@@ -2978,32 +3012,6 @@
     ],
     "english_level": "Not Specified",
     "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4487679768",
-    "title": "Senior Associate - Cyber SOC",
-    "company": "PwC Vietnam",
-    "location": "Ho Chi Minh City Metropolitan Area",
-    "url": "https://vn.linkedin.com/jobs/view/senior-associate-cyber-soc-at-pwc-vietnam-4487679768",
-    "source": "LinkedIn",
-    "raw_description": "As a SOC Tier 2 Analyst, you will play a critical role in the ongoing protection of our client’s information systems. You will be responsible for monitoring, detecting, investigating, and responding to security events and incidents. Your expertise in threat analysis and incident response will also help us maintain a robust security posture to the clients.\nKnowledge Preferred:\nStrong understanding of networking concepts, protocols, and security architecture.\nProficiency in using SIEM tools, and other security technologies.\nKnowledge of malware analysis, forensic tools, and threat hunting practices.\nFamiliarity with cloud security and endpoint security solutions.\nSkills Preferred:\nSecurity Monitoring:\nContinuously monitor security alerts from security information and event management (SIEM) systems, and other security technologies.\nAnalysis and Reporting:\nAnalyze logs, network traffic, and other data sources to identify potentially anomalous activity. Prepare detailed incident reports and summaries for management.\nIncident Response:\nInvestigate and respond to security incidents escalated by Tier 1 analysts. Conduct a thorough analysis to determine the scope, severity, and root cause of the incidents.\nThreat Detection:\nProactively hunt for and identify potential threats using advanced threat detection tools and methodologies.\nThreat Intelligence:\nStay up-to-date with the latest cybersecurity threats, vulnerabilities, and trends. Apply this knowledge to enhance detection and response capabilities.\nTool and Process Improvement:\nRecommend and implement improvements to SOC processes, tools, and methodologies. Assist in fine-tuning detection rules and enhancing monitoring capabilities.\nCollaboration\n:\nCoordinate with clients to support resolving security incidents. Provide guidance and support to Tier 1 analysts as needed.\nDocumentation\n: Maintain accurate and comprehensive documentation of incidents, investigations, and solutions\nSoft skills:\nGood analytical and problem-solving skills.\nGood communication skills, both written and verbal.\nAbility to work effectively under pressure and manage multiple priorities.",
-    "salary": "Thỏa thuận",
-    "posted_date": "3 weeks ago",
-    "posted_timestamp": 1794617649,
-    "posted_date_display": "14/11/2026 (3 tuần trước)",
-    "tags": [
-      "Incident Response"
-    ],
-    "track": "SOC Operations & Monitoring",
-    "extracted_skills": [
-      "Digital Forensics & Artifacts",
-      "Malware Analysis / Reverse Engineering",
-      "Incident Response",
-      "Security Architecture"
-    ],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
   },
   {
     "id": "linkedin_4488910492",
@@ -3989,6 +3997,38 @@
     "experience_years": "Lead / Manager"
   },
   {
+    "id": "linkedin_4488097643",
+    "title": "Security Engineer - Offensive Security Team",
+    "company": "Kredivo Group",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/security-engineer-offensive-security-team-at-kredivo-group-4488097643",
+    "source": "LinkedIn",
+    "raw_description": "Join our dynamic Offensive Security team in Vietnam. This role is pivotal in ensuring our systems remain resilient against potential threats by actively testing and enhancing our defenses. As part of Kredivo’s Group Information Security team, you will report to the Security Team Manager based out of Singapore & work closely with the Kredivo Engineering & Product team.\nResponsibilities:\nPerform Vulnerability Assessments and Penetration Testing:\nConduct comprehensive vulnerability assessments and penetration tests on infrastructure, web applications, and mobile applications.\nUtilize tools such as Metasploit, Burp Suite, Nmap, etc., to identify security weaknesses and potential exploits.\nSecurity Review and Attack Simulation:\nEvaluate systems from the perspective of external attackers to identify vulnerabilities and assess overall security posture.\nSimulate attacks to understand potential impacts and prioritize remediation efforts.\nReporting and Recommendation:\nPrepare detailed reports documenting findings, risks, and recommended mitigation strategies.\nCommunicate results effectively to technical teams, management, and other stakeholders.\nCollaboration and Remediation:\nCollaborate closely with IT and engineering teams to prioritize and remediate identified vulnerabilities.\nAssist in implementing security controls and best practices to enhance overall security posture.\nAutomation and Tool Development:\nIntegrate security tools into development and CI/CD pipelines to automate security testing and validation processes.\nDevelop scripts and tools (using Python, PowerShell, etc.) to streamline security operations and enhance efficiency.\nQualifications & Technical skill:\nA bachelor's degree (preferably focus on IT/ computing but not mandatory)\nExperience in vulnerability assessment & penetration testing, focusing on web applications, mobile applications, and infrastructure (AWS, GCP)\nUnderstand standards and frameworks for vulnerability scanning and penetration testing processes such as OSSTMM, OWASP, PTES, etc.\nRelevant penetration test certifications such as OSCP, or equivalent is a plus\nBehavioral & soft skills required:\nA decent command on English and Vietnamese are required;\nSelf-starter with a proactive attitude and proven ability to work independently with minimal supervision.\nOwnership mindset, demonstrating high self-motivation in leading security initiatives and projects.\nContinuous learner with a strong appetite for experimentation and interest in automating security processes.\nExcellent analytical skills for assessing and solving complex security issues.\nClear and concise communicator adept at conveying security concepts to technical and non-technical stakeholders.\nProficient in creating comprehensive security reports and documentation for various audiences.\nCollaborative team player with proven effectiveness in cross-functional teamwork, sharing knowledge to enhance team capabilities.\nGood organizational skills, capable of maintaining detailed documentation for security processes and incidents.",
+    "salary": "Thỏa thuận",
+    "posted_date": "4 weeks ago",
+    "posted_timestamp": 1794074215,
+    "posted_date_display": "07/11/2026 (4 tuần trước)",
+    "tags": [
+      "Application Security"
+    ],
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [
+      "AWS",
+      "GCP",
+      "CI/CD Pipelines",
+      "Burp Suite Pro",
+      "OWASP Top 10",
+      "Python",
+      "Bash / Shell Scripting",
+      "Penetration Testing"
+    ],
+    "extracted_certs": [
+      "OSCP / OSDF"
+    ],
+    "english_level": "Not Specified",
+    "experience_years": "Lead / Manager"
+  },
+  {
     "id": "linkedin_4487544236",
     "title": "[HN/HCM] Senior Security Engineer (DevSecOps & Application Security)",
     "company": "Base Careers",
@@ -4131,27 +4171,6 @@
     ],
     "english_level": "Not Specified",
     "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4488097643",
-    "title": "Security Engineer - Offensive Security Team",
-    "company": "Kredivo Group",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/security-engineer-offensive-security-team-at-kredivo-group-4488097643",
-    "source": "LinkedIn",
-    "raw_description": "Security Engineer - Offensive Security Team",
-    "salary": "Thỏa thuận",
-    "posted_date": "4 weeks ago",
-    "posted_timestamp": 1793954050,
-    "posted_date_display": "06/11/2026 (4 tuần trước)",
-    "tags": [
-      "Application Security"
-    ],
-    "track": "Security Engineering & Infrastructure",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
   },
   {
     "id": "itviec_0705",
@@ -13295,19 +13314,30 @@
     "location": "Phường Chí Minh, Hai Duong, Vietnam",
     "url": "https://vn.linkedin.com/jobs/view/cyber-security-engineer-siem-soc-at-cmc-global-company-limited-4459496194",
     "source": "LinkedIn",
-    "raw_description": "Cyber Security Engineer (SIEM/SOC)",
+    "raw_description": "Job Description\nWe are seeking to expand our Cyber Security capabilities and are looking for an experienced Cyber Defense Center (CDC) Subject Matter Expert (SME) with expertise in SIEM, threat detection engineering, incident response, and data loss prevention. The ideal candidate will have a comprehensive understanding of various cybersecurity domains and will play a critical role in enhancing our cybersecurity posture. This role requires hands-on experience in detecting and responding to security threats, configuring detection tools, and collaborating with cross-functional teams to prevent cyber incidents.\nWe are looking for the mix of following skills and experience:\nSiem\nManage and configure SIEM to collect, analyze, and visualize security data.\nDesign and implement SIEM searches, alerts, and dashboards to detect suspicious activities and improve threat visibility.\nWork with IT and security teams to integrate SIEM with other security tools and platforms.\nThreat Detection Engineering\nDevelop, tune, and optimize threat detection mechanisms to identify potential threats in real-time.\nDesign custom detection rules, signatures, and use cases for various attack techniques and indicators of compromise (IoCs).\nPerform ongoing monitoring and analysis of threat trends, utilizing threat intelligence to enhance detection strategies.\nIncident Response\nLead incident response efforts by identifying, investigating, and responding to security incidents.\nPerform root cause analysis and implement corrective actions to prevent future occurrences.\nWork closely with IT and business teams to communicate the impact of security incidents and coordinate recovery efforts.\nData Loss Prevention (DLP)\nImplement and manage DLP solutions to monitor and prevent unauthorized access to sensitive data.\nDevelop and enforce DLP policies, ensuring compliance with industry standards and regulations.\nInvestigate DLP alerts and coordinate with teams to resolve data leakage incidents.\nCybersecurity Expertise Across Domains\nProvide guidance and expertise across multiple cybersecurity domains such as networksecurity, application security, identity and access management, and cloud security.\nStay updated on the latest security trends, vulnerabilities, and regulatory requirements.\nParticipate in risk assessments, security audits, and compliance activities.\nCollaboration And Mentorship\nCollaborate with other cybersecurity and IT teams to ensure integrated security defensesacross the organization.\nProvide mentorship and training to junior staff members, fostering a culture of continuous learning and improvement within the cybersecurity team.\nThreat Hunting\nProactively search for and identify cyber threats and malicious activities that evadetraditional detection methods.\nAnalyze security data and intelligence to uncover advanced persistent threats (APTs)and unknown threat patterns.\nDevelop and execute threat hunting playbooks and techniques using advanced tools and methodologies.\nCollaborate with security analysts and engineers to strengthen detection and prevention strategies based on threat-hunting insights.\nRequirements\nQualifications:\nEducation: Bachelor’s degree in Computer Science, Information Security, or a related field (or equivalent work experience).\nExperience: hands-on experience in cybersecurity roles, with a focus on SIEM, threatdetection engineering, incident response, and DLP.\nHands on: Fundamental understanding how security tools work instead of knowingwhich button to push.\nCertifications (not Necessary, But Nice To Have)\nGIAC Certified Incident Handler (GCIH)\nSplunk Certified Architect\nRequired Skills\nGeneral understanding of at least one SIEM architecture, queries, dashboarding, andalerting.\nKnowledge of threat detection techniques, SIEM solutions, and security operations.\nHands-on experience with incident response, root cause analysis, and forensic investigations.\nFamiliarity with DLP techniques for preventing data breaches.\nExcellent problem-solving skills, with the ability to make decisions under pressure during incidents.\nStrong communication skills to effectively collaborate with technical and non-technical stakeholders.\nPreferred Skills\nKnowledge of cloud security (AWS, Azure, GCP).\nFamiliarity with automation and scripting (e.g., Python, PowerShell).\nUnderstanding link between vulnerability management, penetration testing, and red teaming.\nBenefits\nPackage: 14 salary months + Project bonus (If any) + Extra package: 16M/year + Allowances shift working\nYoung and dynamic working environment.\nContinuous development of hard and soft skills through work and professional trainings.\nOpportunity to approach newest technology trends\nExciting leisure: sport and art events (football club, family day…)\nCompany’s labor policy completely pursuant to Vietnamese labor legislation plus other benefits offered by the company (Company trip, Holiday, etc.)\nHow To Apply\nPlease send your application via email: recruitment@cmcglobal.vn\n2+ years of experience\nBy submitting your application to recruitment@cmcglobal.vn, you acknowledge that you have read, understood, and agreed to CMC Global’s REGULATIONS ON THE PROTECTION OF CANDIDATES’ PERSONAL INFORMATION.\nYears of Experience Required\nRequired Education Level\nBachelor’s Degree\nJob Level\nMiddle/Senior\nWork Form\nFull-time\nEmail: recruitment@cmcglobal.vn",
     "salary": "Thỏa thuận",
     "posted_date": "3 months ago",
-    "posted_timestamp": 1788685078,
+    "posted_timestamp": 1788717415,
     "posted_date_display": "06/09/2026 (3 tháng trước)",
     "tags": [
       "DFIR"
     ],
     "track": "SOC Operations & Monitoring",
-    "extracted_skills": [],
-    "extracted_certs": [],
+    "extracted_skills": [
+      "Digital Forensics & Artifacts",
+      "Incident Response",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Python",
+      "Bash / Shell Scripting",
+      "Detection as Code / Sigma"
+    ],
+    "extracted_certs": [
+      "SANS GCFA / GCIH / GREM"
+    ],
     "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
+    "experience_years": "Lead / Manager"
   },
   {
     "id": "cissp_fb_3826172010882963",
@@ -16253,7 +16283,7 @@
     "raw_description": "POSTED AT 15/07/2025 12:00:19\nTier 3 (International Client)\nDepartment\nSecurity Dept\nLocation\nHanoi, Ho Chi Minh City\nEmployment type\nFull-time\nWork experience\nExperienced, Senior\nEnd date\nApplication until 31/12/2026\nSecurity\nOverview\nViettel Cyber Security One Member Limited Liability Company (VCS) focuses on the implementation, research, and in-depth development of information security products and solutions, while also providing cybersecurity (CS) products and services to large domestic and international organizations and enterprises.\nSome Notable Achievements Of VCS\nThe Champion of Pwn2Own 2023 & 2024. Previously, VCS consistently ranked in the Top Five positions at Pwn2Own Tokyo 2020, Vancouver 2021, and Toronto 2022.\nIn addition to Pwn2Own, VCS has consistently made its mark and topped numerous prestigious cybersecurity attack rankings and competitions worldwide, including those held by Microsoft, Bugcrowd, Google, Oracle, and others.\nVCS has exploited over 400 Zero-day security vulnerabilities on major platforms and systems of Microsoft, Oracle, Jenkins, and others.\nReceived 11 awards at the Cybersecurity Excellence Awards 2023, surpassing more than 800 nominations from leading global cybersecurity solution providers.\nGlobal InfoSec Awards 2023 (Cyber Defense Magazine)\nIT World Awards 2023: https://globeeawards.com/technology/winners/\nViettel Cyber Security excelled in achieving the Gold award in the Best Cyber Security Company in Asia category for 2023.\n07 Gold awards for products: Network Security Monitoring Solution (VCS-CyM), Abnormal Behavior Analysis Solution (VCS-KIAN), Network Security Orchestration, Automation and Response Solution (VCS-CyCir), Endpoint Anomaly Detection Solution (VCS-aJiant), Secure Remote Working Solution for Enterprises (VCS M-Suite); Cyber Threat Intelligence Solution (VCS-Threat Intelligence); Network Security Vulnerability Management and Control Solution (VCS-V2S).\n03 Gold award for services: Managed Security Services (MSS), Penetration Testing Service (Pentest), IoT Security Assessment Service.\nResponsibilities\nJob Description:\n– Monitor and analyze advanced security alerts across Endpoint, Network, and Gateway layers to detect and respond to cyberattacks.\n– Proactive Threat hunting\n– Investigate and respond to complex incidents, provide expert-level triage, and escalate to response teams as needed.\n– Develop and document standard operating procedures (SOPs)\n– Create and refine automated playbooks and detection use cases to improve SOC efficiency.\n– Ensure SLA compliance for international clients, including those in regulated sectors (finance, government, etc.).\n– Collaborate with global teams to support multi-region SOC operations.\nQualifications\nEducational Background:\n– Bachelor’s degree in: Information Security; Information Technology, Computer Science, Mathematics-Informatics…\n– English proficiency equivalent to TOEIC 650 or higher\nRequirements/Competencies:\n– 5 years of experience providing SOC (Security Operations Center) services for multiple clients in Asia, US – UK…\n– Solid understanding of cybersecurity and common attack methods (CEH, Security+ certifications preferred or equivalent experience).\n– Proficient in using SOC ecosystem tools and portals (SIEM, SOAR, EDR, NSM, Email Security, WAF, Cloudrity).\n– Capable of analyzing and detecting malware components.\n– Skilled in using forensic and monitoring tools: Autoruns, Procexp, TCPView, PCHunter, and Linux command-line tools (ls, ps, netstat, cat, iptables, last, lastlog).\n– Holding a\nForensic certification (e.g., CHFI)\nor equivalent is a plus.\n– Specialized knowledge in one of the two areas:\nMalware Attack\nor\nWeb Attack\n.\n– Preferred certifications:\nCEH, OSCP\n.\nSoft Skills:\n– Strong teamwork and stress management skills.\n– Good information research and analysis capability.\nPreferred Candidate Profiles\n– Candidates currently residing in\nIndia\n,\nPhilippines\n, or\nVietnam\n.\n– Candidates with prior experience supporting clients in regulated industries (banking, telecom, government).\nBenefits & perks\nCompetitive annual total income package\nOpportunity to work with diverse domestic and international clients\nAnnual salary review in March\nMIC health and personal accident insurance (coverage up to 600 million VND/year)\nAnnual health check-up\nAwards recognizing performance and timely outstanding contributions\n100% sponsorship for in-depth international professional certification based on position (in case of unsuccessful attempt, don’t worry, VCS will support 50% of the exam fee), special bonuses for employees achieving international professional certifications\nContinuous investment in the latest and most up-to-date learning materials in the field of Information Security from leading global vendors and institutes\n100% of employees are provided with an Udemy eLearning account – learn anytime, anywhere\nFree participation in professional knowledge sharing programs and seminars from leading domestic and international speakers\nWorking in a Grade A office – Landmark 72 building with a green space complex and a private area for gym and entertainment (billiards, PES, café, reading, Pingpong)\n30-minute relaxation daily with Happy hours (4:00 PM – 4:30 PM)\nSports activities: Football, Billiards, Poker, PES clubs, etc\n12 days of annual leave according to Labor Law and 3 days of company vacation, traditional holiday on 22/12\nPersonal birthday celebrations: Gifts and birthday cake from the Company\nParticipation in company events: Quarterly team building activities, monthly birthday celebrations, Year End Party, vacations, International Women’s Day (March 8th), Vietnamese Women’s Day (October 20th) (female employees recieve ½ day off), Viettel Group birthday on June 1st, etc\nAPPLICATION FORM\nAPPLY THIS JOB\nCandidate information\nFull name *\nEmail *\nPhone number *\nLinkedIn/GitHub\nSend form *\nWebsite / URL *\nYour CV *\nPDF format\nMaximum file size 5 MB.\nNo file chosen\nReferral Source\nHow were you referred?\nSelf apply Third-party referral Internal employee referral\nReferral code *\nEnter the referral code provided by your partner or recruitment collaborator.\nReferrer email *\nEnter the work email of the internal employee who referred you.\nAgree to Personal Data Protection Policy\nIn accordance with the provisions of the Law on Protection of Personal Data No. 91/2025/QH15 dated June 26, 2025, by checking the boxes below, the Candidate confirms that they have read, understood, and agree to allow Viettel Cyber Security One Member Limited Liability Company (VCS) to process their personal data for each specific purpose stated below. If the Candidate does not agree, we regret that we cannot process the application. The Candidate may withdraw their consent at any time through Customer Service channels, including the hotline +84 382 360 360 or email vcs.care@viettel.com.vn.\nAcceptance of the purposes for processing the Candidate's personal data and our Statement on Processing and Protection of Personal Data of Recruitment Candidates: *\n1. Executing the full recruitment and onboarding cycle: from screening, background checks, and assessments to contract finalization, talent pool management, and internal reporting.\nView our Personal Data Protection Policy\nRelated jobs\nBridge System Engineer (BrSE)\nTokyo, Japan\nSenior\nView detail Bridge System Engineer (BrSE)\nBusiness Planning and Operations Specialist\nHanoi\nSpecialist\nView detail Business Planning and Operations Specialist\nSecurity Engineer\nHanoi\nSpecialist\nView detail Security Engineer\nAI ENGINEER – GEN AI\nHanoi\nSenior\nView detail AI ENGINEER – GEN AI\nPenetration Tester\nHanoi\nHo Chi Minh City Experienced\nView detail Penetration Tester\nSOC Tier 3\nHanoi\nHo Chi Minh City Experienced\nView detail SOC Tier 3\nView more jobs",
     "salary": "Thỏa thuận",
     "posted_date": "4 months ago",
-    "posted_timestamp": 1786093078,
+    "posted_timestamp": 1786125415,
     "posted_date_display": "07/08/2026 (4 tháng trước)",
     "tags": [
       "DFIR"
@@ -16279,19 +16309,25 @@
     "location": "Hanoi, Hanoi, Vietnam",
     "url": "https://vn.linkedin.com/jobs/view/cyber-incident-responder-network-at-viettel-cyber-security-careers-4449067591",
     "source": "LinkedIn",
-    "raw_description": "Cyber Incident Responder (Network)",
+    "raw_description": "POSTED AT 19/04/2025 19:17:38\nCyber Incident Responder (Network)\nDepartment\nTrung tâm sản phẩm\nLocation\nHanoi\nEmployment type\nFull-time\nWork experience\nExperienced\nEnd date\nApplication until 31/12/2026\nSecurity\nOverview\nViettel Cyber Security One Member Limited Liability Company (VCS) focuses on the implementation, research, and in-depth development of information security products and solutions, while also providing cybersecurity (CS) products and services to large domestic and international organizations and enterprises.\nSome Notable Achievements Of VCS\nThe Champion of Pwn2Own 2023 & 2024. Previously, VCS consistently ranked in the Top Five positions at Pwn2Own Tokyo 2020, Vancouver 2021, and Toronto 2022.\nIn addition to Pwn2Own, VCS has consistently made its mark and topped numerous prestigious cybersecurity attack rankings and competitions worldwide, including those held by Microsoft, Bugcrowd, Google, Oracle, and others.\nVCS has exploited over 400 Zero-day security vulnerabilities on major platforms and systems of Microsoft, Oracle, Jenkins, and others.\nReceived 11 awards at the Cybersecurity Excellence Awards 2023, surpassing more than 800 nominations from leading global cybersecurity solution providers.\nGlobal InfoSec Awards 2023 (Cyber Defense Magazine)\nIT World Awards 2023: https://globeeawards.com/technology/winners/\nViettel Cyber Security excelled in achieving the Gold award in the Best Cyber Security Company in Asia category for 2023.\n07 Gold awards for products: Network Security Monitoring Solution (VCS-CyM), Abnormal Behavior Analysis Solution (VCS-KIAN), Network Security Orchestration, Automation and Response Solution (VCS-CyCir), Endpoint Anomaly Detection Solution (VCS-aJiant), Secure Remote Working Solution for Enterprises (VCS M-Suite); Cyber Threat Intelligence Solution (VCS-Threat Intelligence); Network Security Vulnerability Management and Control Solution (VCS-V2S).\n03 Gold award for services: Managed Security Services (MSS), Penetration Testing Service (Pentest), IoT Security Assessment Service.\nResponsibilities\nJob Description:\n– Investigate, analyze, and respond to cybersecurity incidents occurring on the organization’s IT infrastructure\n– Identify specific vulnerabilities and weaknesses and provide recommendations for quick and thorough remediation\n– Participate in handling network infrastructure incidents for customers, especially DDoS attacks. Develop service recovery strategies\nQualifications\nEducational Background:\n– Bachelor’s degree in: Information Security; Information Technology, Computer Science, Mathematics-Informatics…\n– English proficiency equivalent to TOEIC 650 or higher\nRequirements/Competencies:\n– Knowledge of network models, network protocols, OSI model, TCP/IP…\n– Knowledge of routing and switching protocols (Layer 2, Layer 3) such as: VLAN, STP, static route, OSPF, BGP…\n– Basic knowledge of DNS, HTTP/S, SSL, TLS…\n– Knowledge of how Windows and Linux operating systems work. Understanding of basic OS concepts and components, including: file, process, command line, thread, services, library, memory, disks, OS API, User Mode, Kernel Mode\nPreferred:\n– Knowledge of web security and DDoS attacks\n– Knowledge of ISP networks or Enterprise network models, experience in operating/monitoring ISP or Enterprise networks\n– Possession of one of the following Network or Security certifications is an advantage, for example: Network certifications such as CCNP, CCIE, JNCIE, or network security certifications such as CCNP Security, OSCP, CCIE Security…\nBenefits & perks\nCompetitive annual total income package\nOpportunity to work with diverse domestic and international clients\nAnnual salary review in March\nMIC health and personal accident insurance (coverage up to 600 million VND/year)\nAnnual health check-up\nAwards recognizing performance and timely outstanding contributions\n100% sponsorship for in-depth international professional certification based on position (in case of unsuccessful attempt, don’t worry, VCS will support 50% of the exam fee), special bonuses for employees achieving international professional certifications\nContinuous investment in the latest and most up-to-date learning materials in the field of Information Security from leading global vendors and institutes\n100% of employees are provided with an Udemy eLearning account – learn anytime, anywhere\nFree participation in professional knowledge sharing programs and seminars from leading domestic and international speakers\nWorking in a Grade A office – Landmark 72 building with a green space complex and a private area for gym and entertainment (billiards, PES, café, reading, Pingpong)\n30-minute relaxation daily with Happy hours (4:00 PM – 4:30 PM)\nSports activities: Football, Billiards, Poker, PES clubs, etc\n12 days of annual leave according to Labor Law and 3 days of company vacation, traditional holiday on 22/12\nPersonal birthday celebrations: Gifts and birthday cake from the Company\nParticipation in company events: Quarterly team building activities, monthly birthday celebrations, Year End Party, vacations, International Women’s Day (March 8th), Vietnamese Women’s Day (October 20th) (female employees recieve ½ day off), Viettel Group birthday on June 1st, etc\nAPPLICATION FORM\nAPPLY THIS JOB\nCandidate information\nFull name *\nEmail *\nPhone number *\nLinkedIn/GitHub\nSend form *\nWebsite / URL *\nYour CV *\nPDF format\nMaximum file size 5 MB.\nNo file chosen\nReferral Source\nHow were you referred?\nSelf apply Third-party referral Internal employee referral\nReferral code *\nEnter the referral code provided by your partner or recruitment collaborator.\nReferrer email *\nEnter the work email of the internal employee who referred you.\nAgree to Personal Data Protection Policy\nIn accordance with the provisions of the Law on Protection of Personal Data No. 91/2025/QH15 dated June 26, 2025, by checking the boxes below, the Candidate confirms that they have read, understood, and agree to allow Viettel Cyber Security One Member Limited Liability Company (VCS) to process their personal data for each specific purpose stated below. If the Candidate does not agree, we regret that we cannot process the application. The Candidate may withdraw their consent at any time through Customer Service channels, including the hotline +84 382 360 360 or email vcs.care@viettel.com.vn.\nAcceptance of the purposes for processing the Candidate's personal data and our Statement on Processing and Protection of Personal Data of Recruitment Candidates: *\n1. Executing the full recruitment and onboarding cycle: from screening, background checks, and assessments to contract finalization, talent pool management, and internal reporting.\nView our Personal Data Protection Policy\nRelated jobs\nBridge System Engineer (BrSE)\nTokyo, Japan\nSenior\nView detail Bridge System Engineer (BrSE)\nBusiness Planning and Operations Specialist\nHanoi\nSpecialist\nView detail Business Planning and Operations Specialist\nSecurity Engineer\nHanoi\nSpecialist\nView detail Security Engineer\nAI ENGINEER – GEN AI\nHanoi\nSenior\nView detail AI ENGINEER – GEN AI\nPenetration Tester\nHanoi\nHo Chi Minh City Experienced\nView detail Penetration Tester\nSOC Tier 3\nHanoi\nHo Chi Minh City Experienced\nView detail SOC Tier 3\nView more jobs",
     "salary": "Thỏa thuận",
     "posted_date": "4 months ago",
-    "posted_timestamp": 1786064049,
+    "posted_timestamp": 1786125415,
     "posted_date_display": "07/08/2026 (4 tháng trước)",
     "tags": [
       "Incident Response"
     ],
-    "track": "Other / An toàn Thông tin Chung",
-    "extracted_skills": [],
-    "extracted_certs": [],
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [
+      "CI/CD Pipelines",
+      "REST API Integration",
+      "Penetration Testing"
+    ],
+    "extracted_certs": [
+      "OSCP / OSDF"
+    ],
     "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
+    "experience_years": "Lead / Manager"
   },
   {
     "id": "linkedin_4449066591",
@@ -16303,7 +16339,7 @@
     "raw_description": "POSTED AT 19/04/2025 18:14:10\nCyber Incident Responder\nDepartment\nTrung tâm Giám sát và Phản ứng trên không gian mạng\nLocation\nHanoi\nEmployment type\nFull-time\nWork experience\nExperienced\nEnd date\nApplication until 31/12/2026\nSecurity\nOverview\nViettel Cyber Security One Member Limited Liability Company (VCS) focuses on the implementation, research, and in-depth development of information security products and solutions, while also providing cybersecurity (CS) products and services to large domestic and international organizations and enterprises.\nSome Notable Achievements Of VCS\nThe Champion of Pwn2Own 2023 & 2024. Previously, VCS consistently ranked in the Top Five positions at Pwn2Own Tokyo 2020, Vancouver 2021, and Toronto 2022.\nIn addition to Pwn2Own, VCS has consistently made its mark and topped numerous prestigious cybersecurity attack rankings and competitions worldwide, including those held by Microsoft, Bugcrowd, Google, Oracle, and others.\nVCS has exploited over 400 Zero-day security vulnerabilities on major platforms and systems of Microsoft, Oracle, Jenkins, and others.\nReceived 11 awards at the Cybersecurity Excellence Awards 2023, surpassing more than 800 nominations from leading global cybersecurity solution providers.\nGlobal InfoSec Awards 2023 (Cyber Defense Magazine)\nIT World Awards 2023: https://globeeawards.com/technology/winners/\nViettel Cyber Security excelled in achieving the Gold award in the Best Cyber Security Company in Asia category for 2023.\n07 Gold awards for products: Network Security Monitoring Solution (VCS-CyM), Abnormal Behavior Analysis Solution (VCS-KIAN), Network Security Orchestration, Automation and Response Solution (VCS-CyCir), Endpoint Anomaly Detection Solution (VCS-aJiant), Secure Remote Working Solution for Enterprises (VCS M-Suite); Cyber Threat Intelligence Solution (VCS-Threat Intelligence); Network Security Vulnerability Management and Control Solution (VCS-V2S).\n03 Gold award for services: Managed Security Services (MSS), Penetration Testing Service (Pentest), IoT Security Assessment Service.\nAbout Security Operation Center is responsible for monitoring and handling information security issues to detect, analyze, respond to, prevent, and investigate security incidents, ensuring cybersecurity for an organization. The SOC currently manages and provides services to nearly 100 clients, including government ministries and agencies, and multi-industry organizations and enterprises both domestically and internationally.\nResponsibilities\nJob Description:\n– Investigate, analyze, and respond to cybersecurity incidents occurring on the organization’s IT infrastructure.\n– Identify specific vulnerabilities and weaknesses and provide recommendations for quick and thorough remediation.\n– Hunt across the entire system, identifying compromised components based on the TTPs (Techniques, Tactics, Procedures) of attack groups.\n– Conduct in-depth analysis of hacker tools used in attacks (Malware, Webshell, Hacktool, etc.).\nQualifications\nEducational Background:\n– Bachelor’s degree in: Information Security; Information Technology, Computer Science, Mathematics-Informatics…\n– English proficiency equivalent to TOEIC 650 or higher\nRequirements/Competencies:\n– Knowledge and methods for incident response and handling\n– Knowledge of intrusion detection methods and techniques to identify intrusion attacks based on the host and network layers\n– Knowledge of cyber attack phases (e.g., reconnaissance, scanning, enumeration, gaining access, privilege escalation, maintaining access, covering tracks…)\n– Ability to recognize and differentiate between various types of vulnerabilities and related attacks\n– Knowledge of application security risks (e.g., OWASP Top 10)\n– Knowledge of system and application security threats and vulnerabilities (e.g., buffer overflow, malware, XSS, SQLi, Injection, hijacking…)\n– Knowledge of malware analysis methods\nPreferred\n– Participation in Malware Reverse Engineering/Web Security courses.\n– Certifications such as CEH, OSCP, GREM, GCTI…\nSoft Skills\n– Good teamwork skills and ability to work well under pressure\n– Information seeking skills\n– Compliance with discipline, punctuality, and level of commitment\nBenefits & perks\nCompetitive annual total income package\nOpportunity to work with diverse domestic and international clients\nAnnual salary review in March\nMIC health and personal accident insurance (coverage up to 600 million VND/year)\nAnnual health check-up\nAwards recognizing performance and timely outstanding contributions\n100% sponsorship for in-depth international professional certification based on position (in case of unsuccessful attempt, don’t worry, VCS will support 50% of the exam fee), special bonuses for employees achieving international professional certifications\nContinuous investment in the latest and most up-to-date learning materials in the field of Information Security from leading global vendors and institutes\n100% of employees are provided with an Udemy eLearning account – learn anytime, anywhere\nFree participation in professional knowledge sharing programs and seminars from leading domestic and international speakers\nWorking in a Grade A office – Landmark 72 building with a green space complex and a private area for gym and entertainment (billiards, PES, café, reading, Pingpong)\n30-minute relaxation daily with Happy hours (4:00 PM – 4:30 PM)\nSports activities: Football, Billiards, Poker, PES clubs, etc\n12 days of annual leave according to Labor Law and 3 days of company vacation, traditional holiday on 22/12\nPersonal birthday celebrations: Gifts and birthday cake from the Company\nParticipation in company events: Quarterly team building activities, monthly birthday celebrations, Year End Party, vacations, International Women’s Day (March 8th), Vietnamese Women’s Day (October 20th) (female employees recieve ½ day off), Viettel Group birthday on June 1st, etc\nAPPLICATION FORM\nAPPLY THIS JOB\nCandidate information\nFull name *\nEmail *\nPhone number *\nLinkedIn/GitHub\nSend form *\nWebsite / URL *\nYour CV *\nPDF format\nMaximum file size 5 MB.\nNo file chosen\nReferral Source\nHow were you referred?\nSelf apply Third-party referral Internal employee referral\nReferral code *\nEnter the referral code provided by your partner or recruitment collaborator.\nReferrer email *\nEnter the work email of the internal employee who referred you.\nAgree to Personal Data Protection Policy\nIn accordance with the provisions of the Law on Protection of Personal Data No. 91/2025/QH15 dated June 26, 2025, by checking the boxes below, the Candidate confirms that they have read, understood, and agree to allow Viettel Cyber Security One Member Limited Liability Company (VCS) to process their personal data for each specific purpose stated below. If the Candidate does not agree, we regret that we cannot process the application. The Candidate may withdraw their consent at any time through Customer Service channels, including the hotline +84 382 360 360 or email vcs.care@viettel.com.vn.\nAcceptance of the purposes for processing the Candidate's personal data and our Statement on Processing and Protection of Personal Data of Recruitment Candidates: *\n1. Executing the full recruitment and onboarding cycle: from screening, background checks, and assessments to contract finalization, talent pool management, and internal reporting.\nView our Personal Data Protection Policy\nRelated jobs\nBridge System Engineer (BrSE)\nTokyo, Japan\nSenior\nView detail Bridge System Engineer (BrSE)\nBusiness Planning and Operations Specialist\nHanoi\nSpecialist\nView detail Business Planning and Operations Specialist\nSecurity Engineer\nHanoi\nSpecialist\nView detail Security Engineer\nAI ENGINEER – GEN AI\nHanoi\nSenior\nView detail AI ENGINEER – GEN AI\nPenetration Tester\nHanoi\nHo Chi Minh City Experienced\nView detail Penetration Tester\nSOC Tier 3\nHanoi\nHo Chi Minh City Experienced\nView detail SOC Tier 3\nView more jobs",
     "salary": "Thỏa thuận",
     "posted_date": "4 months ago",
-    "posted_timestamp": 1786064049,
+    "posted_timestamp": 1786125415,
     "posted_date_display": "07/08/2026 (4 tháng trước)",
     "tags": [
       "Incident Response"
@@ -16702,23 +16738,19 @@
     "location": "Ho Chi Minh City, Vietnam",
     "url": "https://vn.linkedin.com/jobs/view/cloud-security-engineer-at-sky-mavis-4392190689",
     "source": "LinkedIn",
-    "raw_description": "About Sky Mavis\nSky Mavis is building the future of gaming. We’re the creators of Axie Infinity, the most successful Web3 game ever, and Ronin, a purpose-built blockchain that ranked as the 4th most-used chain in 2024, behind Ethereum, Bitcoin, and Solana.\nWe’ve processed over $4.3 billion in on-chain volume and are backed by more than $170 million from top-tier investors, including a16z, Accel, Libertus Capital, and Paradigm.\nOur team moves fast, builds with intention, and believes in a world where players truly own what they earn. If you’re excited by open economies, massive scale, and shaping new digital frontiers, join us.\nAbout The Role\nThe Security team drives Web2 and Web3 security for all of Sky Mavis games and digital assets, including the Ronin blockchain network, Ronin wallet, and more. With experience spanning many blockchain startups as well as recognized companies (Coinbase, Circle, JP Morgan Chase, Microsoft, Amazon, etc), the security team is building strong security policies and SDLC processes.\nThe Cloud Security Engineer is responsible for the security of Sky Mavis cloud infrastructure and processes that allow the engineering team to provision infrastructure to run services that power Axie Infinity and Ronin products in a simple, safe, and secure manner.\nSky Mavis is fast adopting GenAI solutions to 100x our engineers. The security engineer will have the opportunity to learn and leverage AI to enhance and automate their workstream to improve our security best practices. This role is based in Ho Chi Minh City, Vietnam.\nWhat You’ll Do\nSecurity assessments: Learn, build, improve, and maintain cloud provisioning services written in Terraform. Perform internal and external assessments of Sky Mavis’ cloud infrastructure. Identify gaps in security coverage and potential vulnerabilities/risks.\nMonitoring: Ensure logging of all resources and continuously monitor the infrastructure. Leverage GenAI to automate scanning and filtering (to reduce false positives) of security alerts.\nIncident response: Maintain and update a runbook of procedures for handling and escalating security incidents.\nEvaluate new technology: Identify and evaluate new security technologies/tooling to adopt internally to continuously improve Sky Mavis’ security posture.\nDrive impact: Identify security gaps and drive positive change to improve Sky Mavis’ security posture.\nCross-functional collaboration: Work with engineering and growth teams to deliver on product initiatives. Works well with others and is highly responsive.\nWhat We Look For\nEducation: Bachelor's or master's degree in computer science or related field.\nExperience: 2+ years in software engineering. Designed, built, scaled, and maintained backend services and infrastructure.\nSkills/Knowledge: Hands-on expertise in cloud security, infrastructure-as-code (terraform), HMS.\nAttitude: Bias for action, driven to learn, top talent.\nStrong communicator and active listener: Clear communication (English) and capable of building trust across diverse teams.\nBonus: Gamer, active crypto user, does hackathons on weekends.\nNice to Have:\nExperience with deploying and hosting blockchain nodes.\nPython scripting.",
+    "raw_description": "Cloud Security Engineer",
     "salary": "Thỏa thuận",
     "posted_date": "7 months ago",
-    "posted_timestamp": 1778288049,
+    "posted_timestamp": 1778349415,
     "posted_date_display": "09/05/2026 (7 tháng trước)",
     "tags": [
       "Cloud Security"
     ],
     "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [
-      "Incident Response",
-      "Terraform (IaC)",
-      "Python"
-    ],
+    "extracted_skills": [],
     "extracted_certs": [],
     "english_level": "Not Specified",
-    "experience_years": "Senior"
+    "experience_years": "Mid-Level"
   },
   {
     "id": "linkedin_4405341548",
