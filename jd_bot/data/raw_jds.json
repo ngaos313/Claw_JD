@@ -44,6 +44,27 @@
     "experience_years": "Mid-Level"
   },
   {
+    "id": "careerviet_35C9005C",
+    "title": "Chuyên Viên Xử Lý Nợ Hiện Trường - Toàn Quốc",
+    "company": "Ngân hàng Việt Nam Thương Tín",
+    "location": "Hồ Chí MinhAn Giang",
+    "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-xu-ly-no-hien-truong-toan-quoc.35C9005C.html",
+    "source": "CareerViet",
+    "raw_description": "Phúc lợi\nChế độ bảo hiểm\nDu Lịch\nPhụ cấp\nĐồng phục\nChế độ thưởng\nChăm sóc sức khỏe\nĐào tạo\nTăng lương\nCông tác phí\nPhụ cấp thâm niên\nNghỉ phép năm\nĐịa điểm\nHồ Chí Minh\nAn Giang",
+    "salary": "Cạnh tranh",
+    "posted_date": "31-01-2027",
+    "posted_timestamp": 1801353600,
+    "posted_date_display": "31/01/2027",
+    "tags": [
+      "an-toan-thong-tin"
+    ],
+    "track": "Other / An toàn Thông tin Chung",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
     "id": "careerviet_35C8F6A0",
     "title": "Chuyên Viên Cao Cấp Kiểm Toán Nội Bộ",
     "company": "CÔNG TY TÀI CHÍNH TÍN DỤNG TIÊU DÙNG TNHH MTV AEON",
@@ -411,27 +432,6 @@
     "experience_years": "Junior / Entry"
   },
   {
-    "id": "careerviet_35C8AA5F",
-    "title": "Chuyên viên Định giá tài sản tại Ninh Bình",
-    "company": "NGÂN HÀNG TMCP NGOẠI THƯƠNG VIỆT NAM (VIETCOMBANK)",
-    "location": "Ninh Bình",
-    "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-dinh-gia-tai-san-tai-ninh-binh.35C8AA5F.html",
-    "source": "CareerViet",
-    "raw_description": "Mô tả Công việc\nĐể đảm bảo hồ sơ được tiếp nhận xử lý, ứng viên cần nộp hồ sơ ứng tuyển trên website tuyển dụng chính thức của Vietcombank tại địa chỉ:\ntuyendung.vietcombank.com.vn\nTT Định giá tài sản cần tuyển dụng 01 chỉ tiêu Chuyên viên Định giá tài sản tại Ninh Bình (làm việc tại VCB Ninh Bình)\nThời gian nhận hồ sơ: đến hết ngày 27/10/2026.\nLưu ý về hồ sơ:\nỨng viên tải về\nPHIẾU DỰ TUYỂN\n, điền thông tin và đính kèm vào phần \"Sơ yếu lý lịch/CV\". Các tài liệu khác chứng minh trình độ chuyên môn, kinh nghiệm (bằng cấp, chứng chỉ,...) đáp ứng tiêu chuẩn tuyển dụng sẽ đính kèm vào \"Tài liệu bổ sung\".\nMô tả công việc\n1. Thực hiện các công việc liên quan đến công tác định giá TSBĐ:\n- Thực hiện định giá TSBĐ và có ý kiến liên quan đến thẩm định TSBĐ, tuân thủ quy định, quy trình và tiến độ công việc.\n- Kiểm tra, giám sát và đánh giá chất lượng công việc định giá TSBĐ tại các đơn vị được phân công.\n- Xây dựng cơ sở dữ liệu về giá tài sản và danh mục TSBĐ tại địa bàn quản lý.\n- Phối hợp thu thập thông tin, đề xuất danh sách công ty có chức năng thẩm định giá theo quy định của pháp luật để VCB hợp tác trong công tác định giá TSBĐ.\n2. Tham gia đào tạo, tập huấn, hướng dẫn/hỗ trợ/giải đáp thắc mắc cho các đơn vị liên quan đến công tác định giá TSBĐ.\n3. Thực hiện các báo cáo định kỳ/đột xuất theo yêu cầu.\n4. Tham gia các lớp đào tạo, tập huấn nghiệp vụ theo kế hoạch của Trung tâm và VCB.\n5. Thực hiện các nhiệm vụ khác có liên quan do Ban Giám đốc Trung tâm/Lãnh đạo khu vực giao.",
-    "salary": "Cạnh tranh",
-    "posted_date": "14-12-2026",
-    "posted_timestamp": 1797206400,
-    "posted_date_display": "14/12/2026",
-    "tags": [
-      "an-toan-thong-tin"
-    ],
-    "track": "Other / An toàn Thông tin Chung",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
-  },
-  {
     "id": "careerviet_35C8AA5E",
     "title": "Chuyên viên Định giá tài sản tại Tây Ninh",
     "company": "NGÂN HÀNG TMCP NGOẠI THƯƠNG VIỆT NAM (VIETCOMBANK)",
@@ -497,6 +497,62 @@
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Lead / Manager"
+  },
+  {
+    "id": "vietnamworks_2139585",
+    "title": "Kỹ sư Phân tích An ninh mạng (Tiếng Anh tốt)",
+    "company": "Navigos Search's Client",
+    "location": "Việt Nam",
+    "url": "https://www.vietnamworks.com/ky-su-phan-tich-an-ninh-mang-tieng-anh-tot-2139585-jv",
+    "source": "VietnamWorks",
+    "raw_description": "Giám sát hệ thống an ninh mạng, phân tích cảnh báo và phát hiện các nguy cơ bảo mật.\nĐiều tra, xử lý sự cố an ninh thông tin.\nThực hiện vulnerability assessment, phối hợp khắc phục lỗ hổng bảo mật.\nTham gia xây dựng chính sách, quy trình và nâng cao nhận thức bảo mật trong...\nTốt nghiệp CNTT, Computer Science hoặc chuyên ngành liên quan.\nCó kinh nghiệm thực tế trong lĩnh vực Cybersecurity.\nCó kinh nghiệm với SIEM, IDS/IPS, Firewall, Antivirus và EDR.\nƯu tiên ứng viên từng sử dụng Azure Sentinel, FortiGate, CrowdStrike, Microsoft Defender XDR.\nHiểu biết về ISO 27001, COBIT, CIS Controls.\nTiếng Anh giao tiếp tốt.",
+    "salary": "Tới 70tr ₫/tháng",
+    "posted_date": "2026-12-08T10:10:03+07:00",
+    "posted_timestamp": 1796724603,
+    "posted_date_display": "08/12/2026",
+    "tags": [
+      "security engineer",
+      "Siem",
+      "Ids/Ips, Firewall Và Edr",
+      "Vulnerability Scanning"
+    ],
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [
+      "Incident Response",
+      "Azure",
+      "ISO 27001"
+    ],
+    "extracted_certs": [],
+    "english_level": "Intermediate",
+    "experience_years": "Mid-Level"
+  },
+  {
+    "id": "vietnamworks_2139578",
+    "title": "Cyber Security Analyst Engineer (Tiếng Anh tốt)",
+    "company": "Navigos Search's Client",
+    "location": "Việt Nam",
+    "url": "https://www.vietnamworks.com/cyber-security-analyst-engineer-tieng-anh-tot-2139578-jv",
+    "source": "VietnamWorks",
+    "raw_description": "Giám sát hệ thống an ninh mạng, phân tích cảnh báo và phát hiện các nguy cơ bảo mật.\nĐiều tra, xử lý sự cố an ninh thông tin.\nThực hiện vulnerability assessment, phối hợp khắc phục lỗ hổng bảo mật.\nTham gia xây dựng chính sách, quy trình và nâng cao nhận thức bảo mật trong...\nTốt nghiệp CNTT, Computer Science hoặc chuyên ngành liên quan.\nCó kinh nghiệm thực tế trong lĩnh vực Cybersecurity.\nCó kinh nghiệm với SIEM, IDS/IPS, Firewall, Antivirus và EDR.\nƯu tiên ứng viên từng sử dụng Azure Sentinel, FortiGate, CrowdStrike, Microsoft Defender XDR.\nHiểu biết về ISO 27001, COBIT, CIS Controls.\nTiếng Anh giao tiếp tốt.",
+    "salary": "Tới 70tr ₫/tháng",
+    "posted_date": "2026-12-08T09:58:22+07:00",
+    "posted_timestamp": 1796723902,
+    "posted_date_display": "08/12/2026",
+    "tags": [
+      "security engineer",
+      "Siem",
+      "Ids/Ips, Firewall Và Edr",
+      "Vulnerability Scanning"
+    ],
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [
+      "Incident Response",
+      "Azure",
+      "ISO 27001"
+    ],
+    "extracted_certs": [],
+    "english_level": "Intermediate",
+    "experience_years": "Mid-Level"
   },
   {
     "id": "linkedin_4499249295",
@@ -652,7 +708,7 @@
     "salary": "Tới $ 5,000 /tháng",
     "posted_date": "2026-12-04T11:24:13+07:00",
     "posted_timestamp": 1796383453,
-    "posted_date_display": "04/12/2026 (2 ngày trước)",
+    "posted_date_display": "04/12/2026 (3 ngày trước)",
     "tags": [
       "an toan thong tin",
       "IT Security",
@@ -782,6 +838,29 @@
     "experience_years": "Mid-Level"
   },
   {
+    "id": "careerviet_35C8F112",
+    "title": "Chuyên viên Chính sách an ninh thông tin (chuyên về Chính sách, tuân thủ)",
+    "company": "NGÂN HÀNG TMCP NGOẠI THƯƠNG VIỆT NAM (VIETCOMBANK)",
+    "location": "Hà Nội",
+    "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-chinh-sach-an-ninh-thong-tin-chuyen-ve-chinh-sach-tuan-thu.35C8F112.html",
+    "source": "CareerViet",
+    "raw_description": "Mô tả Công việc\nĐể đảm bảo hồ sơ được tiếp nhận xử lý, ứng viên cần nộp hồ sơ ứng tuyển trên website tuyển dụng chính thức của Vietcombank tại địa chỉ:\ntuyendung.vietcombank.com.vn\nI. Mô tả công việc:\n1.\nPhối hợp x\nây dựng và hoàn thiện cơ chế, chính sách, quy định nội bộ về ATTT\ntrong phạm vi được phân công:\n- Phối hợp xây dựng, rà soát và đề xuất sửa đổi, bổ sung hoặc thay thế các cơ chế, chính sách, quy định nội bộ về ATTT của VCB nhằm đáp ứng yêu cầu thực tiễn hoạt động và phù hợp với quy định của pháp luật hiện hành.\n- Xây dựng kế hoạch đánh giá, kiểm thử ATTT các hệ thống hạ tầng, ứng dụng CNTT; phân tích các nguy cơ rủi ro về CNTT để đề xuất và kiểm tra, giám sát việc thực hiện các biện pháp đảm bảo ATTT cho hệ thống CNTT của VCB.\n- Xây dựng quy trình phản ứng với các sự cố ATTT. Triển khai phản ứng với các sự cố an ninh theo phân công.\n2.\nGiám sát việc tuân thủ các chính sách ATTT\ntrong phạm vi được phân công:\n- Giám sát, đảm bảo việc tuân thủ các chính sách về ATTT, quản lý rủi ro CNTT tại VCB.\n- Phối hợp với các phòng ban chức năng đảm bảo yêu cầu bảo mật, ATTT đã phê duyệt được thực thi.\n- Đề xuất và hỗ trợ, giám sát thực hiện khắc phục các sự cố ATTT.\n3.  Tham gia các lớp đào tạo, tập huấn nghiệp vụ theo kế hoạch của Phòng và VCB.\n4.  Thực hiện các nhiệm vụ khác do Lãnh đạo phòng giao.",
+    "salary": "Cạnh tranh",
+    "posted_date": "5ngày",
+    "posted_timestamp": 1796276279,
+    "posted_date_display": "03/12/2026 (5 ngày trước)",
+    "tags": [
+      "an-toan-thong-tin"
+    ],
+    "track": "GRC & Compliance / IT Auditor",
+    "extracted_skills": [
+      "Risk Assessment"
+    ],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
     "id": "linkedin_4496288289",
     "title": "Senior Security Engineer",
     "company": "ECQ",
@@ -851,6 +930,27 @@
     "experience_years": "Lead / Manager"
   },
   {
+    "id": "careerviet_35C8AA5F",
+    "title": "Chuyên viên Định giá tài sản tại Ninh Bình",
+    "company": "NGÂN HÀNG TMCP NGOẠI THƯƠNG VIỆT NAM (VIETCOMBANK)",
+    "location": "Ninh Bình",
+    "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-dinh-gia-tai-san-tai-ninh-binh.35C8AA5F.html",
+    "source": "CareerViet",
+    "raw_description": "Mô tả Công việc\nĐể đảm bảo hồ sơ được tiếp nhận xử lý, ứng viên cần nộp hồ sơ ứng tuyển trên website tuyển dụng chính thức của Vietcombank tại địa chỉ:\ntuyendung.vietcombank.com.vn\nTT Định giá tài sản cần tuyển dụng 01 chỉ tiêu Chuyên viên Định giá tài sản tại Ninh Bình (làm việc tại VCB Ninh Bình)\nThời gian nhận hồ sơ: đến hết ngày 27/10/2026.\nLưu ý về hồ sơ:\nỨng viên tải về\nPHIẾU DỰ TUYỂN\n, điền thông tin và đính kèm vào phần \"Sơ yếu lý lịch/CV\". Các tài liệu khác chứng minh trình độ chuyên môn, kinh nghiệm (bằng cấp, chứng chỉ,...) đáp ứng tiêu chuẩn tuyển dụng sẽ đính kèm vào \"Tài liệu bổ sung\".\nMô tả công việc\n1. Thực hiện các công việc liên quan đến công tác định giá TSBĐ:\n- Thực hiện định giá TSBĐ và có ý kiến liên quan đến thẩm định TSBĐ, tuân thủ quy định, quy trình và tiến độ công việc.\n- Kiểm tra, giám sát và đánh giá chất lượng công việc định giá TSBĐ tại các đơn vị được phân công.\n- Xây dựng cơ sở dữ liệu về giá tài sản và danh mục TSBĐ tại địa bàn quản lý.\n- Phối hợp thu thập thông tin, đề xuất danh sách công ty có chức năng thẩm định giá theo quy định của pháp luật để VCB hợp tác trong công tác định giá TSBĐ.\n2. Tham gia đào tạo, tập huấn, hướng dẫn/hỗ trợ/giải đáp thắc mắc cho các đơn vị liên quan đến công tác định giá TSBĐ.\n3. Thực hiện các báo cáo định kỳ/đột xuất theo yêu cầu.\n4. Tham gia các lớp đào tạo, tập huấn nghiệp vụ theo kế hoạch của Trung tâm và VCB.\n5. Thực hiện các nhiệm vụ khác có liên quan do Ban Giám đốc Trung tâm/Lãnh đạo khu vực giao.",
+    "salary": "Cạnh tranh",
+    "posted_date": "6ngày",
+    "posted_timestamp": 1796189879,
+    "posted_date_display": "02/12/2026 (6 ngày trước)",
+    "tags": [
+      "an-toan-thong-tin"
+    ],
+    "track": "Other / An toàn Thông tin Chung",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
     "id": "linkedin_4496592830",
     "title": "Security Engineer (Blue Team)",
     "company": "Zalopay",
@@ -872,27 +972,25 @@
     "experience_years": "Mid-Level"
   },
   {
-    "id": "careerviet_35C8F112",
-    "title": "Chuyên viên Chính sách an ninh thông tin (chuyên về Chính sách, tuân thủ)",
-    "company": "NGÂN HÀNG TMCP NGOẠI THƯƠNG VIỆT NAM (VIETCOMBANK)",
-    "location": "Hà Nội",
-    "url": "https://careerviet.vn/vi/tim-viec-lam/chuyen-vien-chinh-sach-an-ninh-thong-tin-chuyen-ve-chinh-sach-tuan-thu.35C8F112.html",
-    "source": "CareerViet",
-    "raw_description": "Mô tả Công việc\nĐể đảm bảo hồ sơ được tiếp nhận xử lý, ứng viên cần nộp hồ sơ ứng tuyển trên website tuyển dụng chính thức của Vietcombank tại địa chỉ:\ntuyendung.vietcombank.com.vn\nI. Mô tả công việc:\n1.\nPhối hợp x\nây dựng và hoàn thiện cơ chế, chính sách, quy định nội bộ về ATTT\ntrong phạm vi được phân công:\n- Phối hợp xây dựng, rà soát và đề xuất sửa đổi, bổ sung hoặc thay thế các cơ chế, chính sách, quy định nội bộ về ATTT của VCB nhằm đáp ứng yêu cầu thực tiễn hoạt động và phù hợp với quy định của pháp luật hiện hành.\n- Xây dựng kế hoạch đánh giá, kiểm thử ATTT các hệ thống hạ tầng, ứng dụng CNTT; phân tích các nguy cơ rủi ro về CNTT để đề xuất và kiểm tra, giám sát việc thực hiện các biện pháp đảm bảo ATTT cho hệ thống CNTT của VCB.\n- Xây dựng quy trình phản ứng với các sự cố ATTT. Triển khai phản ứng với các sự cố an ninh theo phân công.\n2.\nGiám sát việc tuân thủ các chính sách ATTT\ntrong phạm vi được phân công:\n- Giám sát, đảm bảo việc tuân thủ các chính sách về ATTT, quản lý rủi ro CNTT tại VCB.\n- Phối hợp với các phòng ban chức năng đảm bảo yêu cầu bảo mật, ATTT đã phê duyệt được thực thi.\n- Đề xuất và hỗ trợ, giám sát thực hiện khắc phục các sự cố ATTT.\n3.  Tham gia các lớp đào tạo, tập huấn nghiệp vụ theo kế hoạch của Phòng và VCB.\n4.  Thực hiện các nhiệm vụ khác do Lãnh đạo phòng giao.",
-    "salary": "Cạnh tranh",
-    "posted_date": "6ngày",
-    "posted_timestamp": 1796143947,
-    "posted_date_display": "01/12/2026 (6 ngày trước)",
+    "id": "linkedin_4496315601",
+    "title": "[HN/HCM] Senior Security Engineer (DevSecOps & Application Security) | Flexible Onboarding",
+    "company": "Base Careers",
+    "location": "Hanoi, Hanoi, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/hn-hcm-senior-security-engineer-devsecops-application-security-flexible-onboarding-at-base-careers-4496315601",
+    "source": "LinkedIn",
+    "raw_description": "[HN/HCM] Senior Security Engineer (DevSecOps & Application Security) | Flexible Onboarding",
+    "salary": "Thỏa thuận",
+    "posted_date": "1 week ago",
+    "posted_timestamp": 1796103479,
+    "posted_date_display": "01/12/2026 (1 tuần trước)",
     "tags": [
-      "an-toan-thong-tin"
+      "Application Security"
     ],
-    "track": "GRC & Compliance / IT Auditor",
-    "extracted_skills": [
-      "Risk Assessment"
-    ],
+    "track": "Cloud Security / DevSecOps",
+    "extracted_skills": [],
     "extracted_certs": [],
     "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
+    "experience_years": "Senior"
   },
   {
     "id": "linkedin_4495916049",
@@ -920,41 +1018,6 @@
     "experience_years": "Senior"
   },
   {
-    "id": "linkedin_4496315601",
-    "title": "[HN/HCM] Senior Security Engineer (DevSecOps & Application Security) | Flexible Onboarding",
-    "company": "Base Careers",
-    "location": "Hanoi, Hanoi, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/hn-hcm-senior-security-engineer-devsecops-application-security-flexible-onboarding-at-base-careers-4496315601",
-    "source": "LinkedIn",
-    "raw_description": "Mô tả công việc\nBase.vn is an AI-powered Enterprise Management Platform\n, founded in August 2016, and one of Vietnam‘s pioneering B2B SaaS companies.\nWe build a comprehensive platform that helps businesses streamline operations, improve productivity, and scale through technology. Today, Base supports over\n12,000 businesses\nand serves more than\n60 million pageviews every month\n.\nAs our platform evolves across a mature core system and a new generation of microservices, security is becoming a fundamental part of how we design, build, and operate software.\nWe are looking for a\nSenior Security Engineer\nto strengthen our application security and DevSecOps capabilities, embedding security throughout the software development lifecycle while enabling engineering teams to move fast and build with confidence.\nThis is not a traditional security operations role. You will work closely with Software Engineers, DevOps, and Product teams to identify risks, engineer practical security solutions, and establish security standards across our engineering ecosystem.\nWhat You Do\nBase runs a mature core platform alongside a new generation of microservices, all shipped through automated CI/CD pipelines onto our cloud-native infrastructure. You will build security into that whole lifecycle, from feature design to what runs in production, in a way developers want to use rather than work around.\nThreat-model new features and services, focusing on SaaS-specific risks: tenant data isolation, multi-level authorization, file upload/viewing, SSO/OAuth, public APIs and webhooks.\nBuild security into CI/CD: SAST (e.g. Semgrep), SCA for Composer and npm, secret scanning (e.g. gitleaks), IaC and Kubernetes manifest scanning, container image scanning; gate by severity without slowing pipelines down.\nSecure the software supply chain: harden shared base images, SBOMs, image signing, admission policy on GKE (Kyverno, Gatekeeper or Binary Authorization).\nManage secrets: move secrets out of repos and config into Secret Manager/External Secrets; coordinate rotation after exposure.\nTest application security: security code review for high-risk changes, manual web/API/mobile pentesting, DAST (Burp Suite, OWASP ZAP); run a vulnerability disclosure or bug bounty channel.\nPartner with developers on remediation: concrete fix guidance, secure coding guidelines for the languages we use, OWASP Top 10 training, a security champions network across teams.\nTrack vulnerabilities in the frameworks and libraries we use; assess real-world impact and coordinate patching.\nWho You Are\n5+ years in software development or application security, including at least 2 years in AppSec; comfortable reading and reviewing application code in common web languages.\nDeep knowledge of the OWASP Top 10 and OWASP API Security Top 10; able to exploit and explain broken access control/IDOR, SQL injection, XSS, SSRF, deserialization, file upload flaws and authentication/session bugs.\nExperience configuring CI/CD pipelines and Docker; understand Kubernetes at the application deployment level.\nHave integrated at least one SAST, SCA or secret scanning tool into a real pipeline.\nCommunicate well with developers: explain risk in terms of concrete impact and propose practical fixes.\nHave owned an AppSec or DevSecOps program end to end and mentored developers or other engineers.\nNice to have\nOSWE, BSCP, OSCP, GWAPT, CKS.\nCVEs or bug bounty track record.\nWriting custom Semgrep/CodeQL rules; experience with SLSA, Sigstore.\nDeep understanding of OAuth 2.0/OIDC/SAML; Android/iOS mobile pentesting.\nAppSec for a multi-tenant SaaS or systems handling HR or financial data.\nWhat You Can Get\nBuild at Scale\nWork on a large-scale B2B SaaS platform serving 12,000+ businesses and 60+ million pageviews every month.\nSolve real-world security challenges across a mature core platform and a growing microservices ecosystem.\nHave direct ownership and influence over application security architecture, DevSecOps practices, and engineering security standards.\nBuild security solutions that directly impact the reliability, resilience, and trustworthiness of products used by thousands of businesses.\nAccelerate Your Career\nExpand your expertise across Application Security, DevSecOps, Cloud Security, and modern software architecture.\nWork alongside experienced Software Engineers, Platform Engineers, and Product teams in a highly technical environment.\nTake ownership of security initiatives from strategy and architecture to hands-on implementation.\nGrow into a technical leadership role, shaping security engineering practices and developing security capabilities across the organization.\nCompensation & Benefits\nCompetitive compensation based on experience and demonstrated capabilities.\nPerformance-based rewards and opportunities for long-term career growth.\nAccess to learning resources, technical training, and professional certification opportunities.\nA collaborative engineering environment that values ownership, continuous learning, and meaningful impact.\nGET READY TO BE OUR SENIOR SECURITY ENGINEER\nLet‘s build a more secure foundation for the next generation of enterprise software.\nHiring Process\nRound 1: Technical Interview - Deep dive into your technical expertise\nRound 2: Final Interview - Discussion with CEO about technical ownership, leadership capabilities and your potential contribution to Base.",
-    "salary": "Thỏa thuận",
-    "posted_date": "6 days ago",
-    "posted_timestamp": 1796099624,
-    "posted_date_display": "01/12/2026 (6 ngày trước)",
-    "tags": [
-      "DevSecOps"
-    ],
-    "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [
-      "Kubernetes / K8s",
-      "Docker / Containers",
-      "Terraform (IaC)",
-      "CI/CD Pipelines",
-      "SAST / DAST",
-      "Burp Suite Pro",
-      "OWASP Top 10",
-      "REST API Integration",
-      "Security Architecture"
-    ],
-    "extracted_certs": [
-      "CKA / CKS",
-      "OSCP / OSDF",
-      "BSCP (Burp Suite)"
-    ],
-    "english_level": "Not Specified",
-    "experience_years": "Lead / Manager"
-  },
-  {
     "id": "vietnamworks_2137035",
     "title": "DevOps Engineer",
     "company": "Techcom Securities (Tcbs)",
@@ -965,7 +1028,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-11-30T18:32:41+07:00",
     "posted_timestamp": 1796063561,
-    "posted_date_display": "30/11/2026 (6 ngày trước)",
+    "posted_date_display": "30/11/2026 (7 ngày trước)",
     "tags": [
       "devsecops",
       "DevOps",
@@ -1769,6 +1832,69 @@
     "experience_years": "Mid-Level"
   },
   {
+    "id": "linkedin_4468519239",
+    "title": "Middle Penetration Tester (Security)",
+    "company": "HCLTech Vietnam",
+    "location": "Hanoi, Hanoi, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/middle-penetration-tester-security-at-hcltech-vietnam-4468519239",
+    "source": "LinkedIn",
+    "raw_description": "Middle Penetration Tester (Security)",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795498679,
+    "posted_date_display": "24/11/2026 (2 tuần trước)",
+    "tags": [
+      "Application Security"
+    ],
+    "track": "Offensive Security (Pentest / Red Team)",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
+    "id": "linkedin_4468510581",
+    "title": "Middle Penetration Tester (Security)",
+    "company": "HCLTech Vietnam",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/middle-penetration-tester-security-at-hcltech-vietnam-4468510581",
+    "source": "LinkedIn",
+    "raw_description": "Middle Penetration Tester (Security)",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795498679,
+    "posted_date_display": "24/11/2026 (2 tuần trước)",
+    "tags": [
+      "Application Security"
+    ],
+    "track": "Offensive Security (Pentest / Red Team)",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
+    "id": "linkedin_4488111850",
+    "title": "Senior Application Security Engineer",
+    "company": "Daiichi Life Việt Nam",
+    "location": "Phu Nhuan, Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/senior-application-security-engineer-at-daiichi-life-vi%E1%BB%87t-nam-4488111850",
+    "source": "LinkedIn",
+    "raw_description": "Senior Application Security Engineer",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 weeks ago",
+    "posted_timestamp": 1795498679,
+    "posted_date_display": "24/11/2026 (2 tuần trước)",
+    "tags": [
+      "Application Security"
+    ],
+    "track": "AppSec / Product Security",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
+  },
+  {
     "id": "linkedin_4490826831",
     "title": "Penetration Tester | Open Relocation to Vietnam",
     "company": "GFT Technologies APAC & GCC",
@@ -2041,90 +2167,6 @@
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Mid-Level"
-  },
-  {
-    "id": "linkedin_4468519239",
-    "title": "Middle Penetration Tester (Security)",
-    "company": "HCLTech Vietnam",
-    "location": "Hanoi, Hanoi, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/middle-penetration-tester-security-at-hcltech-vietnam-4468519239",
-    "source": "LinkedIn",
-    "raw_description": "***Note: We highly appreciate your interest in this position of HCLTECH Vietnam. After reviewing all applications, only qualified candidates will be contacted for the next steps within 15 days from date of submission!!!\nABOUT HCLTECH VIETNAM COMPANY LIMITED\nHCL Vietnam Company Limited belongs to HCLTech which is a global technology company, home to 220,000+ people across 60 countries, delivering industry-leading capabilities centered around digital, engineering and cloud, powered by a broad portfolio of technology services and products. We work with clients across all major verticals, providing industry solutions for Financial Services, Manufacturing, Life Sciences and Healthcare, Technology and Services, Telecom and Media, Retail and CPG, and Public Services. Consolidated revenues as of 12 months ending Mar 31, 2025, totaled $13.8 billion. Website:\nhttps://www.hcltech.com/\nJOB TITLE:\nMiddle Penetration Tester (Security)\nJOB LOCATION:\nHanoi, Vietnam (Hybrid working mode)\nJOB SUMMARY:\nWe are seeking motivated Senior Pen Tester (Security) to be part of a team that evaluates a wide range of group products and services – to identify security weaknesses and exposures that pose a risk to the enterprise, and work with teams to understand their risk and path to remediation.\nJOB RESPONSIBILITIES\nWorking with a diverse range of colleagues to define security testing activities (scope) across target applications and infrastructure\nContinuous improvement and best practices to promote continuous improvement of penetration testing methodologies and processes\nDelivery of technical reports and documentation\nCommunication of security vulnerabilities and exposures to internal stakeholders\nPerform penetration testing and vulnerability assessments, including the triage of findings to determine key exposures. Expanding upon this responsibility, you will also be required to perform cloud:\nTests against various technical assets (applications, networks, cloud), as expanded upon below\nSecurity Audits\nAnalyse Security Policies\nWrite Security Assessment Reports\nEXPERIENCE & QUALIFICATIONS\nMust-have:\nAt least 3+ years of experience\nExtensive experience as a penetration tester or security analyst, with experience in large organisations\nExtensive experience penetration testing various assets, including but not limited to; web applications, mobile applications, networks/infrastructure, and cloud services. You should highlight any key strengths across these disciplines.\nA clear understanding of both manual and automated penetration testing techniques, including knowledge of common penetration testing tools and the impacts they have on systems.\nFluent understanding of cloud technologies (AWS, Azure)\nA comprehensive understanding of Penetration Testing frameworks and methodologies (OWASP, OSSTTMM, WAHH).\nAdvanced problem-solving skills\nExcellent written and verbal communication skills – with experience writing and conveying complex penetration testing findings and their associated risks through reports to stakeholders; findings writeups, or verbal discussions.\nAbility to attend to the detail on multiple concurrent tasks while meeting various deadlines.\nIndustry certifications such as OSCP, OSWE, CREST (CRT, CCT), or equivalent are highly desired\nTraining on self-development platforms (i.e. HackTheBox, Pentesterlabs, wechall, etc.)\nNice-to-have:\nExperience working in large enterprise organisations e.g. banking\nExposure to Microservices, Web and Cloud technologies\nDegree in Computer Science, Information Security or similar\nBENEFITS\nInsurance plan based on full salary + 13th month salary\n100% full salary from the 1st day of working and during WFH\nMedical Benefit (Bao Viet Insurance package) for Employee and Family\nWorking in a fast paced, flexible, and multinational working environment. Chance to travel onsite (in 54 countries)\nInternal Training (Technical & Functional). Scope of English Training\n18 paid leaves per year (including 12 annual leaves + 6 personal leaves)",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795408424,
-    "posted_date_display": "23/11/2026 (2 tuần trước)",
-    "tags": [
-      "Application Security"
-    ],
-    "track": "Offensive Security (Pentest / Red Team)",
-    "extracted_skills": [
-      "AWS",
-      "Azure",
-      "OWASP Top 10"
-    ],
-    "extracted_certs": [
-      "OSCP / OSDF"
-    ],
-    "english_level": "Not Specified",
-    "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4468510581",
-    "title": "Middle Penetration Tester (Security)",
-    "company": "HCLTech Vietnam",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/middle-penetration-tester-security-at-hcltech-vietnam-4468510581",
-    "source": "LinkedIn",
-    "raw_description": "***Note: We highly appreciate your interest in this position of HCLTECH Vietnam. After reviewing all applications, only qualified candidates will be contacted for the next steps within 15 days from date of submission!!!\nABOUT HCLTECH VIETNAM COMPANY LIMITED\nHCL Vietnam Company Limited belongs to HCLTech which is a global technology company, home to 220,000+ people across 60 countries, delivering industry-leading capabilities centered around digital, engineering and cloud, powered by a broad portfolio of technology services and products. We work with clients across all major verticals, providing industry solutions for Financial Services, Manufacturing, Life Sciences and Healthcare, Technology and Services, Telecom and Media, Retail and CPG, and Public Services. Consolidated revenues as of 12 months ending Mar 31, 2025, totaled $13.8 billion. Website:\nhttps://www.hcltech.com/\nJOB TITLE:\nMiddle Penetration Tester (Security)\nJOB LOCATION:\nHo Chi Minh City, Vietnam (Hybrid working mode)\nJOB SUMMARY:\nWe are seeking motivated Senior Pen Tester (Security) to be part of a team that evaluates a wide range of group products and services – to identify security weaknesses and exposures that pose a risk to the enterprise, and work with teams to understand their risk and path to remediation.\nJOB RESPONSIBILITIES\nWorking with a diverse range of colleagues to define security testing activities (scope) across target applications and infrastructure\nContinuous improvement and best practices to promote continuous improvement of penetration testing methodologies and processes\nDelivery of technical reports and documentation\nCommunication of security vulnerabilities and exposures to internal stakeholders\nPerform penetration testing and vulnerability assessments, including the triage of findings to determine key exposures. Expanding upon this responsibility, you will also be required to perform cloud:\nTests against various technical assets (applications, networks, cloud), as expanded upon below\nSecurity Audits\nAnalyse Security Policies\nWrite Security Assessment Reports\nEXPERIENCE & QUALIFICATIONS\nMust-have:\nAt least 3+ years of experience\nExtensive experience as a penetration tester or security analyst, with experience in large organisations\nExtensive experience penetration testing various assets, including but not limited to; web applications, mobile applications, networks/infrastructure, and cloud services. You should highlight any key strengths across these disciplines.\nA clear understanding of both manual and automated penetration testing techniques, including knowledge of common penetration testing tools and the impacts they have on systems.\nFluent understanding of cloud technologies (AWS, Azure)\nA comprehensive understanding of Penetration Testing frameworks and methodologies (OWASP, OSSTTMM, WAHH).\nAdvanced problem-solving skills\nExcellent written and verbal communication skills – with experience writing and conveying complex penetration testing findings and their associated risks through reports to stakeholders; findings writeups, or verbal discussions.\nAbility to attend to the detail on multiple concurrent tasks while meeting various deadlines.\nIndustry certifications such as OSCP, OSWE, CREST (CRT, CCT), or equivalent are highly desired\nTraining on self-development platforms (i.e. HackTheBox, Pentesterlabs, wechall, etc.)\nNice-to-have:\nExperience working in large enterprise organisations e.g. banking\nExposure to Microservices, Web and Cloud technologies\nDegree in Computer Science, Information Security or similar\nBENEFITS\nInsurance plan based on full salary + 13th month salary\n100% full salary from the 1st day of working and during WFH\nMedical Benefit (Bao Viet Insurance package) for Employee and Family\nWorking in a fast paced, flexible, and multinational working environment. Chance to travel onsite (in 54 countries)\nInternal Training (Technical & Functional). Scope of English Training\n18 paid leaves per year (including 12 annual leaves + 6 personal leaves)",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795408424,
-    "posted_date_display": "23/11/2026 (2 tuần trước)",
-    "tags": [
-      "Application Security"
-    ],
-    "track": "Offensive Security (Pentest / Red Team)",
-    "extracted_skills": [
-      "AWS",
-      "Azure",
-      "OWASP Top 10"
-    ],
-    "extracted_certs": [
-      "OSCP / OSDF"
-    ],
-    "english_level": "Not Specified",
-    "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4488111850",
-    "title": "Senior Application Security Engineer",
-    "company": "Daiichi Life Việt Nam",
-    "location": "Phu Nhuan, Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/senior-application-security-engineer-at-daiichi-life-vi%E1%BB%87t-nam-4488111850",
-    "source": "LinkedIn",
-    "raw_description": "We are looking for an Application Security professional with strong expertise in Threat Modelling and Secure Design to help embed security into the application development lifecycle.\nThis role works closely with development, architecture, and business teams to identify security risks early and ensure applications are designed securely and in compliance with DLVN standards.\nKEY RESPONSILBILITIES\nThreat Modelling (35%):\nLead threat modelling sessions with development and business teams\nApply methodologies such as STRIDE and PASTA\nDocument threats, risks, and mitigation plans\nSecure Design (30%):\nProvide security input during application and API design reviews\nDefine and promote reusable secure design patterns\nSupport developers in integrating security controls early\nCollaboration & Enablement (20%):\nWork with Agile teams to embed security requirements\nDeliver training/workshops on secure design and threat awareness\nCommunicate security risks clearly to both technical and business stakeholders\nGovernance & Compliance (15%):\nEnsure threat modelling aligns with SSDLC checkpoints\nSupport audits and compliance documentation\nContribute to improving Application Lifecycle Management and Technology Standards policies.\nYour Skills and Experience\nBachelor’s degree in IT, Computer Science, or related field\n4+ years of experience in application security or secure architecture\nHands-on experience with threat modelling (STRIDE, PASTA, etc.)\nStrong knowledge of OWASP Top 10 and modern application architectures (APIs, microservices, cloud)\nExcellent communication and facilitation skills\nExperience in DevSecOps environments\nKnowledge of cloud security (Azure/AWS/GCP)\nSecurity certifications (CISSP, CSSLP, etc.)\nGood command of spoken and written English\n*** Local Vietnamese applicants are preferred for this role",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 weeks ago",
-    "posted_timestamp": 1795408424,
-    "posted_date_display": "23/11/2026 (2 tuần trước)",
-    "tags": [
-      "Application Security"
-    ],
-    "track": "AppSec / Product Security",
-    "extracted_skills": [
-      "AWS",
-      "Azure",
-      "GCP",
-      "Threat Modeling",
-      "OWASP Top 10",
-      "REST API Integration"
-    ],
-    "extracted_certs": [
-      "CISSP"
-    ],
-    "english_level": "Not Specified",
-    "experience_years": "Lead / Manager"
   },
   {
     "id": "linkedin_4492145518",
@@ -3744,6 +3786,27 @@
     "experience_years": "Mid-Level"
   },
   {
+    "id": "linkedin_4488770794",
+    "title": "Senior Penetration Tester",
+    "company": "GFT Technologies APAC & GCC",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/senior-penetration-tester-at-gft-technologies-apac-gcc-4488770794",
+    "source": "LinkedIn",
+    "raw_description": "Senior Penetration Tester",
+    "salary": "Thỏa thuận",
+    "posted_date": "4 weeks ago",
+    "posted_timestamp": 1794289079,
+    "posted_date_display": "10/11/2026 (4 tuần trước)",
+    "tags": [
+      "Application Security"
+    ],
+    "track": "Offensive Security (Pentest / Red Team)",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
+  },
+  {
     "id": "linkedin_4086637472",
     "title": "Penetration Tester",
     "company": "IPSIP Group",
@@ -3770,27 +3833,6 @@
     ],
     "english_level": "Not Specified",
     "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4488770794",
-    "title": "Senior Penetration Tester",
-    "company": "GFT Technologies APAC & GCC",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/senior-penetration-tester-at-gft-technologies-apac-gcc-4488770794",
-    "source": "LinkedIn",
-    "raw_description": "Senior Penetration Tester",
-    "salary": "Thỏa thuận",
-    "posted_date": "4 weeks ago",
-    "posted_timestamp": 1794243147,
-    "posted_date_display": "09/11/2026 (4 tuần trước)",
-    "tags": [
-      "Penetration Tester"
-    ],
-    "track": "Offensive Security (Pentest / Red Team)",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
   },
   {
     "id": "vietnamworks_2129110",
