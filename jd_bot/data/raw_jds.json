@@ -587,6 +587,27 @@
     "experience_years": "Mid-Level"
   },
   {
+    "id": "linkedin_4499091441",
+    "title": "DevSecOps/DevOps",
+    "company": "VinSmart Future",
+    "location": "Hanoi Capital Region",
+    "url": "https://vn.linkedin.com/jobs/view/devsecops-devops-at-vinsmart-future-4499091441",
+    "source": "LinkedIn",
+    "raw_description": "DevSecOps/DevOps",
+    "salary": "Thỏa thuận",
+    "posted_date": "1 day ago",
+    "posted_timestamp": 1796801566,
+    "posted_date_display": "09/12/2026 (1 ngày trước)",
+    "tags": [
+      "DevSecOps"
+    ],
+    "track": "Cloud Security / DevSecOps",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
     "id": "linkedin_4500211446",
     "title": "Senior Security Engineer",
     "company": "Global Fashion Group",
@@ -634,7 +655,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-12-08T18:45:46+07:00",
     "posted_timestamp": 1796755546,
-    "posted_date_display": "Hôm nay",
+    "posted_date_display": "08/12/2026 (1 ngày trước)",
     "tags": [
       "security engineer",
       "Creative",
@@ -751,6 +772,56 @@
     "experience_years": "Mid-Level"
   },
   {
+    "id": "linkedin_4499249295",
+    "title": "Senior DevSecOps Engineer (Platform)",
+    "company": "GFT Technologies APAC & GCC",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/senior-devsecops-engineer-platform-at-gft-technologies-apac-gcc-4499249295",
+    "source": "LinkedIn",
+    "raw_description": "Job description:\nAbout GFT\nGFT Technologies is an AI-centric global digital transformation company. We design advanced data and AI transformation solutions, modernize technology architectures and develop next-generation core systems for industry leaders in Banking, Insurance, Manufacturing and Robotics. Partnering closely with our clients, we push boundaries to unlock their full potential. With deep industry expertise, cutting-edge technology, and a strong partner ecosystem, GFT delivers responsible AI-centric solutions that combine engineering excellence, high-performance delivery, and cost efficiency. Our team of 12,000+ technology experts operate in 20+ countries worldwide offering career opportunities at the forefront of software innovation.\nJob Summary\nWe use\nHarness\nfor CI/CD pipelines, feature flags, and the artifact registry. You will own the Harness platform. Your focus is security and developer experience: a platform that is secure by default, and that engineers can use through self-service.\nAs a\nSenior DevSecOps,\nyou will also join a wider group that prepares our client's platforms for AI agents. You will lead this work for Harness.\nThis is an individual contributor role. You lead through design authority and mentorship.\nYour responsibilities:\nOwn Harness\nRun CI/CD, Feature Flags, the Harness Artifact Registry (HAR), and the delegates on Amazon EKS. Keep all configuration in code (Terraform and Git Experience). Manage the vendor relationship.\nMake delivery self-service.\nGive engineers paved roads: shared templates, golden pipelines, and onboarding without tickets to the platform team. Remove manual steps and access requests.\nImprove the developer experience.\nMake builds faster and deployments safer (caching, canary checks, rollback controls). Measure the result with DORA metrics, CI duration, and failure rates.\nSecure the pipelines.\nRemove paths where untrusted code can reach credentials. Separate read and write credentials. Apply least privilege to RBAC, service accounts, and tokens.\nSecure the supply chain.\nControl artifact sources in HAR, scan and sign images, and block untrusted egress.\nBuild in compliance.\nUse policy as code (OPA), PR gates, and audit evidence for MAS TRM. Make sure all production changes go through Harness, with no manual access to production.\nPrepare Harness for AI agents.\nWith the wider group, give agents safe access through APIs and MCP servers. Each agent gets its own identity, least-privilege access, and an audit log.\nLead\n.\nAct as design authority at the Architecture Review Board (ARB). Own post-incident reviews. Mentor engineers across squads.\nProfile description:\nRequired Skills\n7+ years in platform engineering, DevOps, or developer experience. 3+ of those years at senior or lead level.\nDeep, hands-on Harness CI/CD experience, or equal depth in another enterprise CI/CD platform.\nStrong CI/CD security experience: pipeline hardening, secrets management, least-privilege access, and supply chain security.\nExperience building self-service developer platforms or paved roads.\nExperience with feature flags, progressive delivery, and artifact registries.\nStrong Terraform, AWS, Kubernetes, and Python skills.\nPolicy as code (OPA/Rego) and strong written communication.\nDaily use of AI tools in engineering work, and an understanding of the security risks of AI agents in a delivery platform.\nPreferred Skills\nBanking or financial services experience, and knowledge of MAS TRM.\nHarness Feature Flags, HAR, or Harness AI experience.\nExperience giving AI agents access to platform tools, for example through MCP servers.\nIstio or another service mesh, for example for canary traffic shifting.\nKotlin/Spring Boot and Gradle.\nHow we work\nWe automate by default and avoid privileged access to production. We keep configuration in Git, and we use data to set priorities. AI is our default way of working. We review all AI output, and we do not ship work that we cannot explain.\n(Note: Due to the high volume of applications we receive, we are unable to respond to every candidate individually. If you have not received a response from GFT regarding your application within 10 workdays, please consider that we have decided to proceed with other candidates. We truly appreciate your interest in GFT and thank you for your understanding)",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 days ago",
+    "posted_timestamp": 1796715166,
+    "posted_date_display": "08/12/2026 (2 ngày trước)",
+    "tags": [
+      "DevSecOps"
+    ],
+    "track": "Cloud Security / DevSecOps",
+    "extracted_skills": [
+      "Digital Forensics & Artifacts",
+      "AWS",
+      "Kubernetes / K8s",
+      "Terraform (IaC)",
+      "CI/CD Pipelines",
+      "Python",
+      "Golang"
+    ],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Lead / Manager"
+  },
+  {
+    "id": "linkedin_4496450584",
+    "title": "Senior DevSecOps Engineer (Platform)",
+    "company": "GFT Technologies",
+    "location": "Hanoi Capital Region",
+    "url": "https://vn.linkedin.com/jobs/view/senior-devsecops-engineer-platform-at-gft-technologies-4496450584",
+    "source": "LinkedIn",
+    "raw_description": "Senior DevSecOps Engineer (Platform)",
+    "salary": "Thỏa thuận",
+    "posted_date": "2 days ago",
+    "posted_timestamp": 1796715166,
+    "posted_date_display": "08/12/2026 (2 ngày trước)",
+    "tags": [
+      "DevSecOps"
+    ],
+    "track": "Cloud Security / DevSecOps",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
+  },
+  {
     "id": "linkedin_4498405394",
     "title": "IT Information Security Engineer (Governance & Policy)",
     "company": "Home Credit Vietnam",
@@ -793,56 +864,6 @@
     "experience_years": "Lead / Manager"
   },
   {
-    "id": "linkedin_4499249295",
-    "title": "Senior DevSecOps Engineer (Platform)",
-    "company": "GFT Technologies APAC & GCC",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/senior-devsecops-engineer-platform-at-gft-technologies-apac-gcc-4499249295",
-    "source": "LinkedIn",
-    "raw_description": "Job description:\nAbout GFT\nGFT Technologies is an AI-centric global digital transformation company. We design advanced data and AI transformation solutions, modernize technology architectures and develop next-generation core systems for industry leaders in Banking, Insurance, Manufacturing and Robotics. Partnering closely with our clients, we push boundaries to unlock their full potential. With deep industry expertise, cutting-edge technology, and a strong partner ecosystem, GFT delivers responsible AI-centric solutions that combine engineering excellence, high-performance delivery, and cost efficiency. Our team of 12,000+ technology experts operate in 20+ countries worldwide offering career opportunities at the forefront of software innovation.\nJob Summary\nWe use\nHarness\nfor CI/CD pipelines, feature flags, and the artifact registry. You will own the Harness platform. Your focus is security and developer experience: a platform that is secure by default, and that engineers can use through self-service.\nAs a\nSenior DevSecOps,\nyou will also join a wider group that prepares our client's platforms for AI agents. You will lead this work for Harness.\nThis is an individual contributor role. You lead through design authority and mentorship.\nYour responsibilities:\nOwn Harness\nRun CI/CD, Feature Flags, the Harness Artifact Registry (HAR), and the delegates on Amazon EKS. Keep all configuration in code (Terraform and Git Experience). Manage the vendor relationship.\nMake delivery self-service.\nGive engineers paved roads: shared templates, golden pipelines, and onboarding without tickets to the platform team. Remove manual steps and access requests.\nImprove the developer experience.\nMake builds faster and deployments safer (caching, canary checks, rollback controls). Measure the result with DORA metrics, CI duration, and failure rates.\nSecure the pipelines.\nRemove paths where untrusted code can reach credentials. Separate read and write credentials. Apply least privilege to RBAC, service accounts, and tokens.\nSecure the supply chain.\nControl artifact sources in HAR, scan and sign images, and block untrusted egress.\nBuild in compliance.\nUse policy as code (OPA), PR gates, and audit evidence for MAS TRM. Make sure all production changes go through Harness, with no manual access to production.\nPrepare Harness for AI agents.\nWith the wider group, give agents safe access through APIs and MCP servers. Each agent gets its own identity, least-privilege access, and an audit log.\nLead\n.\nAct as design authority at the Architecture Review Board (ARB). Own post-incident reviews. Mentor engineers across squads.\nProfile description:\nRequired Skills\n7+ years in platform engineering, DevOps, or developer experience. 3+ of those years at senior or lead level.\nDeep, hands-on Harness CI/CD experience, or equal depth in another enterprise CI/CD platform.\nStrong CI/CD security experience: pipeline hardening, secrets management, least-privilege access, and supply chain security.\nExperience building self-service developer platforms or paved roads.\nExperience with feature flags, progressive delivery, and artifact registries.\nStrong Terraform, AWS, Kubernetes, and Python skills.\nPolicy as code (OPA/Rego) and strong written communication.\nDaily use of AI tools in engineering work, and an understanding of the security risks of AI agents in a delivery platform.\nPreferred Skills\nBanking or financial services experience, and knowledge of MAS TRM.\nHarness Feature Flags, HAR, or Harness AI experience.\nExperience giving AI agents access to platform tools, for example through MCP servers.\nIstio or another service mesh, for example for canary traffic shifting.\nKotlin/Spring Boot and Gradle.\nHow we work\nWe automate by default and avoid privileged access to production. We keep configuration in Git, and we use data to set priorities. AI is our default way of working. We review all AI output, and we do not ship work that we cannot explain.\n(Note: Due to the high volume of applications we receive, we are unable to respond to every candidate individually. If you have not received a response from GFT regarding your application within 10 workdays, please consider that we have decided to proceed with other candidates. We truly appreciate your interest in GFT and thank you for your understanding)",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 days ago",
-    "posted_timestamp": 1796665836,
-    "posted_date_display": "07/12/2026 (2 ngày trước)",
-    "tags": [
-      "DevSecOps"
-    ],
-    "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [
-      "Digital Forensics & Artifacts",
-      "AWS",
-      "Kubernetes / K8s",
-      "Terraform (IaC)",
-      "CI/CD Pipelines",
-      "Python",
-      "Golang"
-    ],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4496450584",
-    "title": "Senior DevSecOps Engineer (Platform)",
-    "company": "GFT Technologies",
-    "location": "Hanoi Capital Region",
-    "url": "https://vn.linkedin.com/jobs/view/senior-devsecops-engineer-platform-at-gft-technologies-4496450584",
-    "source": "LinkedIn",
-    "raw_description": "Senior DevSecOps Engineer (Platform)",
-    "salary": "Thỏa thuận",
-    "posted_date": "2 days ago",
-    "posted_timestamp": 1796665836,
-    "posted_date_display": "07/12/2026 (2 ngày trước)",
-    "tags": [
-      "DevSecOps"
-    ],
-    "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
-  },
-  {
     "id": "linkedin_4496431767",
     "title": "Senior/Intermediate DevSecOps Engineer",
     "company": "Crossian",
@@ -872,9 +893,9 @@
     "source": "CareerViet",
     "raw_description": "Mô tả Công việc\nĐể đảm bảo hồ sơ được tiếp nhận xử lý, ứng viên cần nộp hồ sơ ứng tuyển trên website tuyển dụng chính thức của Vietcombank tại địa chỉ:\ntuyendung.vietcombank.com.vn\nI. Mô tả công việc:\n1.\nPhối hợp x\nây dựng và hoàn thiện cơ chế, chính sách, quy định nội bộ về ATTT\ntrong phạm vi được phân công:\n- Phối hợp xây dựng, rà soát và đề xuất sửa đổi, bổ sung hoặc thay thế các cơ chế, chính sách, quy định nội bộ về ATTT của VCB nhằm đáp ứng yêu cầu thực tiễn hoạt động và phù hợp với quy định của pháp luật hiện hành.\n- Xây dựng kế hoạch đánh giá, kiểm thử ATTT các hệ thống hạ tầng, ứng dụng CNTT; phân tích các nguy cơ rủi ro về CNTT để đề xuất và kiểm tra, giám sát việc thực hiện các biện pháp đảm bảo ATTT cho hệ thống CNTT của VCB.\n- Xây dựng quy trình phản ứng với các sự cố ATTT. Triển khai phản ứng với các sự cố an ninh theo phân công.\n2.\nGiám sát việc tuân thủ các chính sách ATTT\ntrong phạm vi được phân công:\n- Giám sát, đảm bảo việc tuân thủ các chính sách về ATTT, quản lý rủi ro CNTT tại VCB.\n- Phối hợp với các phòng ban chức năng đảm bảo yêu cầu bảo mật, ATTT đã phê duyệt được thực thi.\n- Đề xuất và hỗ trợ, giám sát thực hiện khắc phục các sự cố ATTT.\n3.  Tham gia các lớp đào tạo, tập huấn nghiệp vụ theo kế hoạch của Phòng và VCB.\n4.  Thực hiện các nhiệm vụ khác do Lãnh đạo phòng giao.",
     "salary": "Cạnh tranh",
-    "posted_date": "4ngày",
-    "posted_timestamp": 1796493036,
-    "posted_date_display": "05/12/2026 (4 ngày trước)",
+    "posted_date": "3ngày",
+    "posted_timestamp": 1796628766,
+    "posted_date_display": "07/12/2026 (3 ngày trước)",
     "tags": [
       "an-toan-thong-tin"
     ],
@@ -885,6 +906,27 @@
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Mid-Level"
+  },
+  {
+    "id": "linkedin_40001146",
+    "title": "Expert, DevSecOps (40001146)",
+    "company": "Techcombank (TCB)",
+    "location": "Hanoi, Hanoi, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/expert-devsecops-40001146-at-techcombank-tcb-4497508755",
+    "source": "LinkedIn",
+    "raw_description": "Expert, DevSecOps (40001146)",
+    "salary": "Thỏa thuận",
+    "posted_date": "5 days ago",
+    "posted_timestamp": 1796455966,
+    "posted_date_display": "05/12/2026 (5 ngày trước)",
+    "tags": [
+      "DevSecOps"
+    ],
+    "track": "Cloud Security / DevSecOps",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Senior"
   },
   {
     "id": "linkedin_4497397714",
@@ -900,27 +942,6 @@
     "posted_date_display": "04/12/2026 (5 ngày trước)",
     "tags": [
       "Cloud Security"
-    ],
-    "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Senior"
-  },
-  {
-    "id": "linkedin_40001146",
-    "title": "Expert, DevSecOps (40001146)",
-    "company": "Techcombank (TCB)",
-    "location": "Hanoi, Hanoi, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/expert-devsecops-40001146-at-techcombank-tcb-4497508755",
-    "source": "LinkedIn",
-    "raw_description": "Expert, DevSecOps (40001146)",
-    "salary": "Thỏa thuận",
-    "posted_date": "5 days ago",
-    "posted_timestamp": 1796406636,
-    "posted_date_display": "04/12/2026 (5 ngày trước)",
-    "tags": [
-      "DevSecOps"
     ],
     "track": "Cloud Security / DevSecOps",
     "extracted_skills": [],
@@ -1088,8 +1109,8 @@
     "raw_description": "Senior Security Engineer",
     "salary": "Thỏa thuận",
     "posted_date": "1 week ago",
-    "posted_timestamp": 1796233836,
-    "posted_date_display": "02/12/2026 (1 tuần trước)",
+    "posted_timestamp": 1796283166,
+    "posted_date_display": "03/12/2026 (1 tuần trước)",
     "tags": [
       "DFIR"
     ],
@@ -1106,19 +1127,67 @@
     "location": "Ho Chi Minh City, Vietnam",
     "url": "https://vn.linkedin.com/jobs/view/security-engineer-blue-team-at-zalopay-4496592830",
     "source": "LinkedIn",
-    "raw_description": "Security Engineer (Blue Team)",
+    "raw_description": "We are expanding our internal Blue Team (SOC) to detect and stop attacks even faster. As the team grows in 2027, we are investing more in detection coverage: SIEM, Microsoft Defender for Endpoint (MDE), more log sources, honeypots, and AI plugins that find issues quickly, escalate automatically and block attacks in progress. The team works closely with the group SOC on monitoring and response.\nYou will play a key role in this team. We especially welcome people with red team or pentest experience who want to move to defense. You already know how attackers work, and here you will use that to build better detection and response.\nWhat you will do\n• Monitor, triage and investigate security alerts, and handle incidents from detection through containment, recovery and post-incident review.\n• Build and tune detection rules and use cases in SIEM and MDE, mapped to MITRE ATT&CK.\n• Onboard new log sources (servers, network devices, web stack, cloud, Kubernetes, endpoints) and close gaps in detection coverage.\n• Deploy and manage honeypots and other deception tools to catch attackers early.\n• Build automation (playbooks, SOAR, AI plugins) to speed up triage, escalate incidents automatically and block ongoing attacks.\n• Use red team techniques to test our own defenses: simulate real attacks, find blind spots and fix them together with the team (purple teaming).\n• Operate and tune firewalls, IDS/IPS, WAF and EDR.\n• Analyze malware and suspicious files, extract IOCs and feed them into our defenses.\n• Work with the group SOC and the infrastructure team on escalation and response.\n• Write incident reports, runbooks and detection documentation, and help improve SOC processes.\nMust have\n3+ years of hands-on experience in security. Red team or pentest experience is strongly preferred; SOC or incident response experience is also welcome.\nGood understanding of the attack lifecycle and common attacker TTPs (recon, exploitation, privilege escalation, lateral movement, Active Directory attacks), and the ability to turn them into detections.\nExperience operating SIEM (Elastic/OpenSearch, Splunk, etc.), EDR, IDS/IPS and firewalls. Able to write detection rules, tune alerts and build detection use cases based on MITRE ATT&CK.\nExperience with Microsoft Defender for Endpoint or a similar EDR.\nAble to analyze logs from the web stack (nginx/HAProxy, WAF such as ModSecurity) and from operating systems (Linux: auditd, journald, syslog; Windows: Event Log, Sysmon) to find the root cause and scope of an incident.\nExperience handling security incidents: detection, analysis, containment, eradication and recovery.\nBasic to intermediate malware analysis (static and dynamic): spot malicious behavior, extract IOCs and use them to block or detect similar variants.\nScripting in Python, PowerShell or Bash (C/C++/C# is a plus) to build tools for detection engineering, log analysis and incident response.\nGood knowledge of Windows and Linux, network protocols, VLAN, ACL and security devices.\nWorking knowledge of MITRE ATT&CK, Cyber Kill Chain and CVSS.\nClear writing and communication.\nNice to have\n• KQL and advanced hunting in MDE or Microsoft Sentinel.\n• Experience with SOAR or with AI/LLM tools for security automation.\n• Experience with honeypots or deception tools.\n• Knowledge of cloud and container security (Docker, Kubernetes) and their logs.\n• Knowledge of common web vulnerabilities (OWASP Top 10) to detect web attacks.\n• Attack simulation tools such as Atomic Red Team or Caldera.",
     "salary": "Thỏa thuận",
     "posted_date": "1 week ago",
-    "posted_timestamp": 1796233836,
-    "posted_date_display": "02/12/2026 (1 tuần trước)",
+    "posted_timestamp": 1796283166,
+    "posted_date_display": "03/12/2026 (1 tuần trước)",
     "tags": [
       "DFIR"
     ],
     "track": "Security Engineering & Infrastructure",
-    "extracted_skills": [],
+    "extracted_skills": [
+      "Malware Analysis / Reverse Engineering",
+      "Incident Response",
+      "Kubernetes / K8s",
+      "Docker / Containers",
+      "OWASP Top 10",
+      "Python",
+      "Bash / Shell Scripting",
+      "SOAR / Playbooks",
+      "Detection as Code / Sigma",
+      "Penetration Testing",
+      "Active Directory Security"
+    ],
     "extracted_certs": [],
     "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
+    "experience_years": "Lead / Manager"
+  },
+  {
+    "id": "linkedin_4495061798",
+    "title": "DevSecOps Engineer",
+    "company": "Hello Health Group",
+    "location": "Ho Chi Minh City Metropolitan Area",
+    "url": "https://vn.linkedin.com/jobs/view/devsecops-engineer-at-hello-health-group-4495061798",
+    "source": "LinkedIn",
+    "raw_description": "Position Summary:\nWe are looking for a Mid-Senior DevSecOps Engineer to embed security across the software development lifecycle and to design, automate, and maintain secure, scalable, and highly available infrastructure and CI/CD pipelines. You will work closely with development, QA, and security teams to shift security left, strengthen our cloud security posture, and improve software delivery and operational reliability.\nKey Responsibilities:\nImplement and maintain secure CI/CD pipelines with integrated security gates (SAST, SCA, secrets scanning, container image scanning, and DAST).\nManage and harden containerized workloads using Docker and Kubernetes (CIS Benchmarks, RBAC, network policies, Pod Security Standards).\nProvision and manage infrastructure using Infrastructure as Code tools such as Terraform.\nImplement IaC security scanning (e.g., Checkov, tfsec, Trivy) and policy-as-code (e.g., OPA/Gatekeeper, Kyverno).\nAdminister and secure cloud platforms such as GCP or AWS, including IAM, network security, and encryption.\nOperate Cloud Security Posture Management (CSPM) tools (e.g., Wiz, Prisma Cloud, AWS Security Hub, GCP Security Command Center) to detect and remediate misconfigurations and compliance drift.\nImplement monitoring and alerting using Prometheus and Grafana, and integrate security logs and alerts into a SIEM.\nTroubleshoot production and security incidents, support incident response, and perform root cause analysis.\nLead vulnerability triage and remediation with development teams based on severity and SLAs.\nManage secrets and software supply chain security (e.g., HashiCorp Vault, SBOM generation, image signing with Cosign).\nMaintain backup and high availability strategies.\nCollaborate with developers to optimize application deployment and performance and to promote secure coding practices (e.g., OWASP Top 10).\nRequired Qualifications:\n1+ years of experience in DevOps, DevSecOps, or Cloud Infrastructure Engineering roles, including hands-on security work.\nStrong experience with Linux administration.\nHands-on experience with Docker and Kubernetes.\nExperience with CI/CD tools such as GitLab CI/CD, including integrating security tools into pipelines.\nHands-on experience with SAST and SCA tools (e.g., SonarQube, Semgrep, Snyk, GitLab Security Scanning).\nExperience with CSPM tools (e.g., Wiz, Prisma Cloud, AWS Security Hub, GCP Security Command Center).\nExperience with container and IaC scanning tools (e.g., Trivy, Checkov).\nSolid understanding of cloud security, IAM, network security, and vulnerability management.\nExperience with GCP and AWS, including their native security services.\nMonitoring stack experience (Prometheus, Grafana, ELK, etc.)\nGood analytical and problem-solving skills.\nNice to have\nExperience with service mesh technologies such as Istio.\nExperience with DAST tools (e.g., OWASP ZAP, Burp Suite) and runtime security tools (e.g., Falco)\nExperience with databases such as PostgreSQL, MongoDB, MySQL, or Redis.\nFamiliarity with Argo CD and GitOps practices.\nSecurity certifications such as CKS, AWS Certified Security – Specialty, or Google Professional Cloud Security Engineer.\nExperience with cost optimization in cloud environments.\nSoft Skills\nStrong communication and teamwork skills.\nAbility to work independently and manage priorities.\nAttention to detail and a proactive mindset.\nWillingness to learn and adopt new technologies.",
+    "salary": "Thỏa thuận",
+    "posted_date": "1 week ago",
+    "posted_timestamp": 1796283166,
+    "posted_date_display": "03/12/2026 (1 tuần trước)",
+    "tags": [
+      "DevSecOps"
+    ],
+    "track": "Cloud Security / DevSecOps",
+    "extracted_skills": [
+      "Incident Response",
+      "AWS",
+      "GCP",
+      "Kubernetes / K8s",
+      "Docker / Containers",
+      "Terraform (IaC)",
+      "CI/CD Pipelines",
+      "SAST / DAST",
+      "Burp Suite Pro",
+      "SonarQube / Snyk",
+      "OWASP Top 10"
+    ],
+    "extracted_certs": [
+      "AWS Certified Security",
+      "CKA / CKS"
+    ],
+    "english_level": "Not Specified",
+    "experience_years": "Lead / Manager"
   },
   {
     "id": "linkedin_4496315601",
@@ -1244,27 +1313,6 @@
     ],
     "english_level": "Not Specified",
     "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "linkedin_4495061798",
-    "title": "DevSecOps Engineer",
-    "company": "Hello Health Group",
-    "location": "Ho Chi Minh City Metropolitan Area",
-    "url": "https://vn.linkedin.com/jobs/view/devsecops-engineer-at-hello-health-group-4495061798",
-    "source": "LinkedIn",
-    "raw_description": "DevSecOps Engineer",
-    "salary": "Thỏa thuận",
-    "posted_date": "1 week ago",
-    "posted_timestamp": 1796233836,
-    "posted_date_display": "02/12/2026 (1 tuần trước)",
-    "tags": [
-      "DevSecOps"
-    ],
-    "track": "Cloud Security / DevSecOps",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
   },
   {
     "id": "linkedin_4496303624",
@@ -3615,6 +3663,35 @@
     "experience_years": "Senior"
   },
   {
+    "id": "linkedin_4454365422",
+    "title": "Senior Security Engineer - Cyber Defense",
+    "company": "Kredivo Group",
+    "location": "Ho Chi Minh City, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/senior-security-engineer-cyber-defense-at-kredivo-group-4454365422",
+    "source": "LinkedIn",
+    "raw_description": "We are looking for a Senior Security Engineer to join Kredivo Group’s Cyber Defense team. This\nrole is designed for professionals who can bridge enterprise security engineering, threat hunting\nand incident response.\nYou will play a critical role in protecting our infrastructure, endpoints and applications from\nadvanced threats, while also proactively hunting for malicious activity and leading IR efforts.\nYou’ll collaborate with IT, engineering and other security teams based in Indonesia & India to\nbuild, monitor and evolve security defenses, while staying ahead of adversaries through threat\nintelligence and detection engineering.\nResponsibilities\nDFIR - Windows, macOS, Linux & Cloud\nLead DFIR investigations across Windows, macOS and Linux endpoints/servers,\nidentifying attack vectors, persistence mechanisms, lateral movement and root cause.\nPerform disk, memory, file-system, registry and artifact analysis to reconstruct attacker\nactivity and establish timelines.\nAnalyze Windows artifacts including Event Logs, Registry, Prefetch, Amcache,\nShimcache, SRUM, PowerShell, scheduled tasks and browser artifacts.\nInvestigate macOS artifacts including Unified Logs, LaunchAgents/LaunchDaemons,\npersistence mechanisms, shell history, browser data and file-system activity.\nPerform timeline analysis and artifact correlation to reconstruct attacker behavior and\ndetermine the scope and impact of incidents.\nThreat Hunting & Detections\nContinuous monitoring of both internal and external systems to detect threats, uncover\nvulnerabilities and ensure policy compliance.\nCorrelate IOCs/TTPs with internal activity using SIEM, EDR and custom automation.\nDeploy, configure and monitor security tools (EDR, DLP, VMDR).\nAnalyze dark web chatter, OSINT sources and intelligence platforms to identify emerging\nthreats.\nGenerate weekly/monthly hunting & intel reports with actionable recommendations.\nIncident Response\nLead incident response, perform forensics and log analysis to identify root causes.\nSupport containment, eradication and remediation efforts with cross functional teams.\nDevelop security automations and workflows using scripting languages Python or Bash.\nCollaborate with the Threat Detection team to fine tune alerts and improve detection\ncoverage.\nContribute to IR playbooks, runbooks and post incident reviews.\nQualifications\n4 to 7 years of experience in cybersecurity with exposure to enterprise security, threat\nhunting and incident response.\nHands on with security platforms like EDR, DLP, Wazuh, Vulnerability Management, and\nCloudflare WAF.\nGood understanding of adversary tactics like MITRE ATT&CK, TTPs, IOC handling.\nWorking knowledge of scripting/automation (Python, Bash, PowerShell).\nKnowledge of forensic techniques, log analysis, and security monitoring platforms.\nStrong grasp of enterprise IT & SaaS security (GSuite, VPNs, cloud security, IAM).\nPreferred certifications: Security+, CCNA/P, GIAC (GCIA/GCTI/GCIH) or equivalent.\nExperience in Fintech or financial services is a plus.\nBehavioral & Soft Skills\nOwnership mindset: can lead initiatives independently with minimal supervision.\nStrong analytical and problem solving skills in high-pressure situations.\nExcellent communicator and be able to explain technical security concepts to technical\nand non-technical stakeholders.\nTeam player that collaborates effectively across IT, engineering and security.\nPassionate about continuous learning, automation and staying current with the threat\nlandscape.",
+    "salary": "Thỏa thuận",
+    "posted_date": "4 weeks ago",
+    "posted_timestamp": 1794468766,
+    "posted_date_display": "12/11/2026 (4 tuần trước)",
+    "tags": [
+      "DFIR"
+    ],
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [
+      "Digital Forensics & Artifacts",
+      "Incident Response",
+      "Python",
+      "Bash / Shell Scripting",
+      "Detection as Code / Sigma"
+    ],
+    "extracted_certs": [
+      "SANS GCFA / GCIH / GREM"
+    ],
+    "english_level": "Not Specified",
+    "experience_years": "Lead / Manager"
+  },
+  {
     "id": "linkedin_4488673024",
     "title": "[HN/HCM] Senior Security Engineer (SecOps Cloud Security)",
     "company": "Base.vn",
@@ -3762,35 +3839,6 @@
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Mid-Level"
-  },
-  {
-    "id": "linkedin_4454365422",
-    "title": "Senior Security Engineer - Cyber Defense",
-    "company": "Kredivo Group",
-    "location": "Ho Chi Minh City, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/senior-security-engineer-cyber-defense-at-kredivo-group-4454365422",
-    "source": "LinkedIn",
-    "raw_description": "We are looking for a Senior Security Engineer to join Kredivo Group’s Cyber Defense team. This\nrole is designed for professionals who can bridge enterprise security engineering, threat hunting\nand incident response.\nYou will play a critical role in protecting our infrastructure, endpoints and applications from\nadvanced threats, while also proactively hunting for malicious activity and leading IR efforts.\nYou’ll collaborate with IT, engineering and other security teams based in Indonesia & India to\nbuild, monitor and evolve security defenses, while staying ahead of adversaries through threat\nintelligence and detection engineering.\nResponsibilities\nDFIR - Windows, macOS, Linux & Cloud\nLead DFIR investigations across Windows, macOS and Linux endpoints/servers,\nidentifying attack vectors, persistence mechanisms, lateral movement and root cause.\nPerform disk, memory, file-system, registry and artifact analysis to reconstruct attacker\nactivity and establish timelines.\nAnalyze Windows artifacts including Event Logs, Registry, Prefetch, Amcache,\nShimcache, SRUM, PowerShell, scheduled tasks and browser artifacts.\nInvestigate macOS artifacts including Unified Logs, LaunchAgents/LaunchDaemons,\npersistence mechanisms, shell history, browser data and file-system activity.\nPerform timeline analysis and artifact correlation to reconstruct attacker behavior and\ndetermine the scope and impact of incidents.\nThreat Hunting & Detections\nContinuous monitoring of both internal and external systems to detect threats, uncover\nvulnerabilities and ensure policy compliance.\nCorrelate IOCs/TTPs with internal activity using SIEM, EDR and custom automation.\nDeploy, configure and monitor security tools (EDR, DLP, VMDR).\nAnalyze dark web chatter, OSINT sources and intelligence platforms to identify emerging\nthreats.\nGenerate weekly/monthly hunting & intel reports with actionable recommendations.\nIncident Response\nLead incident response, perform forensics and log analysis to identify root causes.\nSupport containment, eradication and remediation efforts with cross functional teams.\nDevelop security automations and workflows using scripting languages Python or Bash.\nCollaborate with the Threat Detection team to fine tune alerts and improve detection\ncoverage.\nContribute to IR playbooks, runbooks and post incident reviews.\nQualifications\n4 to 7 years of experience in cybersecurity with exposure to enterprise security, threat\nhunting and incident response.\nHands on with security platforms like EDR, DLP, Wazuh, Vulnerability Management, and\nCloudflare WAF.\nGood understanding of adversary tactics like MITRE ATT&CK, TTPs, IOC handling.\nWorking knowledge of scripting/automation (Python, Bash, PowerShell).\nKnowledge of forensic techniques, log analysis, and security monitoring platforms.\nStrong grasp of enterprise IT & SaaS security (GSuite, VPNs, cloud security, IAM).\nPreferred certifications: Security+, CCNA/P, GIAC (GCIA/GCTI/GCIH) or equivalent.\nExperience in Fintech or financial services is a plus.\nBehavioral & Soft Skills\nOwnership mindset: can lead initiatives independently with minimal supervision.\nStrong analytical and problem solving skills in high-pressure situations.\nExcellent communicator and be able to explain technical security concepts to technical\nand non-technical stakeholders.\nTeam player that collaborates effectively across IT, engineering and security.\nPassionate about continuous learning, automation and staying current with the threat\nlandscape.",
-    "salary": "Thỏa thuận",
-    "posted_date": "4 weeks ago",
-    "posted_timestamp": 1794419436,
-    "posted_date_display": "11/11/2026 (4 tuần trước)",
-    "tags": [
-      "DFIR"
-    ],
-    "track": "Security Engineering & Infrastructure",
-    "extracted_skills": [
-      "Digital Forensics & Artifacts",
-      "Incident Response",
-      "Python",
-      "Bash / Shell Scripting",
-      "Detection as Code / Sigma"
-    ],
-    "extracted_certs": [
-      "SANS GCFA / GCIH / GREM"
-    ],
-    "english_level": "Not Specified",
-    "experience_years": "Lead / Manager"
   },
   {
     "id": "linkedin_4489029019",
@@ -13024,6 +13072,27 @@
     "experience_years": "Lead / Manager"
   },
   {
+    "id": "linkedin_4459496194",
+    "title": "Cyber Security Engineer (SIEM/SOC)",
+    "company": "CMC Global Company Limited.",
+    "location": "Phường Chí Minh, Hai Duong, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/cyber-security-engineer-siem-soc-at-cmc-global-company-limited-4459496194",
+    "source": "LinkedIn",
+    "raw_description": "Cyber Security Engineer (SIEM/SOC)",
+    "salary": "Thỏa thuận",
+    "posted_date": "3 months ago",
+    "posted_timestamp": 1789111966,
+    "posted_date_display": "11/09/2026 (3 tháng trước)",
+    "tags": [
+      "DFIR"
+    ],
+    "track": "SOC Operations & Monitoring",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
     "id": "linkedin_4464835221",
     "title": "Penetration Tester",
     "company": "NMS",
@@ -13043,27 +13112,6 @@
       "Burp Suite Pro",
       "Penetration Testing"
     ],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
-  },
-  {
-    "id": "linkedin_4459496194",
-    "title": "Cyber Security Engineer (SIEM/SOC)",
-    "company": "CMC Global Company Limited.",
-    "location": "Phường Chí Minh, Hai Duong, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/cyber-security-engineer-siem-soc-at-cmc-global-company-limited-4459496194",
-    "source": "LinkedIn",
-    "raw_description": "Cyber Security Engineer (SIEM/SOC)",
-    "salary": "Thỏa thuận",
-    "posted_date": "3 months ago",
-    "posted_timestamp": 1789062636,
-    "posted_date_display": "10/09/2026 (3 tháng trước)",
-    "tags": [
-      "DFIR"
-    ],
-    "track": "SOC Operations & Monitoring",
-    "extracted_skills": [],
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Mid-Level"
@@ -16441,19 +16489,27 @@
     "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
     "url": "https://vn.linkedin.com/jobs/view/tier-3-international-client-at-viettel-cyber-security-careers-4449075169",
     "source": "LinkedIn",
-    "raw_description": "Tier 3 (International Client)",
+    "raw_description": "POSTED AT 15/07/2025 12:00:19\nTier 3 (International Client)\nDepartment\nSecurity Dept\nLocation\nHanoi, Ho Chi Minh City\nEmployment type\nFull-time\nWork experience\nExperienced, Senior\nEnd date\nApplication until 31/12/2026\nSecurity\nOverview\nViettel Cyber Security One Member Limited Liability Company (VCS) focuses on the implementation, research, and in-depth development of information security products and solutions, while also providing cybersecurity (CS) products and services to large domestic and international organizations and enterprises.\nSome Notable Achievements Of VCS\nThe Champion of Pwn2Own 2023 & 2024. Previously, VCS consistently ranked in the Top Five positions at Pwn2Own Tokyo 2020, Vancouver 2021, and Toronto 2022.\nIn addition to Pwn2Own, VCS has consistently made its mark and topped numerous prestigious cybersecurity attack rankings and competitions worldwide, including those held by Microsoft, Bugcrowd, Google, Oracle, and others.\nVCS has exploited over 400 Zero-day security vulnerabilities on major platforms and systems of Microsoft, Oracle, Jenkins, and others.\nReceived 11 awards at the Cybersecurity Excellence Awards 2023, surpassing more than 800 nominations from leading global cybersecurity solution providers.\nGlobal InfoSec Awards 2023 (Cyber Defense Magazine)\nIT World Awards 2023: https://globeeawards.com/technology/winners/\nViettel Cyber Security excelled in achieving the Gold award in the Best Cyber Security Company in Asia category for 2023.\n07 Gold awards for products: Network Security Monitoring Solution (VCS-CyM), Abnormal Behavior Analysis Solution (VCS-KIAN), Network Security Orchestration, Automation and Response Solution (VCS-CyCir), Endpoint Anomaly Detection Solution (VCS-aJiant), Secure Remote Working Solution for Enterprises (VCS M-Suite); Cyber Threat Intelligence Solution (VCS-Threat Intelligence); Network Security Vulnerability Management and Control Solution (VCS-V2S).\n03 Gold award for services: Managed Security Services (MSS), Penetration Testing Service (Pentest), IoT Security Assessment Service.\nResponsibilities\nJob Description:\n– Monitor and analyze advanced security alerts across Endpoint, Network, and Gateway layers to detect and respond to cyberattacks.\n– Proactive Threat hunting\n– Investigate and respond to complex incidents, provide expert-level triage, and escalate to response teams as needed.\n– Develop and document standard operating procedures (SOPs)\n– Create and refine automated playbooks and detection use cases to improve SOC efficiency.\n– Ensure SLA compliance for international clients, including those in regulated sectors (finance, government, etc.).\n– Collaborate with global teams to support multi-region SOC operations.\nQualifications\nEducational Background:\n– Bachelor’s degree in: Information Security; Information Technology, Computer Science, Mathematics-Informatics…\n– English proficiency equivalent to TOEIC 650 or higher\nRequirements/Competencies:\n– 5 years of experience providing SOC (Security Operations Center) services for multiple clients in Asia, US – UK…\n– Solid understanding of cybersecurity and common attack methods (CEH, Security+ certifications preferred or equivalent experience).\n– Proficient in using SOC ecosystem tools and portals (SIEM, SOAR, EDR, NSM, Email Security, WAF, Cloudrity).\n– Capable of analyzing and detecting malware components.\n– Skilled in using forensic and monitoring tools: Autoruns, Procexp, TCPView, PCHunter, and Linux command-line tools (ls, ps, netstat, cat, iptables, last, lastlog).\n– Holding a\nForensic certification (e.g., CHFI)\nor equivalent is a plus.\n– Specialized knowledge in one of the two areas:\nMalware Attack\nor\nWeb Attack\n.\n– Preferred certifications:\nCEH, OSCP\n.\nSoft Skills:\n– Strong teamwork and stress management skills.\n– Good information research and analysis capability.\nPreferred Candidate Profiles\n– Candidates currently residing in\nIndia\n,\nPhilippines\n, or\nVietnam\n.\n– Candidates with prior experience supporting clients in regulated industries (banking, telecom, government).\nBenefits & perks\nCompetitive annual total income package\nOpportunity to work with diverse domestic and international clients\nAnnual salary review in March\nMIC health and personal accident insurance (coverage up to 600 million VND/year)\nAnnual health check-up\nAwards recognizing performance and timely outstanding contributions\n100% sponsorship for in-depth international professional certification based on position (in case of unsuccessful attempt, don’t worry, VCS will support 50% of the exam fee), special bonuses for employees achieving international professional certifications\nContinuous investment in the latest and most up-to-date learning materials in the field of Information Security from leading global vendors and institutes\n100% of employees are provided with an Udemy eLearning account – learn anytime, anywhere\nFree participation in professional knowledge sharing programs and seminars from leading domestic and international speakers\nWorking in a Grade A office – Landmark 72 building with a green space complex and a private area for gym and entertainment (billiards, PES, café, reading, Pingpong)\n30-minute relaxation daily with Happy hours (4:00 PM – 4:30 PM)\nSports activities: Football, Billiards, Poker, PES clubs, etc\n12 days of annual leave according to Labor Law and 3 days of company vacation, traditional holiday on 22/12\nPersonal birthday celebrations: Gifts and birthday cake from the Company\nParticipation in company events: Quarterly team building activities, monthly birthday celebrations, Year End Party, vacations, International Women’s Day (March 8th), Vietnamese Women’s Day (October 20th) (female employees recieve ½ day off), Viettel Group birthday on June 1st, etc\nAPPLICATION FORM\nAPPLY THIS JOB\nCandidate information\nFull name *\nEmail *\nPhone number *\nLinkedIn/GitHub\nSend form *\nWebsite / URL *\nYour CV *\nPDF format\nMaximum file size 5 MB.\nNo file chosen\nReferral Source\nHow were you referred?\nSelf apply Third-party referral Internal employee referral\nReferral code *\nEnter the referral code provided by your partner or recruitment collaborator.\nReferrer email *\nEnter the work email of the internal employee who referred you.\nAgree to Personal Data Protection Policy\nIn accordance with the provisions of the Law on Protection of Personal Data No. 91/2025/QH15 dated June 26, 2025, by checking the boxes below, the Candidate confirms that they have read, understood, and agree to allow Viettel Cyber Security One Member Limited Liability Company (VCS) to process their personal data for each specific purpose stated below. If the Candidate does not agree, we regret that we cannot process the application. The Candidate may withdraw their consent at any time through Customer Service channels, including the hotline +84 382 360 360 or email vcs.care@viettel.com.vn.\nAcceptance of the purposes for processing the Candidate's personal data and our Statement on Processing and Protection of Personal Data of Recruitment Candidates: *\n1. Executing the full recruitment and onboarding cycle: from screening, background checks, and assessments to contract finalization, talent pool management, and internal reporting.\nView our Personal Data Protection Policy\nRelated jobs\nBridge System Engineer (BrSE)\nTokyo, Japan\nSenior\nView detail Bridge System Engineer (BrSE)\nBusiness Planning and Operations Specialist\nHanoi\nSpecialist\nView detail Business Planning and Operations Specialist\nSecurity Engineer\nHanoi\nSpecialist\nView detail Security Engineer\nAI ENGINEER – GEN AI\nHanoi\nSenior\nView detail AI ENGINEER – GEN AI\nPenetration Tester\nHanoi\nHo Chi Minh City Experienced\nView detail Penetration Tester\nSOC Tier 3\nHanoi\nHo Chi Minh City Experienced\nView detail SOC Tier 3\nView more jobs",
     "salary": "Thỏa thuận",
     "posted_date": "4 months ago",
-    "posted_timestamp": 1786470636,
-    "posted_date_display": "11/08/2026 (4 tháng trước)",
+    "posted_timestamp": 1786519966,
+    "posted_date_display": "12/08/2026 (4 tháng trước)",
     "tags": [
       "DFIR"
     ],
-    "track": "Other / An toàn Thông tin Chung",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Junior / Entry"
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [
+      "Digital Forensics & Artifacts",
+      "CI/CD Pipelines",
+      "SOAR / Playbooks",
+      "Penetration Testing"
+    ],
+    "extracted_certs": [
+      "OSCP / OSDF",
+      "CEH"
+    ],
+    "english_level": "Fluent / Advanced",
+    "experience_years": "Lead / Manager"
   },
   {
     "id": "linkedin_4449075161",
