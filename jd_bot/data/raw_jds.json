@@ -134,6 +134,27 @@
     "experience_years": "Mid-Level"
   },
   {
+    "id": "careerviet_35C8E28A",
+    "title": "Viettel Asset - KỸ SƯ CNTT - HỆ THỐNG QUẢN LÝ TÀI SẢN",
+    "company": "CÔNG TY QUẢN LÝ TÀI SẢN VIETTEL",
+    "location": "Hà Nội",
+    "url": "https://careerviet.vn/vi/tim-viec-lam/viettel-asset-ky-su-cntt-he-thong-quan-ly-tai-san.35C8E28A.html",
+    "source": "CareerViet",
+    "raw_description": "Mô tả Công việc\nVề vị trí\nBạn là người phụ trách hệ thống quản lý tài sản tập trung của VAM (system owner), từ khâu làm sạch, số hóa dữ liệu, lựa chọn và triển khai phần mềm đến dashboard quản trị và cảnh báo tự động. Công việc thiên về phân tích nghiệp vụ và dữ liệu. Phần lập trình chuyên sâu sẽ do nhà cung cấp hoặc đơn vị phát triển phần mềm thực hiện, bạn là đầu mối đặt yêu cầu và nghiệm thu.\nMô tả công việc\n1. Chuẩn hóa và số hóa dữ liệu tài sản (25%)\nRà soát dữ liệu tài sản hiện có (file Excel, hồ sơ giấy, số liệu kế toán); đánh giá mức độ đầy đủ, chính xác.\nXây dựng cấu trúc dữ liệu, bộ mã tài sản và quy tắc nhập liệu; tổ chức làm sạch, số hóa và kiểm soát chất lượng dữ liệu.\n2. Nghiên cứu, đề xuất và triển khai hệ thống quản lý tài sản (30%)\nKhảo sát nghiệp vụ của các phòng ban liên quan; viết tài liệu yêu cầu nghiệp vụ (BRD/URD), mô hình hóa quy trình.\nNghiên cứu, so sánh các phương án (phần mềm CMMS/EAM, phân hệ ERP, tự phát triển); đề xuất giải pháp phù hợp kèm chi phí và lộ trình.\nLàm đầu mối với nhà cung cấp trong cấu hình, kiểm thử (UAT), đào tạo người dùng và đưa hệ thống vào vận hành.\n3. Dashboard và báo cáo quản trị (20%)\nXây dựng dashboard, báo cáo về số lượng, giá trị, hiện trạng, tình trạng khai thác và chi phí bảo trì tài sản phục vụ Ban Giám đốc.\nPhối hợp đơn vị CNTT kết nối dữ liệu với các hệ thống hiện có (kế toán, ERP, văn phòng điện tử…).\n4. Công cụ theo dõi và cảnh báo tự động (15%)\nPhối hợp Kỹ sư Cơ điện – Quản lý kỹ thuật tài sản và bộ phận pháp lý xác định các mốc, ngưỡng cần theo dõi.\nThiết lập cảnh báo tự động về thời hạn pháp lý, bảo hành, bảo trì, bảo dưỡng và kiểm định tài sản.\n5. Quản trị vận hành và cải tiến hệ thống (10%)\nQuản lý phân quyền, hỗ trợ người dùng; bảo đảm sao lưu, an toàn thông tin theo quy định của Viettel.\nThu thập phản hồi, đề xuất cải tiến chức năng và quy trình.\nThực hiện các nhiệm vụ khác theo phân công của Trưởng phòng hoặc Ban Giám đốc Công ty.",
+    "salary": "Lương:  20 - 35 Triệu VND",
+    "posted_date": "17-01-2027",
+    "posted_timestamp": 1800144000,
+    "posted_date_display": "17/01/2027",
+    "tags": [
+      "an-toan-thong-tin"
+    ],
+    "track": "Other / An toàn Thông tin Chung",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
     "id": "careerviet_35C90D9B",
     "title": "Chuyên viên cao cấp Bảo mật dữ liệu - Senior Data Security - Khối Dữ liệu",
     "company": "Ngân Hàng TMCP Quân Đội",
@@ -306,27 +327,6 @@
     "posted_date": "02-01-2027",
     "posted_timestamp": 1798848000,
     "posted_date_display": "02/01/2027",
-    "tags": [
-      "an-toan-thong-tin"
-    ],
-    "track": "Other / An toàn Thông tin Chung",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
-  },
-  {
-    "id": "careerviet_35C8E28A",
-    "title": "Viettel Asset - KỸ SƯ CNTT - HỆ THỐNG QUẢN LÝ TÀI SẢN",
-    "company": "CÔNG TY QUẢN LÝ TÀI SẢN VIETTEL",
-    "location": "Hà Nội",
-    "url": "https://careerviet.vn/vi/tim-viec-lam/viettel-asset-ky-su-cntt-he-thong-quan-ly-tai-san.35C8E28A.html",
-    "source": "CareerViet",
-    "raw_description": "Mô tả Công việc\nVề vị trí\nBạn là người phụ trách hệ thống quản lý tài sản tập trung của VAM (system owner), từ khâu làm sạch, số hóa dữ liệu, lựa chọn và triển khai phần mềm đến dashboard quản trị và cảnh báo tự động. Công việc thiên về phân tích nghiệp vụ và dữ liệu. Phần lập trình chuyên sâu sẽ do nhà cung cấp hoặc đơn vị phát triển phần mềm thực hiện, bạn là đầu mối đặt yêu cầu và nghiệm thu.\nMô tả công việc\n1. Chuẩn hóa và số hóa dữ liệu tài sản (25%)\nRà soát dữ liệu tài sản hiện có (file Excel, hồ sơ giấy, số liệu kế toán); đánh giá mức độ đầy đủ, chính xác.\nXây dựng cấu trúc dữ liệu, bộ mã tài sản và quy tắc nhập liệu; tổ chức làm sạch, số hóa và kiểm soát chất lượng dữ liệu.\n2. Nghiên cứu, đề xuất và triển khai hệ thống quản lý tài sản (30%)\nKhảo sát nghiệp vụ của các phòng ban liên quan; viết tài liệu yêu cầu nghiệp vụ (BRD/URD), mô hình hóa quy trình.\nNghiên cứu, so sánh các phương án (phần mềm CMMS/EAM, phân hệ ERP, tự phát triển); đề xuất giải pháp phù hợp kèm chi phí và lộ trình.\nLàm đầu mối với nhà cung cấp trong cấu hình, kiểm thử (UAT), đào tạo người dùng và đưa hệ thống vào vận hành.\n3. Dashboard và báo cáo quản trị (20%)\nXây dựng dashboard, báo cáo về số lượng, giá trị, hiện trạng, tình trạng khai thác và chi phí bảo trì tài sản phục vụ Ban Giám đốc.\nPhối hợp đơn vị CNTT kết nối dữ liệu với các hệ thống hiện có (kế toán, ERP, văn phòng điện tử…).\n4. Công cụ theo dõi và cảnh báo tự động (15%)\nPhối hợp Kỹ sư Cơ điện – Quản lý kỹ thuật tài sản và bộ phận pháp lý xác định các mốc, ngưỡng cần theo dõi.\nThiết lập cảnh báo tự động về thời hạn pháp lý, bảo hành, bảo trì, bảo dưỡng và kiểm định tài sản.\n5. Quản trị vận hành và cải tiến hệ thống (10%)\nQuản lý phân quyền, hỗ trợ người dùng; bảo đảm sao lưu, an toàn thông tin theo quy định của Viettel.\nThu thập phản hồi, đề xuất cải tiến chức năng và quy trình.\nThực hiện các nhiệm vụ khác theo phân công của Trưởng phòng hoặc Ban Giám đốc Công ty.",
-    "salary": "Lương:  20 - 35 Triệu VND",
-    "posted_date": "31-12-2026",
-    "posted_timestamp": 1798675200,
-    "posted_date_display": "31/12/2026",
     "tags": [
       "an-toan-thong-tin"
     ],
@@ -562,19 +562,32 @@
     "location": "Hanoi, Hanoi, Vietnam",
     "url": "https://vn.linkedin.com/jobs/view/security-analyst-soc-tier-2-salary-upto-60m-at-fpt-software-4503963552",
     "source": "LinkedIn",
-    "raw_description": "Security Analyst (SOC Tier 2) - Salary upto 60M",
+    "raw_description": "Company Description\nFPT Software, a subsidiary of FPT Corporation, is a global technology and IT services company headquartered in Vietnam. With a strong revenue base of USD 1.34 billion projected by 2025 and over 33,000 employees across 30+ countries, FPT Software is a trusted partner to more than 1,100 clients worldwide, including over 130 Fortune Global 500 companies. The company leverages an AI-first approach to deliver innovative, scalable, and high-quality AI-powered services and solutions. FPT Software serves various industries, including Aviation, Automotive, Banking, Financial Services, Healthcare, and Manufacturing.\nFPT Software is looking for\nSecurity Analyst (SOC Tier 2\n) with at least 3 years’ experience. The customers are big companies from all over the world that focus on IT solutions.When you join with us, you will have many opportunities for yourself:\nJoin training on job if you need more training in project\nWork on a big project with many senior/expert people.\nHave chance to onsite short-term (4-6 weeks/trip) for training and working\nResponsibilities\nTriaging, investigating, and escalating cybersecurity events across customer's environment, determining root causes and implementing preventive measures.\nOwn complex incident investigations end-to-end, from detection to containment and remediation.\nConduct root cause analysis and post-incident reviews.\nProduce clear incident reports and communicate findings to technical and non-technical stakeholders.\nIdentify gaps, suggest improvements, and contribute to capability building for detection, response, and threat modeling.\nMentor junior analysts and provide technical guidance on complex cases.\nQualifications\nEducation & Experience\nBachelor’s degree in Information Security, IT, Computer Science, or related field (or equivalent experience).\n3+ years of experience in Security Operations Center (SOC) and/or Incident Response roles.\nExperience in a senior or lead capacity is preferred.\nTechnical & Professional Skills\nStrong experience in security monitoring, threat detection, incident response, and forensic investigations.\nExperience investigating incidents across network, endpoint, identity, and cloud environments.\nGood knowledge of MITRE ATT&CK, NIST IR, Cyber Kill Chain, OSCAR, and incident response lifecycle.\nSolid understanding of Networking, Active Directory, and cloud platforms.\nExperience handling moderate-to-high severity security incidents.\nBasic malware analysis capability.\nScripting skills using Python, Bash, PowerShell, or similar languages.\nStrong log investigation skills using SIEM and EDR platforms.\nGood English communication skills.\nSoft Skills\nStrong analytical and critical thinking abilities.\nEffective incident handling and problem-solving skills.\nClear technical communication and presentation skills.\nAbility to mentor and guide junior analysts.\nCertifications / Nice-to-have\nCISSP, GCIH, GSEC, GMON, GCFA, CHFI, Security+, SOC-200, CDSA, or equivalent certifications.\nExperience handling APT campaigns and large-scale malware incidents.\nEnd-to-end incident management experience.\nBenefits\nAttractive Salary Package based on your competence plus Annual Bonus and Project Performance Bonus\nThe opportunity to work on-site in Singapore\n“FPT care” health insurance is provided by AON and is exclusive for FPT employees\nExcellent cost-free learning opportunities: Udemy Premium account, English class, sponsorship for taking certifications such as PMP, AWS, etc.\nAnnual leave according to Labor Law and Company Policy\nOther allowances: lunch allowance, working on-site allowance, etc.\nAnnual Summer Vacation support from 1 Million VND to 6 Million VND and up to 3 days off work\n13th-month Salary\nSalary review according to Company Policy\nInternational, professional, dynamic and friendly working environment and culture\nCONTACT\nInterested candidates should submit a completed Curriculum Vitae/ Resume and Cover Letter to email anhntl34@fpt.com\nFeel free to inbox me for any questions.",
     "salary": "Thỏa thuận",
-    "posted_date": "18 hours ago",
-    "posted_timestamp": 1797591315,
-    "posted_date_display": "Hôm nay (18h trước)",
+    "posted_date": "1 day ago",
+    "posted_timestamp": 1797590311,
+    "posted_date_display": "18/12/2026 (1 ngày trước)",
     "tags": [
       "DFIR"
     ],
     "track": "SOC Operations & Monitoring",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
+    "extracted_skills": [
+      "Digital Forensics & Artifacts",
+      "Malware Analysis / Reverse Engineering",
+      "Incident Response",
+      "AWS",
+      "Threat Modeling",
+      "Python",
+      "Bash / Shell Scripting",
+      "NIST CSF",
+      "Active Directory Security"
+    ],
+    "extracted_certs": [
+      "SANS GCFA / GCIH / GREM",
+      "CISSP"
+    ],
+    "english_level": "Intermediate",
+    "experience_years": "Lead / Manager"
   },
   {
     "id": "linkedin_4502078497",
@@ -585,9 +598,9 @@
     "source": "LinkedIn",
     "raw_description": "Founded in 2003 and headquartered in Singapore, Group-IB is a leading creator of cybersecurity technologies to investigate, prevent, and fight digital crime. Combating cybercrime is in the company’s DNA, shaping its technological capabilities to defend businesses, citizens, and support law enforcement operations.\nGroup-IB’s Digital Crime Resistance Centers (DCRCs) are located in the Middle East, Europe, Central Asia, and Asia-Pacific to help critically analyze and promptly mitigate regional and country-specific threats. These mission-critical units help Group-IB strengthen its contribution to global cybercrime prevention and continually expand its threat-hunting capabilities.\nAbout The Role\nGROUP-IB is hiring a DFIR Specialist to lead incident response engagements across APAC end to end: from initial scoping through the final executive briefing. You will work the intrusions at the region's banks, telecoms, retailers and critical infrastructure, as part of a global practice that hands cases across timezones and sees the actors heading here before they arrive.\nThe DFIR vision: Our goal is to fight cybercrime by constantly learning and staying one step ahead of the attackers. We do not just solve isolated puzzles; we bring different security experts together to build a complete and strong defense. By handling a large volume of cases, we gain real, practical experience that makes us better every day. Instead of handing our clients a confusing list of technical data or \"homework,\" we give clear, actionable answers that explain what happened and what it means for their business. We keep researching and looking ahead so we are ready for the future of automated cyber threats.\nYOUR MISSION\nOwn the engagement\nLead client-facing incident response engagements from scoping through closure, across endpoint, cloud, and network evidence.\nServe as the primary technical point of contact for the client, and coordinate the analysts working alongside you on the case.\nMake sound decisions with incomplete data, balancing analytical depth against the speed the client needs.\nWork as part of a global practice — hand cases across timezones, draw on specialists in other regions, and contribute your findings and tooling back to the wider team.\nDo the forensics\nConduct host forensics across Windows and Active Directory, Unix/Linux, and macOS environments\nInvestigate cloud and identity compromise across AWS, Azure/Entra, and GCP\nPerform log analysis, threat hunting, and malware triage in support of your investigations.\nRecognise and codify attacker tools, tactics and procedures so that what you learn in one case strengthens the next.\nDeliver the answer\nProduce written reports and verbal briefings that hold up in front of technical teams, executive leadership, regulators, and legal counsel — in Spanish and in English.\nSupport quality assurance by reviewing the technical work and written output of your colleagues.\nPush the practice forward\nBuild the scripts, tooling and methodology that make the next investigation faster than the last.\nContribute to research, publication, and public speaking. We want your name on the work, and we will give you the room to do it.\nBring an informed view on integrating and properly bounding non-deterministic systems such as LLMs in an investigative workflow\nWhat We Are Looking For\n5+ years in DFIR within a consulting, MSSP, CERT, or in-house incident response function.\nDemonstrated experience leading investigations end to end, with direct client or stakeholder ownership.\nHost forensics depth across Windows and Active Directory and across Unix/Linux, with working familiarity of macOS.\nCloud incident response experience in at least one major platform (AWS, Azure/Entra, or GCP).\nFluent in English. You will write reports and brief executives in English\nWillingness to travel across the region for onsite client work, approximately 25% of the time.\nA degree in Computer Science, Information Security, or a related field is welcome. It is not required. Relevant experience and demonstrable skill count for more.\nWhat Sets You Apart\nMalware analysis, static or dynamic, beyond triage depth.\nCertifications such as GCFA, GCFE, GNFA, GREM, GCIH, or cloud platform certifications.\nA track record of published research, conference talks, or open-source contribution.\nExperience across the APAC regulatory and legal landscape,\nWHY CHOOSE GROUP-IB\nGroup-IB is a global leader in cybersecurity technologies that investigate, predict, prevent, and fight digital crime. We help organizations reduce risk and protect trust. Trusted by governments, major industries, and law enforcement, we deliver adversary-focused, predictive threat intelligence and cyber fraud fusion solutions that detect, analyse, and mitigate regional and country-specific digital crimes.\nWork with real stakes. Group-IB investigates active cybercriminal groups, responds to breaches affecting critical infrastructure, and develops technologies used by law enforcement agencies including INTERPOL, Europol, and Afripol across 60+ countries. We've conducted 1,550+ cybercrime investigations alongside 600+ enterprise customers globally. When you join Group-IB, your work directly disrupts digital crime.\nGrow your way. Choose your own path: deepen your craft as a technical expert, step into leadership, move across to another team, or relocate to one of our Digital Crime Resistance Centers across the Americas, Europe, the Middle East & Africa, Central Asia, and the Asia-Pacific. Your growth is our growth — Group-IB's expansion across 60+ active country operations means real career acceleration.\nWe fund professional certifications at company expense — whether you're pursuing CEH, CISSP, OSCP, or specialized certifications in forensics and penetration testing. You don't have to choose between doing the job and advancing your credentials.\nWork alongside industry leaders. Our Unified Risk Platform — Threat Intelligence, Digital Risk Protection, Attack Surface Management, Managed XDR, and more — is recognized by Gartner, Forrester, KuppingerCole, and Datos Insights. Frost & Sullivan named us a 2025 Global Technology Innovation Leader. When you work here, you're building technologies that set the industry standard.\nReal challenges, real expertise. You'll take on complex, real-world problems alongside adversary-centric researchers and incident response experts spread across six continents. We've built 21+ years of proprietary telemetry through 1,500+ joint investigations. No two threats look alike — and neither do the skills you'll develop.\nA team that is genuinely international. Our people come from different countries, speak different languages, and bring different perspectives. What connects us is a shared mission: fighting cybercrime and making the world safer. We care about your wellbeing and happiness as much as your output.",
     "salary": "Thỏa thuận",
-    "posted_date": "22 hours ago",
-    "posted_timestamp": 1797576915,
-    "posted_date_display": "Hôm nay (22h trước)",
+    "posted_date": "1 day ago",
+    "posted_timestamp": 1797590311,
+    "posted_date_display": "18/12/2026 (1 ngày trước)",
     "tags": [
       "DFIR"
     ],
@@ -609,6 +622,27 @@
     ],
     "english_level": "Not Specified",
     "experience_years": "Lead / Manager"
+  },
+  {
+    "id": "careerviet_35C8B62A",
+    "title": "Nhân viên Quản lý chất lượng",
+    "company": "Công ty TNHH Viettel - CHT",
+    "location": "Hà Nội",
+    "url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-quan-ly-chat-luong.35C8B62A.html",
+    "source": "CareerViet",
+    "raw_description": "Mô tả Công việc\nGia nhập đội ngũ tiên phong dẫn dắt sự thay đổi cùng Viettel IDC\nHơn cả một công việc, Viettel IDC mang đến cho bạn cơ hội phụng sự, kiến tạo và dẫn dắt hạ tầng chuyển đổi số quốc gia.\nCác nhiệm vụ chính:\nTham gia cập nhật và duy trì hệ thống quản trị dịch vụ theo ISO 20000-1, phối hợp xây dựng quy trình, đánh nội bộ, khắc phục tồn tại và cải tiến liên tục chất lượng dịch vụ.\nXây dựng & theo dõi bộ KPI/SLA cho các dịch vụ của Công ty\nThực hiện báo cáo định kỳ về chất lượng dịch vụ, SLA khách hàng, báo cáo năng lực dịch vụ, các rủi ro và xu hướng sự cố dịch vụ\nĐề xuất các hành động cải tiến, nâng cao chất lượng dịch vụ\nXây dựng, điều chỉnh, thẩm định SLA, KPI dịch vụ\nGiám sát chất lượng dich vụ, tổng hợp báo cáo chất lượng dịch vụ\nLàm việc với các bên liên quan để thống nhất SLA/KPI dịch vụ và đảm bảo chất lượng dịch vụ cung cấp cho khách hàng",
+    "salary": "Cạnh tranh",
+    "posted_date": "1ngày",
+    "posted_timestamp": 1797590311,
+    "posted_date_display": "18/12/2026 (1 ngày trước)",
+    "tags": [
+      "an-toan-thong-tin"
+    ],
+    "track": "Other / An toàn Thông tin Chung",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
   },
   {
     "id": "linkedin_4502065117",
@@ -734,27 +768,6 @@
     ],
     "english_level": "Not Specified",
     "experience_years": "Lead / Manager"
-  },
-  {
-    "id": "careerviet_35C8B62A",
-    "title": "Nhân viên Quản lý chất lượng",
-    "company": "Công ty TNHH Viettel - CHT",
-    "location": "Hà Nội",
-    "url": "https://careerviet.vn/vi/tim-viec-lam/nhan-vien-quan-ly-chat-luong.35C8B62A.html",
-    "source": "CareerViet",
-    "raw_description": "Mô tả Công việc\nGia nhập đội ngũ tiên phong dẫn dắt sự thay đổi cùng Viettel IDC\nHơn cả một công việc, Viettel IDC mang đến cho bạn cơ hội phụng sự, kiến tạo và dẫn dắt hạ tầng chuyển đổi số quốc gia.\nCác nhiệm vụ chính:\nTham gia cập nhật và duy trì hệ thống quản trị dịch vụ theo ISO 20000-1, phối hợp xây dựng quy trình, đánh nội bộ, khắc phục tồn tại và cải tiến liên tục chất lượng dịch vụ.\nXây dựng & theo dõi bộ KPI/SLA cho các dịch vụ của Công ty\nThực hiện báo cáo định kỳ về chất lượng dịch vụ, SLA khách hàng, báo cáo năng lực dịch vụ, các rủi ro và xu hướng sự cố dịch vụ\nĐề xuất các hành động cải tiến, nâng cao chất lượng dịch vụ\nXây dựng, điều chỉnh, thẩm định SLA, KPI dịch vụ\nGiám sát chất lượng dich vụ, tổng hợp báo cáo chất lượng dịch vụ\nLàm việc với các bên liên quan để thống nhất SLA/KPI dịch vụ và đảm bảo chất lượng dịch vụ cung cấp cho khách hàng",
-    "salary": "Cạnh tranh",
-    "posted_date": "1ngày",
-    "posted_timestamp": 1797569715,
-    "posted_date_display": "18/12/2026 (1 ngày trước)",
-    "tags": [
-      "an-toan-thong-tin"
-    ],
-    "track": "Other / An toàn Thông tin Chung",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
   },
   {
     "id": "linkedin_4502352750",
@@ -994,7 +1007,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-12-17T10:09:29+07:00",
     "posted_timestamp": 1797502169,
-    "posted_date_display": "17/12/2026 (1 ngày trước)",
+    "posted_date_display": "17/12/2026 (2 ngày trước)",
     "tags": [
       "an toan thong tin",
       "An Toàn Thông Tin",
@@ -1018,7 +1031,7 @@
     "salary": "Thương lượng",
     "posted_date": "2026-12-17T09:15:47+07:00",
     "posted_timestamp": 1797498947,
-    "posted_date_display": "17/12/2026 (1 ngày trước)",
+    "posted_date_display": "17/12/2026 (2 ngày trước)",
     "tags": [
       "an toan thong tin",
       "Quản Trị Rủi Ro",
@@ -1309,28 +1322,30 @@
     "experience_years": "Mid-Level"
   },
   {
-    "id": "vietnamworks_2142323",
-    "title": "Kỹ Sư Bảo Mật",
-    "company": "Công ty cổ phần Công nghệ thông tin, Viễn thông và Tự động hóa Dầu khí (PAIC)",
-    "location": "Việt Nam",
-    "url": "https://www.vietnamworks.com/ky-su-bao-mat-1797303918555859862-2142323-jv",
-    "source": "VietnamWorks",
-    "raw_description": "Công ty cổ phần Công nghệ thông tin, Viễn thông và Tự động hóa Dầu khí (PAIC) với phạm vi hoạt động chủ yếu là cung cấp các dịch vụ giá trị gia tăng thuộc lĩnh vực Công nghệ thông tin, Viễn thông và Tự động hóa\nDo nhu cầu mở rộng sản xuất kinh...\n+ Kỹ năng chuyên môn:\n- Ứng viên có kinh nghiệm vận hành các giải pháp an toàn thông tin, an ninh mạng trong doanh nghiệp;\n- Ứng viên có kinh nghiệm vận hành máy chủ Linux;\n- Ứng viên có hiểu biết các hệ thống quản lý thông tin và sự kiện bảo mật (SIEM);\n- Ứng...",
-    "salary": "250tr-400tr ₫/năm",
-    "posted_date": "2026-12-15T10:01:50+07:00",
-    "posted_timestamp": 1797328910,
-    "posted_date_display": "15/12/2026 (3 ngày trước)",
+    "id": "careerviet_35C884E0",
+    "title": "Trưởng nhóm An ninh mạng & Nghiên cứu bảo mật",
+    "company": "CÔNG TY CỔ PHẦN CÔNG NGHỆ FOXAI",
+    "location": "Hà Nội",
+    "url": "https://careerviet.vn/vi/tim-viec-lam/truong-nhom-an-ninh-mang-nghien-cuu-bao-mat.35C884E0.html",
+    "source": "CareerViet",
+    "raw_description": "Mô tả Công việc\n•       Dẫn dắt và trực tiếp thực hiện các hoạt động Security Assessment, Vulnerability Assessment và Penetration Testing.\n•       Thực hiện kiểm thử xâm nhập cho Web, Mobile, API, Server, Network và hạ tầng CNTT.\n•       Nghiên cứu, phát hiện, phân tích và khai thác lỗ hổng bảo mật trong môi trường được ủy quyền.\n•       Xây dựng PoC/Exploit và các công cụ hỗ trợ Security Testing, Vulnerability Scanning.\n•       Thiết kế và triển khai các kịch bản tấn công mô phỏng (Red Team).\n•       Thực hiện kiểm thử Black-box, Grey-box, White-box và Secure Code Review.\n•       Nghiên cứu, đánh giá các kỹ thuật tấn công và lỗ hổng mới.\n•       Phối hợp với các bộ phận Development, DevOps, System, Network để khắc phục và Retest lỗ hổng.\n*QUYỀN LỢI\n•       Thu nhập 20 – 40 triệu đồng/tháng, thỏa thuận theo năng lực và kinh nghiệm; ứng viên có kinh nghiệm ERP và hợp nhất báo cáo được xem xét mức cao hơn.\n•       Thưởng theo kết quả kinh doanh và hiệu quả công việc theo quy chế công ty.\n•\nĐặc biệt chia cổ tức cho cán bộ nhân viên theo lợi nhuận của công ty.\n•        Được hưởng đầy đủ BHXH, BHYT và BHTN theo luật lao động Việt Nam hiện hành.\n•        Được hưởng đầy đủ các chế độ phúc lợi của công ty, thưởng các ngày lễ Tết trong năm.\n•        Định kỳ xét tăng lương hằng năm.\n•        Nghỉ phép theo quy định, du lịch và teambuilding thường niên.\n•        Được đào tạo và tiếp cận trực tiếp hệ thống SAP ERP cùng các giải pháp AI mà FoxAI triển khai cho khách hàng lớn.\n•        Làm việc trực tiếp với Tổng Giám đốc, tham gia lộ trình chuẩn hóa quản trị và phát triển dài hạn của công ty.\n•        Được tham gia gói Bảo hiểm sức khỏe sau 1 năm làm việc chính thức.",
+    "salary": "Lương:  20 - 40 Triệu VND",
+    "posted_date": "4ngày",
+    "posted_timestamp": 1797331112,
+    "posted_date_display": "15/12/2026 (4 ngày trước)",
     "tags": [
-      "an toan thong tin",
-      "Vận Hành An Ninh",
-      "Vận Hành Máy Chủ",
-      "SIEM"
+      "an-toan-thong-tin"
     ],
-    "track": "Security Engineering & Infrastructure",
-    "extracted_skills": [],
+    "track": "Offensive Security (Pentest / Red Team)",
+    "extracted_skills": [
+      "Secure Code Review",
+      "REST API Integration",
+      "Pre-Sales / PoC",
+      "Penetration Testing"
+    ],
     "extracted_certs": [],
     "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
+    "experience_years": "Lead / Manager"
   },
   {
     "id": "careerviet_35C882B5",
@@ -1342,7 +1357,7 @@
     "raw_description": "Mô tả Công việc\nĐể đảm bảo hồ sơ được tiếp nhận xử lý, ứng viên cần nộp hồ sơ ứng tuyển trên website tuyển dụng chính thức của Vietcombank tại địa chỉ:\ntuyendung.vietcombank.com.vn\n​\n[THNTDL]_Phó Trưởng phòng Tích hợp nền tảng dữ liệu\nĐịa điểm làm việc: Trụ sở chính\nThời gian nhận hồ sơ: Hết ngày 07/10/2026\nNơi làm việc: Phòng Tích hợp nền tảng dữ liệu, Trụ sở chính VCB\nI. Mô tả công việc:\n1. Hỗ trợ Trưởng phòng trong công tác quản lý điều hành hoạt động của Phòng\n+ Tham mưu, hỗ trợ Trưởng phòng xây dựng kế hoạch công tác, tổ chức triển khai và giám sát việc thực hiện các nhiệm vụ của đơn vị.\n+ Quản lý, phân công, điều phối và giám sát việc thực hiện nhiệm vụ của đội ngũ nhân sự thuộc phạm vi phụ trách; chịu trách nhiệm về tiến độ, chất lượng và hiệu quả công việc.\n+ Theo dõi, đánh giá kết quả thực hiện nhiệm vụ; đề xuất các giải pháp nâng cao năng suất, chất lượng và hiệu quả hoạt động của đơn vị.\n+ Tham gia xây dựng quy trình, cơ chế quản lý và định hướng phát triển của đơn vị.\n2. Quản lý, chỉ đạo tổ chức triển khai các nhiệm vụ chuyên môn về tích hợp và nền tảng dữ liệu\n+ Tổ chức, chỉ đạo và giám sát việc xây dựng, phát triển, vận hành các nền tảng tích hợp dữ liệu, nền tảng dữ liệu, kho dữ liệu và các ứng dụng dữ liệu thuộc phạm vi quản lý.\n+ Định hướng kiến trúc, tiêu chuẩn kỹ thuật, mô hình triển khai và giải pháp công nghệ nhằm bảo đảm tính đồng bộ, khả năng mở rộng, hiệu năng và an toàn hệ thống.\n+ Chỉ đạo xây dựng, quản lý mô hình dữ liệu phục vụ các hệ thống ứng dụng, báo cáo quản trị và khai thác dữ liệu.\n+ Chỉ đạo giám sát, xử lý sự cố, khắc phục lỗi và đảm bảo tính sẵn sàng của các hệ thống; Kiểm soát rủi ro vận hành, an toàn thông tin và tuân thủ các quy định của VCB.\n+ Chủ trì hoặc tham gia quản lý, điều phối triển khai các chương trình, dự án trọng điểm của Ngân hàng liên quan đến dữ liệu, tích hợp dữ liệu, nền tảng dữ liệu và chuyển đổi số.\n+ Tham gia đánh giá, thẩm định và đề xuất các giải pháp công nghệ, giải pháp dữ liệu phục vụ triển khai các dự án trọng điểm.\n+ Chỉ đạo nghiên cứu, đánh giá khả năng ứng dụng các công nghệ mới, AI và các xu hướng phát triển dữ liệu trên thị trường nhằm đề xuất áp dụng phù hợp tại VCB.\n3. Điều phối và phối hợp liên đơn vị\n+ Đầu mối đại diện Phòng làm việc với các đơn vị nghiệp vụ, Khối CNTT, đối tác, nhà cung cấp và các bên liên quan trong quá trình triển khai các giải pháp, dự án và nhiệm vụ được giao.\n+ Chủ trì điều phối nguồn lực, xử lý các vấn đề phát sinh liên đơn vị; bảo đảm tiến độ triển khai và hiệu quả phối hợp.\n+ Tham gia xây dựng và giám sát việc thực hiện các cam kết chất lượng dịch vụ, quy trình phối hợp và cơ chế vận hành liên đơn vị\n+ Tham mưu, đề xuất các giải pháp nâng cao hiệu quả phối hợp giữa Khối Dữ liệu và các đơn vị trong toàn hàng.\n4. Phát triển đội ngũ chuyên môn\n+ Hướng dẫn, đào tạo và phát triển đội ngũ chuyên môn cho cán bộ trong Phòng nâng cao năng lực chuyên môn, kỹ năng quản lý công việc và khả năng phối hợp thực hiện.\n+ Định hướng phương pháp làm việc, phân công nguồn lực và phát triển năng lực đội ngũ đáp ứng yêu cầu triển khai các nhiệm vụ, dự án trọng điểm.\n+ Tham gia xây dựng kế hoạch phát triển nguồn nhân lực và khung năng lực chuyên môn của đơn vị.",
     "salary": "Cạnh tranh",
     "posted_date": "4ngày",
-    "posted_timestamp": 1797310515,
+    "posted_timestamp": 1797331111,
     "posted_date_display": "15/12/2026 (4 ngày trước)",
     "tags": [
       "an-toan-thong-tin"
@@ -1351,6 +1366,30 @@
     "extracted_skills": [
       "Incident Response"
     ],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
+    "id": "vietnamworks_2142323",
+    "title": "Kỹ Sư Bảo Mật",
+    "company": "Công ty cổ phần Công nghệ thông tin, Viễn thông và Tự động hóa Dầu khí (PAIC)",
+    "location": "Việt Nam",
+    "url": "https://www.vietnamworks.com/ky-su-bao-mat-1797303918555859862-2142323-jv",
+    "source": "VietnamWorks",
+    "raw_description": "Công ty cổ phần Công nghệ thông tin, Viễn thông và Tự động hóa Dầu khí (PAIC) với phạm vi hoạt động chủ yếu là cung cấp các dịch vụ giá trị gia tăng thuộc lĩnh vực Công nghệ thông tin, Viễn thông và Tự động hóa\nDo nhu cầu mở rộng sản xuất kinh...\n+ Kỹ năng chuyên môn:\n- Ứng viên có kinh nghiệm vận hành các giải pháp an toàn thông tin, an ninh mạng trong doanh nghiệp;\n- Ứng viên có kinh nghiệm vận hành máy chủ Linux;\n- Ứng viên có hiểu biết các hệ thống quản lý thông tin và sự kiện bảo mật (SIEM);\n- Ứng...",
+    "salary": "250tr-400tr ₫/năm",
+    "posted_date": "2026-12-15T10:01:50+07:00",
+    "posted_timestamp": 1797328910,
+    "posted_date_display": "15/12/2026 (4 ngày trước)",
+    "tags": [
+      "an toan thong tin",
+      "Vận Hành An Ninh",
+      "Vận Hành Máy Chủ",
+      "SIEM"
+    ],
+    "track": "Security Engineering & Infrastructure",
+    "extracted_skills": [],
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Mid-Level"
@@ -1450,32 +1489,6 @@
     "extracted_certs": [],
     "english_level": "Not Specified",
     "experience_years": "Mid-Level"
-  },
-  {
-    "id": "careerviet_35C884E0",
-    "title": "Trưởng nhóm An ninh mạng & Nghiên cứu bảo mật",
-    "company": "CÔNG TY CỔ PHẦN CÔNG NGHỆ FOXAI",
-    "location": "Hà Nội",
-    "url": "https://careerviet.vn/vi/tim-viec-lam/truong-nhom-an-ninh-mang-nghien-cuu-bao-mat.35C884E0.html",
-    "source": "CareerViet",
-    "raw_description": "Mô tả Công việc\n•       Dẫn dắt và trực tiếp thực hiện các hoạt động Security Assessment, Vulnerability Assessment và Penetration Testing.\n•       Thực hiện kiểm thử xâm nhập cho Web, Mobile, API, Server, Network và hạ tầng CNTT.\n•       Nghiên cứu, phát hiện, phân tích và khai thác lỗ hổng bảo mật trong môi trường được ủy quyền.\n•       Xây dựng PoC/Exploit và các công cụ hỗ trợ Security Testing, Vulnerability Scanning.\n•       Thiết kế và triển khai các kịch bản tấn công mô phỏng (Red Team).\n•       Thực hiện kiểm thử Black-box, Grey-box, White-box và Secure Code Review.\n•       Nghiên cứu, đánh giá các kỹ thuật tấn công và lỗ hổng mới.\n•       Phối hợp với các bộ phận Development, DevOps, System, Network để khắc phục và Retest lỗ hổng.\n*QUYỀN LỢI\n•       Thu nhập 20 – 40 triệu đồng/tháng, thỏa thuận theo năng lực và kinh nghiệm; ứng viên có kinh nghiệm ERP và hợp nhất báo cáo được xem xét mức cao hơn.\n•       Thưởng theo kết quả kinh doanh và hiệu quả công việc theo quy chế công ty.\n•\nĐặc biệt chia cổ tức cho cán bộ nhân viên theo lợi nhuận của công ty.\n•        Được hưởng đầy đủ BHXH, BHYT và BHTN theo luật lao động Việt Nam hiện hành.\n•        Được hưởng đầy đủ các chế độ phúc lợi của công ty, thưởng các ngày lễ Tết trong năm.\n•        Định kỳ xét tăng lương hằng năm.\n•        Nghỉ phép theo quy định, du lịch và teambuilding thường niên.\n•        Được đào tạo và tiếp cận trực tiếp hệ thống SAP ERP cùng các giải pháp AI mà FoxAI triển khai cho khách hàng lớn.\n•        Làm việc trực tiếp với Tổng Giám đốc, tham gia lộ trình chuẩn hóa quản trị và phát triển dài hạn của công ty.\n•        Được tham gia gói Bảo hiểm sức khỏe sau 1 năm làm việc chính thức.",
-    "salary": "Lương:  20 - 40 Triệu VND",
-    "posted_date": "5ngày",
-    "posted_timestamp": 1797224115,
-    "posted_date_display": "14/12/2026 (5 ngày trước)",
-    "tags": [
-      "an-toan-thong-tin"
-    ],
-    "track": "Offensive Security (Pentest / Red Team)",
-    "extracted_skills": [
-      "Secure Code Review",
-      "REST API Integration",
-      "Pre-Sales / PoC",
-      "Penetration Testing"
-    ],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Lead / Manager"
   },
   {
     "id": "careerviet_35C8AA5E",
@@ -2047,7 +2060,7 @@
     "posted_timestamp": 1796918298,
     "posted_date_display": "10/12/2026",
     "tags": [
-      "devsecops",
+      "an toan thong tin",
       "Triển Khai Dự Án",
       "Vận Hành Hệ Thống",
       "Devsecops Và Ci/Cd"
@@ -2348,7 +2361,7 @@
     "raw_description": "We are expanding our internal Blue Team (SOC) to detect and stop attacks even faster. As the team grows in 2027, we are investing more in detection coverage: SIEM, Microsoft Defender for Endpoint (MDE), more log sources, honeypots, and AI plugins that find issues quickly, escalate automatically and block attacks in progress. The team works closely with the group SOC on monitoring and response.\nYou will play a key role in this team. We especially welcome people with red team or pentest experience who want to move to defense. You already know how attackers work, and here you will use that to build better detection and response.\nWhat you will do\n• Monitor, triage and investigate security alerts, and handle incidents from detection through containment, recovery and post-incident review.\n• Build and tune detection rules and use cases in SIEM and MDE, mapped to MITRE ATT&CK.\n• Onboard new log sources (servers, network devices, web stack, cloud, Kubernetes, endpoints) and close gaps in detection coverage.\n• Deploy and manage honeypots and other deception tools to catch attackers early.\n• Build automation (playbooks, SOAR, AI plugins) to speed up triage, escalate incidents automatically and block ongoing attacks.\n• Use red team techniques to test our own defenses: simulate real attacks, find blind spots and fix them together with the team (purple teaming).\n• Operate and tune firewalls, IDS/IPS, WAF and EDR.\n• Analyze malware and suspicious files, extract IOCs and feed them into our defenses.\n• Work with the group SOC and the infrastructure team on escalation and response.\n• Write incident reports, runbooks and detection documentation, and help improve SOC processes.\nMust have\n3+ years of hands-on experience in security. Red team or pentest experience is strongly preferred; SOC or incident response experience is also welcome.\nGood understanding of the attack lifecycle and common attacker TTPs (recon, exploitation, privilege escalation, lateral movement, Active Directory attacks), and the ability to turn them into detections.\nExperience operating SIEM (Elastic/OpenSearch, Splunk, etc.), EDR, IDS/IPS and firewalls. Able to write detection rules, tune alerts and build detection use cases based on MITRE ATT&CK.\nExperience with Microsoft Defender for Endpoint or a similar EDR.\nAble to analyze logs from the web stack (nginx/HAProxy, WAF such as ModSecurity) and from operating systems (Linux: auditd, journald, syslog; Windows: Event Log, Sysmon) to find the root cause and scope of an incident.\nExperience handling security incidents: detection, analysis, containment, eradication and recovery.\nBasic to intermediate malware analysis (static and dynamic): spot malicious behavior, extract IOCs and use them to block or detect similar variants.\nScripting in Python, PowerShell or Bash (C/C++/C# is a plus) to build tools for detection engineering, log analysis and incident response.\nGood knowledge of Windows and Linux, network protocols, VLAN, ACL and security devices.\nWorking knowledge of MITRE ATT&CK, Cyber Kill Chain and CVSS.\nClear writing and communication.\nNice to have\n• KQL and advanced hunting in MDE or Microsoft Sentinel.\n• Experience with SOAR or with AI/LLM tools for security automation.\n• Experience with honeypots or deception tools.\n• Knowledge of cloud and container security (Docker, Kubernetes) and their logs.\n• Knowledge of common web vulnerabilities (OWASP Top 10) to detect web attacks.\n• Attack simulation tools such as Atomic Red Team or Caldera.",
     "salary": "Thỏa thuận",
     "posted_date": "2 weeks ago",
-    "posted_timestamp": 1796446515,
+    "posted_timestamp": 1796467111,
     "posted_date_display": "05/12/2026 (2 tuần trước)",
     "tags": [
       "DFIR"
@@ -11588,6 +11601,27 @@
     "experience_years": "Mid-Level"
   },
   {
+    "id": "linkedin_4459496194",
+    "title": "Cyber Security Engineer (SIEM/SOC)",
+    "company": "CMC Global Company Limited.",
+    "location": "Phường Chí Minh, Hai Duong, Vietnam",
+    "url": "https://vn.linkedin.com/jobs/view/cyber-security-engineer-siem-soc-at-cmc-global-company-limited-4459496194",
+    "source": "LinkedIn",
+    "raw_description": "Cyber Security Engineer (SIEM/SOC)",
+    "salary": "Thỏa thuận",
+    "posted_date": "3 months ago",
+    "posted_timestamp": 1789900711,
+    "posted_date_display": "20/09/2026 (3 tháng trước)",
+    "tags": [
+      "DFIR"
+    ],
+    "track": "SOC Operations & Monitoring",
+    "extracted_skills": [],
+    "extracted_certs": [],
+    "english_level": "Not Specified",
+    "experience_years": "Mid-Level"
+  },
+  {
     "id": "topcv_1641577",
     "title": "Nhân Viên An Toàn Thông Tin",
     "company": "Công ty TNHH một thành viên Tổng Công ty Sản xuất thiết bị Viettel",
@@ -11631,27 +11665,6 @@
       "Security Architect"
     ],
     "track": "Pre-Sales & Security Solutions Architect",
-    "extracted_skills": [],
-    "extracted_certs": [],
-    "english_level": "Not Specified",
-    "experience_years": "Mid-Level"
-  },
-  {
-    "id": "linkedin_4459496194",
-    "title": "Cyber Security Engineer (SIEM/SOC)",
-    "company": "CMC Global Company Limited.",
-    "location": "Phường Chí Minh, Hai Duong, Vietnam",
-    "url": "https://vn.linkedin.com/jobs/view/cyber-security-engineer-siem-soc-at-cmc-global-company-limited-4459496194",
-    "source": "LinkedIn",
-    "raw_description": "Cyber Security Engineer (SIEM/SOC)",
-    "salary": "Thỏa thuận",
-    "posted_date": "3 months ago",
-    "posted_timestamp": 1789880115,
-    "posted_date_display": "20/09/2026 (3 tháng trước)",
-    "tags": [
-      "DFIR"
-    ],
-    "track": "SOC Operations & Monitoring",
     "extracted_skills": [],
     "extracted_certs": [],
     "english_level": "Not Specified",
@@ -17098,7 +17111,7 @@
     "raw_description": "POSTED AT 15/07/2025 12:00:19\nTier 3 (International Client)\nDepartment\nSecurity Dept\nLocation\nHanoi, Ho Chi Minh City\nEmployment type\nFull-time\nWork experience\nExperienced, Senior\nEnd date\nApplication until 31/12/2026\nSecurity\nOverview\nViettel Cyber Security One Member Limited Liability Company (VCS) focuses on the implementation, research, and in-depth development of information security products and solutions, while also providing cybersecurity (CS) products and services to large domestic and international organizations and enterprises.\nSome Notable Achievements Of VCS\nThe Champion of Pwn2Own 2023 & 2024. Previously, VCS consistently ranked in the Top Five positions at Pwn2Own Tokyo 2020, Vancouver 2021, and Toronto 2022.\nIn addition to Pwn2Own, VCS has consistently made its mark and topped numerous prestigious cybersecurity attack rankings and competitions worldwide, including those held by Microsoft, Bugcrowd, Google, Oracle, and others.\nVCS has exploited over 400 Zero-day security vulnerabilities on major platforms and systems of Microsoft, Oracle, Jenkins, and others.\nReceived 11 awards at the Cybersecurity Excellence Awards 2023, surpassing more than 800 nominations from leading global cybersecurity solution providers.\nGlobal InfoSec Awards 2023 (Cyber Defense Magazine)\nIT World Awards 2023: https://globeeawards.com/technology/winners/\nViettel Cyber Security excelled in achieving the Gold award in the Best Cyber Security Company in Asia category for 2023.\n07 Gold awards for products: Network Security Monitoring Solution (VCS-CyM), Abnormal Behavior Analysis Solution (VCS-KIAN), Network Security Orchestration, Automation and Response Solution (VCS-CyCir), Endpoint Anomaly Detection Solution (VCS-aJiant), Secure Remote Working Solution for Enterprises (VCS M-Suite); Cyber Threat Intelligence Solution (VCS-Threat Intelligence); Network Security Vulnerability Management and Control Solution (VCS-V2S).\n03 Gold award for services: Managed Security Services (MSS), Penetration Testing Service (Pentest), IoT Security Assessment Service.\nResponsibilities\nJob Description:\n– Monitor and analyze advanced security alerts across Endpoint, Network, and Gateway layers to detect and respond to cyberattacks.\n– Proactive Threat hunting\n– Investigate and respond to complex incidents, provide expert-level triage, and escalate to response teams as needed.\n– Develop and document standard operating procedures (SOPs)\n– Create and refine automated playbooks and detection use cases to improve SOC efficiency.\n– Ensure SLA compliance for international clients, including those in regulated sectors (finance, government, etc.).\n– Collaborate with global teams to support multi-region SOC operations.\nQualifications\nEducational Background:\n– Bachelor’s degree in: Information Security; Information Technology, Computer Science, Mathematics-Informatics…\n– English proficiency equivalent to TOEIC 650 or higher\nRequirements/Competencies:\n– 5 years of experience providing SOC (Security Operations Center) services for multiple clients in Asia, US – UK…\n– Solid understanding of cybersecurity and common attack methods (CEH, Security+ certifications preferred or equivalent experience).\n– Proficient in using SOC ecosystem tools and portals (SIEM, SOAR, EDR, NSM, Email Security, WAF, Cloudrity).\n– Capable of analyzing and detecting malware components.\n– Skilled in using forensic and monitoring tools: Autoruns, Procexp, TCPView, PCHunter, and Linux command-line tools (ls, ps, netstat, cat, iptables, last, lastlog).\n– Holding a\nForensic certification (e.g., CHFI)\nor equivalent is a plus.\n– Specialized knowledge in one of the two areas:\nMalware Attack\nor\nWeb Attack\n.\n– Preferred certifications:\nCEH, OSCP\n.\nSoft Skills:\n– Strong teamwork and stress management skills.\n– Good information research and analysis capability.\nPreferred Candidate Profiles\n– Candidates currently residing in\nIndia\n,\nPhilippines\n, or\nVietnam\n.\n– Candidates with prior experience supporting clients in regulated industries (banking, telecom, government).\nBenefits & perks\nCompetitive annual total income package\nOpportunity to work with diverse domestic and international clients\nAnnual salary review in March\nMIC health and personal accident insurance (coverage up to 600 million VND/year)\nAnnual health check-up\nAwards recognizing performance and timely outstanding contributions\n100% sponsorship for in-depth international professional certification based on position (in case of unsuccessful attempt, don’t worry, VCS will support 50% of the exam fee), special bonuses for employees achieving international professional certifications\nContinuous investment in the latest and most up-to-date learning materials in the field of Information Security from leading global vendors and institutes\n100% of employees are provided with an Udemy eLearning account – learn anytime, anywhere\nFree participation in professional knowledge sharing programs and seminars from leading domestic and international speakers\nWorking in a Grade A office – Landmark 72 building with a green space complex and a private area for gym and entertainment (billiards, PES, café, reading, Pingpong)\n30-minute relaxation daily with Happy hours (4:00 PM – 4:30 PM)\nSports activities: Football, Billiards, Poker, PES clubs, etc\n12 days of annual leave according to Labor Law and 3 days of company vacation, traditional holiday on 22/12\nPersonal birthday celebrations: Gifts and birthday cake from the Company\nParticipation in company events: Quarterly team building activities, monthly birthday celebrations, Year End Party, vacations, International Women’s Day (March 8th), Vietnamese Women’s Day (October 20th) (female employees recieve ½ day off), Viettel Group birthday on June 1st, etc\nAPPLICATION FORM\nAPPLY THIS JOB\nCandidate information\nFull name *\nEmail *\nPhone number *\nLinkedIn/GitHub\nSend form *\nWebsite / URL *\nYour CV *\nPDF format\nMaximum file size 5 MB.\nNo file chosen\nReferral Source\nHow were you referred?\nSelf apply Third-party referral Internal employee referral\nReferral code *\nEnter the referral code provided by your partner or recruitment collaborator.\nReferrer email *\nEnter the work email of the internal employee who referred you.\nAgree to Personal Data Protection Policy\nIn accordance with the provisions of the Law on Protection of Personal Data No. 91/2025/QH15 dated June 26, 2025, by checking the boxes below, the Candidate confirms that they have read, understood, and agree to allow Viettel Cyber Security One Member Limited Liability Company (VCS) to process their personal data for each specific purpose stated below. If the Candidate does not agree, we regret that we cannot process the application. The Candidate may withdraw their consent at any time through Customer Service channels, including the hotline +84 382 360 360 or email vcs.care@viettel.com.vn.\nAcceptance of the purposes for processing the Candidate's personal data and our Statement on Processing and Protection of Personal Data of Recruitment Candidates: *\n1. Executing the full recruitment and onboarding cycle: from screening, background checks, and assessments to contract finalization, talent pool management, and internal reporting.\nView our Personal Data Protection Policy\nRelated jobs\nBridge System Engineer (BrSE)\nTokyo, Japan\nSenior\nView detail Bridge System Engineer (BrSE)\nBusiness Planning and Operations Specialist\nHanoi\nSpecialist\nView detail Business Planning and Operations Specialist\nSecurity Engineer\nHanoi\nSpecialist\nView detail Security Engineer\nAI ENGINEER – GEN AI\nHanoi\nSenior\nView detail AI ENGINEER – GEN AI\nPenetration Tester\nHanoi\nHo Chi Minh City Experienced\nView detail Penetration Tester\nSOC Tier 3\nHanoi\nHo Chi Minh City Experienced\nView detail SOC Tier 3\nView more jobs",
     "salary": "Thỏa thuận",
     "posted_date": "4 months ago",
-    "posted_timestamp": 1787288115,
+    "posted_timestamp": 1787308711,
     "posted_date_display": "21/08/2026 (4 tháng trước)",
     "tags": [
       "DFIR"
